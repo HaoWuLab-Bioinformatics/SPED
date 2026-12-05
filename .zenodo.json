@@ -1,6 +1,6 @@
 {
   "title": "SPED: Single-Perturbation Effect Decomposition for Data-Efficient Prediction of Unmeasured Double-Gene Combinations",
-  "description": "Official source code, versioned evaluation protocols, frozen cross-validation splits, scoring inputs, and environment specifications for reproducing SPED (Bioinformatics, 2026).",
+  "description": "Official source code, versioned evaluation protocols, frozen cross-validation splits, scoring inputs, and environment specifications for reproducing SPED.",
   "upload_type": "software",
   "access_right": "open",
   "creators": [
@@ -21,7 +21,6 @@
     "single-cell RNA-seq",
     "combinatorial perturbation",
     "gene perturbation",
-    "CRISPRa",
-    "Bioinformatics"
+    "CRISPRa"
   ]
 }

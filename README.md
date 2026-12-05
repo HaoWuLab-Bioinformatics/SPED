@@ -1,6 +1,6 @@
 # SPED: Single-Perturbation Effect Decomposition
 
-Official code and reproducibility package for **SPED: Single-Perturbation Effect Decomposition for Data-Efficient Prediction of Unmeasured Double-Gene Combinations** (*Bioinformatics*, 2026).
+Official code and reproducibility package for **SPED: Single-Perturbation Effect Decomposition for Data-Efficient Prediction of Unmeasured Double-Gene Combinations**.
 
 SPED predicts transcriptional responses to unmeasured double-gene perturbations by decomposing combinatorial effects through a shared decoder trained with direct single-perturbation supervision. This repository provides the model implementations, frozen cross-validation splits, environment specifications, and scripts required to reproduce all benchmark, budget-curve, ablation, and diagnostic analyses reported in the paper on **Norman2019** (K562 CRISPRa) and **Joung–Zhang** (combinatorial TF overexpression).
 
@@ -169,7 +169,7 @@ Scoring evaluates all four arms together with empirical additivity and WOLS on s
 
 If you use SPED or this reproducibility benchmark in your research, please cite:
 
-> Shibo Zhu, Xin Li, and Hao Wu. **SPED: Single-Perturbation Effect Decomposition for Data-Efficient Prediction of Unmeasured Double-Gene Combinations.** *Bioinformatics*, 2026.
+> Shibo Zhu, Xin Li, and Hao Wu. **SPED: Single-Perturbation Effect Decomposition for Data-Efficient Prediction of Unmeasured Double-Gene Combinations.**
 
 ## Acknowledgments
 
