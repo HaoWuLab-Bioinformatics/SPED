@@ -1,13 +1,57 @@
-# SPED reproducibility code for BIOINF-2026-2788
+# SPED: Single-Perturbation Effect Decomposition
 
-This archive contains the formal experiments used for the 3 December 2026 main results. Run commands from the archive root. They write inputs, checkpoints, predictions and TSVs into the unpacked copy. Verify the payload with `sha256sum -c SHA256SUMS`.
+Official code and reproducibility package for **SPED: Single-Perturbation Effect Decomposition for Data-Efficient Prediction of Unmeasured Double-Gene Combinations** (*Bioinformatics*, 2026).
 
-## Environment and public inputs
+SPED predicts transcriptional responses to unmeasured double-gene perturbations by decomposing combinatorial effects through a shared decoder trained with direct single-perturbation supervision. This repository provides the model implementations, frozen cross-validation splits, environment specifications, and scripts required to reproduce all benchmark, budget-curve, ablation, and diagnostic analyses reported in the paper on **Norman2019** (K562 CRISPRa) and **Joung–Zhang** (combinatorial TF overexpression).
 
-Use Python 3.10.18, PyTorch 2.6.0 with CUDA 12.4 (`torch==2.6.0+cu124`) and `environment/core.txt`. Install GEARS into separate environments using the matching Norman and Joung–Zhang requirements. The source hash TSVs identify the exact package modules. The formal CUDA runs used NVIDIA A800 GPUs. Preprocessing and scoring run on CPU.
+## Repository Structure
 
-- **Norman2019.** Extract GEARS’ `norman/perturb_processed.h5ad` from [Harvard Dataverse file 6154020](https://dataverse.harvard.edu/api/access/datafile/6154020) to `inputs/raw/norman.h5ad`. The processed input inherits the 5,045-gene universe and normalized X from GEARS. Select the frozen 2,000 Ensembl IDs and build the measured control reference from 7,353 cells. The optional HVG check runs Seurat v3 on singles and controls using the counts layer. GEARS also needs [Dataverse file 6153417](https://dataverse.harvard.edu/api/access/datafile/6153417) as `main/norman/native_data/gene2go_all.pkl`. [GEO GSE133344](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344)
-- **Joung–Zhang.** Decompress [GSE217066_210715_combinatorial.h5ad.gz](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE217nnn/GSE217066/suppl/GSE217066_210715_combinatorial.h5ad.gz) to `inputs/raw/jz.h5ad`. Read the existing log1p(TP10K) raw/X with the frozen gene order and construct mapping. The scoring reference equally averages the ten single-condition means. LA and GEARS use a separate basal pool of 64 actual TF+GFP donors per single condition. The GEARS proxy manifests and LA manifest freeze the corresponding cell identities. [GEO GSE217066](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217066)
+```text
+.
+├── src/                # Core SPED and standalone baseline model definitions
+├── inputs/             # Preprocessing script, frozen gene lists, condition mappings, and field docs
+├── environment/        # Exact Python dependency specifications and package source hashes
+├── main/               # Full-budget benchmark scripts, configs, and splits (Norman2019, Joung–Zhang, LA)
+├── budget/             # Low-budget S2a double-perturbation learning-curve experiments and splits
+├── ablation/           # Four-arm matched ablation (SPED vs. DirectEffect, lambda_single in {0, 1})
+├── diagnostics/        # Same-fold attribution, target-exclusion, centering, permutation, and split-half calibration
+├── verify_splits.py    # Consistency checker for all frozen splits and manifests
+├── manifest.tsv        # File inventory with byte sizes and SHA-256 digests
+└── SHA256SUMS          # Checksums for verifying repository integrity
+```
+
+Run all commands below from the repository root. Scripts write prepared inputs, checkpoints, predictions, and summary TSVs into the corresponding subdirectories. You can verify file integrity at any time with:
+
+```sh
+sha256sum -c SHA256SUMS
+```
+
+## 1. Environment Setup
+
+The reference experiments were run with **Python 3.10.18** and **PyTorch 2.6.0 (CUDA 12.4)** on NVIDIA A800 GPUs (preprocessing and scoring run on CPU).
+
+- **Core environment** (SPED, SPED_I, Compositional, CPA-style, DirectEffect, OLS/Ridge, diagnostics):
+  ```sh
+  python -m pip install --index-url https://download.pytorch.org/whl/cu124 torch==2.6.0+cu124
+  python -m pip install -r environment/core.txt
+  ```
+- **GEARS environments**: Install GEARS in separate environments using `environment/gears-norman.txt` (Norman2019) and `environment/gears-jz.txt` (Joung–Zhang). The corresponding `environment/gears-*-source.tsv` files record exact package module hashes.
+- **PerturBench Latent Additive (LA) environment**: See Section 3 below for the pinned PerturBench setup (`environment/la.txt`).
+
+## 2. Public Datasets and Preprocessing
+
+Download the two public raw datasets and place them under `inputs/raw/`:
+
+1. **Norman2019** ([GEO GSE133344](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344))
+   - Download GEARS' processed `norman/perturb_processed.h5ad` from [Harvard Dataverse (file 6154020)](https://dataverse.harvard.edu/api/access/datafile/6154020) and extract it to `inputs/raw/norman.h5ad`.
+   - This input provides the 5,045-gene universe and log-normalized expression matrix; preprocessing selects the frozen 2,000 Ensembl IDs and constructs the measured control reference from 7,353 unperturbed cells (the optional `--verify-hvg` flag checks Seurat v3 HVG selection on singles and controls using the counts layer).
+   - For the GEARS baseline on Norman2019, also download [Harvard Dataverse (file 6153417)](https://dataverse.harvard.edu/api/access/datafile/6153417) to `main/norman/native_data/gene2go_all.pkl`.
+
+2. **Joung–Zhang** ([GEO GSE217066](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217066))
+   - Download and decompress [GSE217066_210715_combinatorial.h5ad.gz](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE217nnn/GSE217066/suppl/GSE217066_210715_combinatorial.h5ad.gz) to `inputs/raw/jz.h5ad`.
+   - Preprocessing reads the log1p(TP10K) expression matrix using the frozen gene order and construct mapping, computes the equal-weight single-condition reference ($m_{\mathrm{ref}}$) across the 10 single conditions, and uses the frozen 640-cell single-perturbation basal proxy pool (64 actual TF+GFP donors per single condition) for LA and GEARS.
+
+Prepare the frozen inputs and verify all split manifests:
 
 ```sh
 python -B inputs/prepare.py norman inputs/raw/norman.h5ad --verify-hvg
@@ -15,13 +59,17 @@ python -B inputs/prepare.py jz inputs/raw/jz.h5ad
 python -B verify_splits.py
 ```
 
-See [split fields and source digests](inputs/fields.md). Pass alternate raw paths to the diagnostic and Norman GEARS entries with `SPED_NORMAN_H5AD` and `SPED_JZ_H5AD`.
+Detailed field definitions and source digests are documented in [`inputs/fields.md`](inputs/fields.md). To point diagnostic or Norman GEARS scripts to custom raw dataset locations, set the `SPED_NORMAN_H5AD` and `SPED_JZ_H5AD` environment variables.
 
-## Full-budget benchmark
+## 3. Reproducing the Full-Budget Benchmark
 
-Norman uses four repeats of five folds, 128 pairs and 512 held-out records per method. GEARS uses the five r1 folds and the accepted exponential decay schedule. Joung–Zhang v2 uses all four repeats, with 37 pairs and 148 primary records. Its GEARS adapter uses the capped per-condition fitting sample, fit-only graphs and balanced basal input pool.
+- **Norman2019**: 4 repeats × 5 folds (128 double-perturbation pairs; 512 held-out records per method). GEARS is evaluated across the 5 Repeat 1 folds using its exponential decay schedule.
+- **Joung–Zhang**: 4 repeats × 5 folds (37 primary pairs; 148 primary records per method). The GEARS adapter uses the capped per-condition fitting sample, fit-only graphs, and balanced basal input pool.
+
+### SPED, SPED_I, and Baselines (OLS, Ridge, Compositional, CPA-style, GEARS)
 
 ```sh
+# Norman2019
 folds=0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19
 python -B main/norman/run_baselines.py
 python -B main/norman/worker_sped.py --folds "$folds"
@@ -29,6 +77,7 @@ python -B main/norman/worker_comp_cpa.py --method Compositional --folds "$folds"
 python -B main/norman/worker_comp_cpa.py --method CPA_style --folds "$folds"
 python -B main/norman/worker_gears_r1_v2.py --folds 0,1,2,3,4
 
+# Joung–Zhang
 python -B main/jz/baselines.py
 for r in 1 2 3 4
 do
@@ -43,7 +92,9 @@ do
 done
 ```
 
-For LA, use a dedicated environment with the core and LA requirements, and the pinned [PerturBench checkout](https://github.com/altoslabs/perturbench/tree/c84038bc1ea409aa54f3832cfa6f34f5059adf0c). The supplied adapter configurations freeze selection, refit and inference.
+### PerturBench Latent Additive (LA) and Evaluation Scoring
+
+Run LA in a dedicated environment with the pinned [PerturBench commit](https://github.com/altoslabs/perturbench/tree/c84038bc1ea409aa54f3832cfa6f34f5059adf0c) and the supplied adapter configurations (which freeze hyperparameter selection, refit, and inference):
 
 ```sh
 git clone https://github.com/altoslabs/perturbench third_party/perturbench
@@ -51,23 +102,42 @@ git -C third_party/perturbench checkout c84038bc1ea409aa54f3832cfa6f34f5059adf0c
 python -m pip install --index-url https://download.pytorch.org/whl/cu124 torch==2.6.0+cu124 torchvision==0.21.0+cu124
 python -m pip install -r environment/core.txt -r environment/la.txt
 export PYTHONPATH="$PWD/third_party/perturbench/src"
+
 python -B main/la/norman/train.py train --budget full
 python -B main/la/jz/train.py train --budget full
+
+# Aggregate evaluation and verification
 python -B main/norman/evaluate_and_verify.py
 python -B main/jz/score.py
 ```
 
-The scorers write per-pair, fold and aggregate TSVs into the main experiment directories. Use the Norman `repeat_summary.tsv` and `repeat1_9methods_summary.tsv`, and Joung–Zhang `aggregate_summary.tsv` at `with_pilot / primary_ge30`. LA is a separate row in the full benchmark. The GEARS and LA entries implement the benchmark adaptations.
+The scoring scripts write per-pair, per-fold, and aggregate summary TSVs into `main/norman/` and `main/jz/`. Primary benchmark tables correspond to `repeat_summary.tsv` and `repeat1_9methods_summary.tsv` for Norman2019, and `aggregate_summary.tsv` (`with_pilot / primary_ge30`) for Joung–Zhang.
 
-## S2a budget curve
+## 4. Low-Budget Double-Perturbation Learning Curve
 
-Pass each of the 200 task IDs in `budget/splits/tasks.json` to `python -B budget/fit.py TASK_ID --device cuda:0`, then run `python -B budget/score_run.py`. Zero fixes 50 Stage 2 steps. Positive tiers select steps on budget-restricted inner pairs and refit on that tier. Joung–Zhang full reuses the corresponding formal v2 SPED prediction task. `budget/curve_summary.tsv` reports 125 Norman records across five configurations and 148 Joung–Zhang primary records at each of eight tiers. `python -B budget/synthetic.py --device cpu` runs the small adapter fit check.
-
-## Same-fold attribution and calibration
-
-Run both LA train entries with `--budget 0`. Complete the formal full runs and the matched Joung–Zhang SPED zero and full budget tasks before the diagnostic export.
+To reproduce the nested double-perturbation budget curve across all 200 tasks listed in `budget/splits/tasks.json`, run `budget/fit.py` for each `TASK_ID` and then aggregate scores:
 
 ```sh
+# Run for every TASK_ID in budget/splits/tasks.json
+python -B budget/fit.py <TASK_ID> --device cuda:0
+
+# Aggregate curve metrics
+python -B budget/score_run.py
+```
+
+- At zero double-perturbation budget, Stage 2 refinement is fixed at 50 steps; at positive budget tiers, steps are selected on budget-restricted inner pairs and refit on that tier.
+- Full-budget Joung–Zhang reuses the corresponding formal SPED prediction task.
+- `budget/curve_summary.tsv` reports 125 Norman2019 records across five configurations and 148 Joung–Zhang primary records across eight budget tiers.
+- A lightweight synthetic adapter check can be run on CPU via `python -B budget/synthetic.py --device cpu`.
+
+## 5. Same-Fold Attribution and Calibration Diagnostics
+
+Before exporting diagnostics, complete the full-budget benchmark runs (Section 3), the zero-budget LA runs (`--budget 0`), and the matched Joung–Zhang SPED zero- and full-budget tasks:
+
+```sh
+python -B main/la/norman/train.py train --budget 0
+python -B main/la/jz/train.py train --budget 0
+
 for dataset in norman jz
 do
     python -B diagnostics/prepare_halves.py "$dataset"
@@ -78,18 +148,29 @@ do
 done
 ```
 
-Export replays the full checkpoints to recover the SPED/SPED_I components. The zero sources use the same-fold S2a fits, including the matched budget-run Joung–Zhang SPED zero tier. Output TSVs named `*_r2_*` and `*_r3_*` cover symmetric attribution, target exclusion, response centering, permutations, split halves and paired statistics.
+`export_predictions.py` replays full-budget checkpoints to recover SPED and SPED_I components and combines them with same-fold zero-budget fits. The resulting output TSVs (`*_r2_*` and `*_r3_*`) report symmetric attribution, target-gene exclusion, perturbation-centered metrics, permutation controls, within-condition split-half calibration, and paired statistical comparisons.
 
-## Four-arm matched ablation
+## 6. Four-Arm Matched Ablation
+
+To isolate the effects of single-perturbation supervision ($\lambda_{\mathrm{single}} \in \{0, 1\}$) and shared-decoder parameterization (`SPED` vs. `DirectEffect`) on identical outer folds and schedules:
 
 ```sh
 python -B ablation/train.py norman fit --device cuda:0
 python -B ablation/train.py joungzhang fit --folds r1_f1,r1_f2,r1_f3,r1_f4,r1_f5,r2_f1 --device cuda:0
 python -B ablation/train.py joungzhang fit --folds r2_f2,r2_f3,r2_f4,r2_f5,r3_f1,r3_f2,r3_f3,r3_f4,r3_f5,r4_f1,r4_f2,r4_f3,r4_f4,r4_f5 --device cpu
+
 python -B ablation/score.py norman
 python -B ablation/score.py joungzhang
 ```
 
-SPED and DirectEffect each use `lambda_single` 0 and 1 with the saved SPED timeline. The scorer uses common outer truth for all four arms, empirical additivity and WOLS. See `seen_summary.tsv` and `paired_comparisons.tsv`.
+Scoring evaluates all four arms together with empirical additivity and WOLS on shared outer ground truth, writing `seen_summary.tsv` and `paired_comparisons.tsv`.
 
-Baseline sources are [GEARS](https://github.com/snap-stanford/GEARS), [PerturBench](https://github.com/altoslabs/perturbench) and the [CPA architecture](https://github.com/theislab/cpa).
+## Citation
+
+If you use SPED or this reproducibility benchmark in your research, please cite:
+
+> Shibo Zhu, Xin Li, and Hao Wu. **SPED: Single-Perturbation Effect Decomposition for Data-Efficient Prediction of Unmeasured Double-Gene Combinations.** *Bioinformatics*, 2026.
+
+## Acknowledgments
+
+External baseline implementations and references are adapted from [GEARS](https://github.com/snap-stanford/GEARS), [PerturBench](https://github.com/altoslabs/perturbench), and the [CPA architecture](https://github.com/theislab/cpa).
