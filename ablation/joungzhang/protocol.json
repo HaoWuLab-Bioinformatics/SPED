@@ -1,0 +1,70 @@
+{
+  "dataset": "Joung–Zhang",
+  "source_rule": "actual S2a, both stages and SPED lambda=1 archived inner timeline",
+  "reference": "equal mean of 10 frozen TF+GFP single means (m_ref)",
+  "expression": "full H5AD raw/X processed log1p(TP10K); no normalization, clipping, or X substitution; 2,000 singles-only genes",
+  "feature_boundary": "all arms share features selected from singles (and actual controls where applicable)",
+  "lambda_single": {
+    "SPED_single_double": 1,
+    "SPED_double_only": 0,
+    "DirectEffect_single_double": 1,
+    "DirectEffect_double_only": 0
+  },
+  "lambda_double": 1,
+  "beta_dir": 0,
+  "precision": "float32; no TF32",
+  "stage1": {
+    "unit": "cell",
+    "epochs": 50,
+    "batch_size": 256,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "scheduler": null,
+    "gradient_clip": null,
+    "batch_policy": "source CPU torch.randperm; deterministic swaps if any batch lacks a double; each training cell once per epoch",
+    "loss": "per-gene per-cell MSE averaged separately by family, family loss sum"
+  },
+  "stage2": {
+    "unit": "all fitting condition or construct means",
+    "max_steps": 50,
+    "batch_size": "full",
+    "optimizer": "fresh AdamW",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "gradient_clip": null,
+    "scheduler": "replay archived CosineAnnealingLR(50, eta_min=1e-5)",
+    "weights": "sqrt(n_cells) separately normalized within families",
+    "loss": "sum of separately weighted family MSEs"
+  },
+  "trainable": "all SPED embedding and decoder parameters; DirectEffect effect table only",
+  "implementation": "CUDA uses graph capture and fused AdamW with the same hyperparameters; CPU uses eager AdamW",
+  "checkpoint": "fresh seeded initialization per fold; keep last state on common schedule; no outer truth",
+  "primary": [
+    "MAE",
+    "Pearson"
+  ],
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 6101,
+    "cluster": "unique pair",
+    "tie": 1e-06
+  },
+  "counts": {
+    "outer_folds": 20,
+    "final_fits": 80,
+    "inner_new": 0,
+    "wols_solves": 40,
+    "empirical_evaluations": 20
+  }
+}

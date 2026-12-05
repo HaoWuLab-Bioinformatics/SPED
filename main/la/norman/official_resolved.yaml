@@ -1,0 +1,139 @@
+task_name: train
+train: true
+test: true
+ckpt_path: null
+seed: 245
+data:
+  transform:
+    conf:
+      _target_: perturbench.data.transforms.pipelines.LinearModelPipelineControls
+      _partial_: true
+    dependencies:
+      perturbation_uniques: perturbation_uniques
+      covariate_uniques: covariate_uniques
+      use_perturbation_embedding: use_perturbation_embedding
+  splitter:
+    task: combine
+    covariate_keys:
+    - cell_type
+    max_heldout_fraction_per_covariate: 0.7
+    max_heldout_perturbations_per_covariate: 200
+    train_control_fraction: 0.5
+    downsample_fraction: 1.0
+    splitter_seed: 42
+    save: true
+    output_path: main/la/disabled_official_outputs/
+  evaluation:
+    split_value_to_evaluate: test
+    test_data_iter_factory:
+      _target_: perturbench.data.datasets.CounterfactualWithReference.from_anndata
+      _partial_: true
+      max_control_cells_per_covariate: 1000
+      perturbation_key: condition
+      perturbation_control_value: control
+      covariate_keys:
+      - cell_type
+      embedding_key: null
+      feature_filter_path: null
+      seed: 245
+    evaluation_pipelines:
+    - aggregation: average
+      metric: rmse
+      rank: true
+    - aggregation: pca_average
+      metric: cosine
+      rank: true
+    - aggregation: logfc
+      metric: cosine
+      rank: true
+    - aggregation: scores
+      metric: r2_score
+      rank: false
+    - aggregation: scores
+      metric: top_k_recall
+      rank: false
+    - aggregation: pca
+      metric: mmd
+      rank: true
+    save_evaluation: true
+    save_dir: main/la/disabled_official_outputs/evaluation/
+    chunk_size: 400
+    print_summary: true
+    use_synthetic_controls: false
+    use_control_variance: false
+    run_cell_eval: true
+  _target_: perturbench.data.modules.AnnDataLitModule
+  data:
+    filename: ./notebooks/neurips2025/perturbench_data//norman19_processed.h5ad
+  data_iter_factory:
+    _target_: perturbench.data.datasets.SingleCellPerturbationWithControls.from_anndata
+    _partial_: true
+    perturbation_key: condition
+    perturbation_combination_delimiter: +
+    perturbation_control_value: control
+    covariate_keys:
+    - cell_type
+    embedding_key: null
+    feature_filter_path: null
+  mode: batch
+  loader:
+    batch_size: 4000
+    num_workers: 8
+model:
+  _target_: perturbench.modelcore.models.LatentAdditive
+  n_genes: null
+  n_perts: null
+  lr: 9.26032087722284e-05
+  wd: 2.1800340376209524e-08
+  n_layers: 1
+  encoder_width: 4352
+  latent_dim: 512
+  softplus_output: true
+  inject_covariates_encoder: false
+  inject_covariates_decoder: false
+  dropout: 0.1
+callbacks:
+  early_stopping:
+    _target_: lightning.pytorch.callbacks.EarlyStopping
+    monitor: val_loss
+    patience: 50
+  lr_monitor:
+    _target_: lightning.pytorch.callbacks.LearningRateMonitor
+    log_momentum: true
+    logging_interval: epoch
+  model_summary:
+    _target_: lightning.pytorch.callbacks.RichModelSummary
+    max_depth: -1
+  model_checkpoint:
+    _target_: lightning.pytorch.callbacks.ModelCheckpoint
+    monitor: val_loss
+    dirpath: main/la/disabled_official_outputs/checkpoints
+  rich_progress_bar:
+    _target_: lightning.pytorch.callbacks.RichProgressBar
+logger:
+  tensorboard:
+    _target_: lightning.pytorch.loggers.TensorBoardLogger
+    save_dir: main/la/disabled_official_outputs
+    name: tensorboard/
+    prefix: ''
+  csv:
+    _target_: lightning.pytorch.loggers.CSVLogger
+    save_dir: main/la/disabled_official_outputs
+    name: csv/
+    prefix: ''
+trainer:
+  _target_: lightning.pytorch.trainer.Trainer
+  default_root_dir: main/la/disabled_official_outputs
+  min_epochs: 5
+  max_epochs: 500
+  accelerator: gpu
+  devices: 1
+  precision: 16
+  check_val_every_n_epoch: 1
+  deterministic: false
+  log_every_n_steps: 10
+paths:
+  data_dir: ./notebooks/neurips2025/perturbench_data/
+  log_dir: ./logs/
+  output_dir: main/la/disabled_official_outputs
+  work_dir: third_party/perturbench

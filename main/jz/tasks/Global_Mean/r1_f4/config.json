@@ -1,0 +1,17 @@
+{
+  "method": "Global_Mean",
+  "repeat": 1,
+  "fold": 4,
+  "split_sha256": "89afda0138c7db27aa0c6e56fc142e5c6ed05643928e20d69ebe548ecda7a1e4",
+  "init_seed": 3104,
+  "batch_seed": 4104,
+  "inner_seed": 9104,
+  "reference": "condition_equal_single_perturbation",
+  "budget": "full",
+  "genes_sha256": "68989db3cbd6bb67c8c3ea26a341b79f0fb1da0bcc47616e269373d25c7c11b4",
+  "stage_inputs_sha256": {
+    "inner": "88a8ade8588c123b90f1b1814e54f558b44f19f091cb71474bf26542470a591d",
+    "refit": "db500595441957634bf28e5168d87ed632a37ab64bc9b2b2ed5b452e3534b797"
+  },
+  "new_neural_training": false
+}

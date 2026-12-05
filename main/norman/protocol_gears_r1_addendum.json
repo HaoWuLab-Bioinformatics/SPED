@@ -1,0 +1,34 @@
+{
+  "addendum_id": "gears_r1_5fold_redesigned_schedule_v2",
+  "created_utc": "2026-11-25T02:55:00Z",
+  "scope": "Repeat 1, five folds, 128 out-of-fold records",
+  "method_name": "GEARS_r1_5fold",
+  "label": "官方GEARS 0.1.1架构＋本轮重新规划的5折平滑指数衰减调度协议（Repeat 1全128组合）",
+  "redesigned_training_strategy": {
+    "package_version": "cell-gears 0.1.1",
+    "model": "Official GEARS_Model(hidden_size=64), 5045 internal gene nodes aligned back to frozen 2000 Ensembl genes",
+    "loss": "Official loss_fct(direction_lambda=0.1, gamma=2) unchanged; additionally logs plain train_mse_all for diagnostic transparency without modifying optimization",
+    "batch_size": 32,
+    "drop_last": true,
+    "optimizer": "Adam(lr=5e-4, weight_decay=5e-4)",
+    "grad_clip": "Official torch.nn.utils.clip_grad_value_(clip_value=1.0), audited every step",
+    "scheduler": "Deterministic ExponentialLR(gamma=0.78) applied once per epoch after epoch 1 (ep1=5.00e-4, ep2=3.90e-4, ep3=3.04e-4, ep4=2.37e-4, ep5=1.85e-4, ep6=1.44e-4, ep8=8.79e-5, ep10=5.35e-5, ep12=3.25e-5, ep15=1.54e-5, ep20=4.46e-6)",
+    "max_epochs": 20,
+    "checkpoint_selection": "Inner-validation condition-equal MAE on 21 held-out inner_val doubles (seed 9000+100*r+f), restricted to stabilized post-decay epochs (epoch >= 6, where lr <= 1.44e-4; ties -> earliest epoch). Raw minimum across all epochs 1..20 is also logged for audit.",
+    "final_refit": "Fresh model initialization with identical init_seed and batch_seed; refit from scratch on all outer-allowed data (controls + 102 singles + 102/103 outer_train doubles) for exactly selected best_epoch epochs replaying exact deterministic lr_timeline[:best_epoch].",
+    "graph_and_filter_isolation": "Fit-only co-expression graph (k=20, threshold=0.4) and expression-driven dict_filter built separately for inner_train and outer_train; never touches inner_val during inner pass or outer_test at any stage.",
+    "inference": "300 real training control cells sampled per condition with deterministic seed; never encodes test expression.",
+    "folds": [
+      "r1_f1",
+      "r1_f2",
+      "r1_f3",
+      "r1_f4",
+      "r1_f5"
+    ]
+  },
+  "fairness_and_reporting_notes": [
+    "GEARS_r1_5fold covers Repeat 1 (5 folds, 128 unique pairs) only, whereas the other 8 methods cover all 4 repeats (20 folds, 512 OOF records).",
+    "Head-to-head comparison including GEARS_r1_5fold MUST be performed strictly on the exact same Repeat 1 (5 folds, 128 unique pairs) across all 9 methods, never mixing 5-fold GEARS with 20-fold averages of other methods.",
+    "Always label as official GEARS 0.1.1 architecture + redesigned 5-fold smooth exponential-decay schedule (not original paper StepLR reproduction and not the stopped plateau-patience=10 protocol)."
+  ]
+}

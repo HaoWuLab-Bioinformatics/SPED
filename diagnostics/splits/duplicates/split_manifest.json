@@ -1,0 +1,19 @@
+{
+  "base_seed": 730032,
+  "seed_derivation": "SHA256(UTF-8 '{base_seed}|split_half|condition={cond}|split_id={s}')[:16] big-endian uint128 -> np.random.default_rng",
+  "numpy_version": "1.26.4",
+  "n_splits": 50,
+  "swap_directions": true,
+  "minimum_cells": 4,
+  "n_conditions_total": 128,
+  "n_conditions_splittable": 128,
+  "n_conditions_unsplit": 0,
+  "cell_count_min": 49,
+  "cell_count_median": 256.5,
+  "cell_count_max": 1030,
+  "shared_across_methods_budgets_repeats_folds": true,
+  "same_truth_for_all_predictors": true,
+  "double_expression_sha256": "449c31ac29e7a9d31564a9525ef0cae7ec918eb71a5b5274cc4d8846176b7ef0",
+  "double_labels_sha256": "a7d07d21bd9d8ada120e0b1f984b03bf6407922db4649829d660388297858e56",
+  "split_indices_sha256": "3b594614cfc939e6ce9fd793bd077da9244d60f2ca15c8ebdcca5d31649c2a4f"
+}

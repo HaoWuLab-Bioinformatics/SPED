@@ -1,0 +1,17 @@
+{
+  "method": "Empirical_Additive",
+  "repeat": 3,
+  "fold": 5,
+  "split_sha256": "a15e00f54a662b23f40aad53c31d25a26c1f08f1c9196a558acb2c070be3e322",
+  "init_seed": 3115,
+  "batch_seed": 4115,
+  "inner_seed": 9305,
+  "reference": "condition_equal_single_perturbation",
+  "budget": "full",
+  "genes_sha256": "68989db3cbd6bb67c8c3ea26a341b79f0fb1da0bcc47616e269373d25c7c11b4",
+  "stage_inputs_sha256": {
+    "inner": "7456cd418aec2bf9a883ecf9d508b8ee6d9b48c7d40809954cd7d00d8617a2e4",
+    "refit": "efcc9d140b1000b4dc4ab136312a7ac44a1df1db73870b7e3880415e121e1f95"
+  },
+  "new_neural_training": false
+}

@@ -1,0 +1,2561 @@
+fold_id	repeat	fold	split_seed	init_seed	batch_seed	pair	outer_role	inner_role	n_fit_cells	n_fit_constructs
+r1_f1	1	1	1101	3101	4101	AHR+FEV	outer_train	inner_train	264	1
+r1_f1	1	1	1101	3101	4101	AHR+KLF1	outer_train	inner_train	412	1
+r1_f1	1	1	1101	3101	4101	BAK1+BCL2L11	outer_train	inner_train	153	1
+r1_f1	1	1	1101	3101	4101	BAK1+KLF1	outer_train	inner_train	323	1
+r1_f1	1	1	1101	3101	4101	BAK1+TMSB4X	outer_train	inner_train	267	1
+r1_f1	1	1	1101	3101	4101	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r1_f1	1	1	1101	3101	4101	BPGM+SAMD1	outer_train	inner_train	240	1
+r1_f1	1	1	1101	3101	4101	BPGM+ZBTB1	outer_train	inner_train	283	1
+r1_f1	1	1	1101	3101	4101	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r1_f1	1	1	1101	3101	4101	C3orf72+FOXL2	outer_train	inner_train	49	1
+r1_f1	1	1	1101	3101	4101	CBFA2T3+FEV	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r1_f1	1	1	1101	3101	4101	CBFA2T3+PRDM1	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	CBL+CNN1	outer_train	inner_val	288	1
+r1_f1	1	1	1101	3101	4101	CBL+PTPN12	outer_train	inner_train	257	1
+r1_f1	1	1	1101	3101	4101	CBL+PTPN9	outer_train	inner_val	234	1
+r1_f1	1	1	1101	3101	4101	CBL+TGFBR2	outer_train	inner_train	156	1
+r1_f1	1	1	1101	3101	4101	CBL+UBASH3A	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	CBL+UBASH3B	outer_train	inner_train	326	1
+r1_f1	1	1	1101	3101	4101	CDKN1A+CDKN1B	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r1_f1	1	1	1101	3101	4101	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r1_f1	1	1	1101	3101	4101	CEBPA+CEBPB	outer_train	inner_train	75	1
+r1_f1	1	1	1101	3101	4101	CEBPA+CEBPE	outer_train	inner_train	240	1
+r1_f1	1	1	1101	3101	4101	CEBPA+JUN	outer_train	inner_train	70	1
+r1_f1	1	1	1101	3101	4101	CEBPA+KLF1	outer_train	inner_val	308	1
+r1_f1	1	1	1101	3101	4101	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r1_f1	1	1	1101	3101	4101	CEBPB+CEBPE	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	CEBPB+FOSB	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	CEBPB+JUN	outer_train	inner_train	52	1
+r1_f1	1	1	1101	3101	4101	CEBPB+LYL1	outer_train	inner_train	159	1
+r1_f1	1	1	1101	3101	4101	CEBPB+MAPK1	outer_train	inner_train	337	1
+r1_f1	1	1	1101	3101	4101	CEBPB+OSR2	outer_train	inner_train	188	1
+r1_f1	1	1	1101	3101	4101	CEBPB+PTPN12	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	CEBPE+CNN1	outer_train	inner_train	194	1
+r1_f1	1	1	1101	3101	4101	CEBPE+ETS2	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	CEBPE+FOSB	outer_train	inner_val	142	1
+r1_f1	1	1	1101	3101	4101	CEBPE+KLF1	outer_train	inner_train	389	1
+r1_f1	1	1	1101	3101	4101	CEBPE+PTPN12	outer_train	inner_train	317	1
+r1_f1	1	1	1101	3101	4101	CEBPE+RUNX1T1	outer_train	inner_val	1030	1
+r1_f1	1	1	1101	3101	4101	CEBPE+SET	outer_train	inner_train	529	1
+r1_f1	1	1	1101	3101	4101	CEBPE+SPI1	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r1_f1	1	1	1101	3101	4101	CLDN6+KLF1	outer_train	inner_train	215	1
+r1_f1	1	1	1101	3101	4101	CNN1+ETS2	outer_train	inner_train	785	1
+r1_f1	1	1	1101	3101	4101	CNN1+MAPK1	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	CNN1+UBASH3A	outer_train	inner_train	144	1
+r1_f1	1	1	1101	3101	4101	CNN1+UBASH3B	outer_train	inner_train	355	1
+r1_f1	1	1	1101	3101	4101	COL2A1+KLF1	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	DLX2+SNAI1	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	DLX2+ZBTB10	outer_train	inner_train	74	1
+r1_f1	1	1	1101	3101	4101	DUSP9+ETS2	outer_train	inner_val	698	1
+r1_f1	1	1	1101	3101	4101	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r1_f1	1	1	1101	3101	4101	DUSP9+KLF1	outer_train	inner_train	320	1
+r1_f1	1	1	1101	3101	4101	DUSP9+MAPK1	outer_train	inner_train	247	1
+r1_f1	1	1	1101	3101	4101	DUSP9+PRTG	outer_train	inner_train	238	1
+r1_f1	1	1	1101	3101	4101	DUSP9+SNAI1	outer_train	inner_train	168	1
+r1_f1	1	1	1101	3101	4101	ELMSAN1+LHX1	outer_train	inner_val	547	1
+r1_f1	1	1	1101	3101	4101	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r1_f1	1	1	1101	3101	4101	ELMSAN1+MAP2K6	outer_train	inner_val	365	1
+r1_f1	1	1	1101	3101	4101	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r1_f1	1	1	1101	3101	4101	ETS2+IGDCC3	outer_train	inner_train	365	1
+r1_f1	1	1	1101	3101	4101	ETS2+IKZF3	outer_train	inner_val	388	1
+r1_f1	1	1	1101	3101	4101	ETS2+MAP7D1	outer_train	inner_train	265	1
+r1_f1	1	1	1101	3101	4101	ETS2+MAPK1	outer_train	inner_train	432	1
+r1_f1	1	1	1101	3101	4101	ETS2+PRTG	outer_train	inner_train	354	1
+r1_f1	1	1	1101	3101	4101	ETS2+TGFBR2	outer_train	inner_train	275	1
+r1_f1	1	1	1101	3101	4101	FEV+ISL2	outer_train	inner_train	272	1
+r1_f1	1	1	1101	3101	4101	FEV+MAP7D1	outer_train	inner_train	246	1
+r1_f1	1	1	1101	3101	4101	FOSB+IKZF3	outer_train	inner_train	204	1
+r1_f1	1	1	1101	3101	4101	FOSB+OSR2	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	FOSB+PTPN12	outer_train	inner_val	291	1
+r1_f1	1	1	1101	3101	4101	FOSB+UBASH3B	outer_train	inner_train	363	1
+r1_f1	1	1	1101	3101	4101	FOXA1+FOXA3	outer_train	inner_train	181	1
+r1_f1	1	1	1101	3101	4101	FOXA1+FOXF1	outer_train	inner_train	237	1
+r1_f1	1	1	1101	3101	4101	FOXA1+FOXL2	outer_train	inner_train	179	1
+r1_f1	1	1	1101	3101	4101	FOXA1+HOXB9	outer_train	inner_val	266	1
+r1_f1	1	1	1101	3101	4101	FOXA1+KLF1	outer_train	inner_val	323	1
+r1_f1	1	1	1101	3101	4101	FOXA3+FOXF1	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	FOXA3+FOXL2	outer_train	inner_train	113	1
+r1_f1	1	1	1101	3101	4101	FOXA3+HOXB9	outer_train	inner_train	301	1
+r1_f1	1	1	1101	3101	4101	FOXF1+FOXL2	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	FOXF1+HOXB9	outer_train	inner_train	173	1
+r1_f1	1	1	1101	3101	4101	FOXL2+HOXB9	outer_train	inner_train	87	1
+r1_f1	1	1	1101	3101	4101	FOXL2+MEIS1	outer_train	inner_train	177	1
+r1_f1	1	1	1101	3101	4101	FOXL2+POU3F2	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	FOXL2+ZNF318	outer_train	inner_val	197	1
+r1_f1	1	1	1101	3101	4101	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r1_f1	1	1	1101	3101	4101	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r1_f1	1	1	1101	3101	4101	IGDCC3+PRTG	outer_train	inner_train	108	1
+r1_f1	1	1	1101	3101	4101	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r1_f1	1	1	1101	3101	4101	IGDCC3+ZBTB25	outer_train	inner_val	99	1
+r1_f1	1	1	1101	3101	4101	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r1_f1	1	1	1101	3101	4101	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r1_f1	1	1	1101	3101	4101	IKZF3+MAPK1	outer_train	inner_train	264	1
+r1_f1	1	1	1101	3101	4101	IRF1+SET	outer_train	inner_val	367	1
+r1_f1	1	1	1101	3101	4101	KIF18B+KIF2C	outer_train	inner_train	83	1
+r1_f1	1	1	1101	3101	4101	KLF1+MAP2K6	outer_train	inner_train	222	1
+r1_f1	1	1	1101	3101	4101	KLF1+SET	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	KLF1+TGFBR2	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r1_f1	1	1	1101	3101	4101	MAP2K3+SLC38A2	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	MAP2K6+SPI1	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	MAPK1+PRTG	outer_train	inner_val	380	1
+r1_f1	1	1	1101	3101	4101	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r1_f1	1	1	1101	3101	4101	OSR2+PTPN12	outer_train	inner_train	283	1
+r1_f1	1	1	1101	3101	4101	OSR2+UBASH3B	outer_train	inner_train	677	1
+r1_f1	1	1	1101	3101	4101	PLK4+STIL	outer_train	inner_train	66	1
+r1_f1	1	1	1101	3101	4101	PRTG+TGFBR2	outer_train	inner_val	208	1
+r1_f1	1	1	1101	3101	4101	PTPN12+PTPN9	outer_train	inner_val	295	1
+r1_f1	1	1	1101	3101	4101	PTPN12+SAMD1	outer_train	inner_train	292	1
+r1_f1	1	1	1101	3101	4101	PTPN12+SNAI1	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r1_f1	1	1	1101	3101	4101	PTPN12+UBASH3B	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	PTPN12+ZBTB10	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r1_f1	1	1	1101	3101	4101	PTPN9+UBASH3B	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	S1PR2+SGK1	outer_train	inner_train	312	1
+r1_f1	1	1	1101	3101	4101	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r1_f1	1	1	1101	3101	4101	SAMD1+UBASH3B	outer_test		0	0
+r1_f1	1	1	1101	3101	4101	SAMD1+ZBTB1	outer_train	inner_val	164	1
+r1_f1	1	1	1101	3101	4101	SGK1+TBX2	outer_train	inner_train	287	1
+r1_f1	1	1	1101	3101	4101	SGK1+TBX3	outer_train	inner_train	243	1
+r1_f1	1	1	1101	3101	4101	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r1_f1	1	1	1101	3101	4101	SNAI1+ZBTB10	outer_train	inner_val	85	1
+r1_f1	1	1	1101	3101	4101	TBX2+TBX3	outer_train	inner_train	969	1
+r1_f1	1	1	1101	3101	4101	UBASH3A+UBASH3B	outer_train	inner_val	426	1
+r1_f1	1	1	1101	3101	4101	UBASH3B+ZBTB25	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	AHR+FEV	outer_train	inner_train	264	1
+r1_f2	1	2	1101	3102	4102	AHR+KLF1	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	BAK1+BCL2L11	outer_train	inner_train	153	1
+r1_f2	1	2	1101	3102	4102	BAK1+KLF1	outer_train	inner_train	323	1
+r1_f2	1	2	1101	3102	4102	BAK1+TMSB4X	outer_train	inner_train	267	1
+r1_f2	1	2	1101	3102	4102	BCL2L11+TGFBR2	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	BPGM+SAMD1	outer_train	inner_val	240	1
+r1_f2	1	2	1101	3102	4102	BPGM+ZBTB1	outer_train	inner_train	283	1
+r1_f2	1	2	1101	3102	4102	C19orf26+TGFBR2	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	C3orf72+FOXL2	outer_train	inner_train	49	1
+r1_f2	1	2	1101	3102	4102	CBFA2T3+FEV	outer_train	inner_train	153	1
+r1_f2	1	2	1101	3102	4102	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r1_f2	1	2	1101	3102	4102	CBFA2T3+PRDM1	outer_train	inner_val	109	1
+r1_f2	1	2	1101	3102	4102	CBL+CNN1	outer_train	inner_train	288	1
+r1_f2	1	2	1101	3102	4102	CBL+PTPN12	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	CBL+PTPN9	outer_train	inner_train	234	1
+r1_f2	1	2	1101	3102	4102	CBL+TGFBR2	outer_train	inner_train	156	1
+r1_f2	1	2	1101	3102	4102	CBL+UBASH3A	outer_train	inner_train	50	1
+r1_f2	1	2	1101	3102	4102	CBL+UBASH3B	outer_train	inner_val	326	1
+r1_f2	1	2	1101	3102	4102	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r1_f2	1	2	1101	3102	4102	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r1_f2	1	2	1101	3102	4102	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r1_f2	1	2	1101	3102	4102	CEBPA+CEBPB	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	CEBPA+CEBPE	outer_train	inner_train	240	1
+r1_f2	1	2	1101	3102	4102	CEBPA+JUN	outer_train	inner_train	70	1
+r1_f2	1	2	1101	3102	4102	CEBPA+KLF1	outer_train	inner_val	308	1
+r1_f2	1	2	1101	3102	4102	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r1_f2	1	2	1101	3102	4102	CEBPB+CEBPE	outer_train	inner_train	111	1
+r1_f2	1	2	1101	3102	4102	CEBPB+FOSB	outer_train	inner_train	85	1
+r1_f2	1	2	1101	3102	4102	CEBPB+JUN	outer_train	inner_train	52	1
+r1_f2	1	2	1101	3102	4102	CEBPB+LYL1	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	CEBPB+MAPK1	outer_train	inner_train	337	1
+r1_f2	1	2	1101	3102	4102	CEBPB+OSR2	outer_train	inner_train	188	1
+r1_f2	1	2	1101	3102	4102	CEBPB+PTPN12	outer_train	inner_val	266	1
+r1_f2	1	2	1101	3102	4102	CEBPE+CNN1	outer_train	inner_val	194	1
+r1_f2	1	2	1101	3102	4102	CEBPE+ETS2	outer_train	inner_train	320	1
+r1_f2	1	2	1101	3102	4102	CEBPE+FOSB	outer_train	inner_train	142	1
+r1_f2	1	2	1101	3102	4102	CEBPE+KLF1	outer_train	inner_train	389	1
+r1_f2	1	2	1101	3102	4102	CEBPE+PTPN12	outer_train	inner_train	317	1
+r1_f2	1	2	1101	3102	4102	CEBPE+RUNX1T1	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	CEBPE+SET	outer_train	inner_train	529	1
+r1_f2	1	2	1101	3102	4102	CEBPE+SPI1	outer_train	inner_train	175	1
+r1_f2	1	2	1101	3102	4102	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r1_f2	1	2	1101	3102	4102	CLDN6+KLF1	outer_train	inner_val	215	1
+r1_f2	1	2	1101	3102	4102	CNN1+ETS2	outer_train	inner_train	785	1
+r1_f2	1	2	1101	3102	4102	CNN1+MAPK1	outer_train	inner_val	325	1
+r1_f2	1	2	1101	3102	4102	CNN1+UBASH3A	outer_train	inner_val	144	1
+r1_f2	1	2	1101	3102	4102	CNN1+UBASH3B	outer_train	inner_val	355	1
+r1_f2	1	2	1101	3102	4102	COL2A1+KLF1	outer_train	inner_val	251	1
+r1_f2	1	2	1101	3102	4102	DLX2+SNAI1	outer_train	inner_train	107	1
+r1_f2	1	2	1101	3102	4102	DLX2+ZBTB10	outer_train	inner_train	74	1
+r1_f2	1	2	1101	3102	4102	DUSP9+ETS2	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r1_f2	1	2	1101	3102	4102	DUSP9+KLF1	outer_train	inner_train	320	1
+r1_f2	1	2	1101	3102	4102	DUSP9+MAPK1	outer_train	inner_train	247	1
+r1_f2	1	2	1101	3102	4102	DUSP9+PRTG	outer_train	inner_train	238	1
+r1_f2	1	2	1101	3102	4102	DUSP9+SNAI1	outer_train	inner_train	168	1
+r1_f2	1	2	1101	3102	4102	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r1_f2	1	2	1101	3102	4102	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r1_f2	1	2	1101	3102	4102	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r1_f2	1	2	1101	3102	4102	ELMSAN1+ZBTB10	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	ETS2+IGDCC3	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	ETS2+IKZF3	outer_train	inner_train	388	1
+r1_f2	1	2	1101	3102	4102	ETS2+MAP7D1	outer_train	inner_val	265	1
+r1_f2	1	2	1101	3102	4102	ETS2+MAPK1	outer_train	inner_val	432	1
+r1_f2	1	2	1101	3102	4102	ETS2+PRTG	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	ETS2+TGFBR2	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	FEV+ISL2	outer_train	inner_train	272	1
+r1_f2	1	2	1101	3102	4102	FEV+MAP7D1	outer_train	inner_train	246	1
+r1_f2	1	2	1101	3102	4102	FOSB+IKZF3	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	FOSB+OSR2	outer_train	inner_val	324	1
+r1_f2	1	2	1101	3102	4102	FOSB+PTPN12	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	FOSB+UBASH3B	outer_train	inner_val	363	1
+r1_f2	1	2	1101	3102	4102	FOXA1+FOXA3	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	FOXA1+FOXF1	outer_train	inner_train	237	1
+r1_f2	1	2	1101	3102	4102	FOXA1+FOXL2	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	FOXA1+HOXB9	outer_train	inner_train	266	1
+r1_f2	1	2	1101	3102	4102	FOXA1+KLF1	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	FOXA3+FOXF1	outer_train	inner_train	146	1
+r1_f2	1	2	1101	3102	4102	FOXA3+FOXL2	outer_train	inner_train	113	1
+r1_f2	1	2	1101	3102	4102	FOXA3+HOXB9	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	FOXF1+FOXL2	outer_train	inner_train	173	1
+r1_f2	1	2	1101	3102	4102	FOXF1+HOXB9	outer_train	inner_train	173	1
+r1_f2	1	2	1101	3102	4102	FOXL2+HOXB9	outer_train	inner_train	87	1
+r1_f2	1	2	1101	3102	4102	FOXL2+MEIS1	outer_train	inner_train	177	1
+r1_f2	1	2	1101	3102	4102	FOXL2+POU3F2	outer_train	inner_train	286	1
+r1_f2	1	2	1101	3102	4102	FOXL2+ZNF318	outer_train	inner_train	197	1
+r1_f2	1	2	1101	3102	4102	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r1_f2	1	2	1101	3102	4102	IGDCC3+MAPK1	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	IGDCC3+PRTG	outer_train	inner_train	108	1
+r1_f2	1	2	1101	3102	4102	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r1_f2	1	2	1101	3102	4102	IGDCC3+ZBTB25	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	IKZF3+MAP2K3	outer_train	inner_val	220	1
+r1_f2	1	2	1101	3102	4102	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r1_f2	1	2	1101	3102	4102	IKZF3+MAPK1	outer_train	inner_train	264	1
+r1_f2	1	2	1101	3102	4102	IRF1+SET	outer_train	inner_train	367	1
+r1_f2	1	2	1101	3102	4102	KIF18B+KIF2C	outer_train	inner_train	83	1
+r1_f2	1	2	1101	3102	4102	KLF1+MAP2K6	outer_train	inner_train	222	1
+r1_f2	1	2	1101	3102	4102	KLF1+SET	outer_train	inner_val	541	1
+r1_f2	1	2	1101	3102	4102	KLF1+TGFBR2	outer_train	inner_train	263	1
+r1_f2	1	2	1101	3102	4102	MAP2K3+MAP2K6	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r1_f2	1	2	1101	3102	4102	MAP2K6+SPI1	outer_train	inner_train	242	1
+r1_f2	1	2	1101	3102	4102	MAPK1+PRTG	outer_train	inner_train	380	1
+r1_f2	1	2	1101	3102	4102	MAPK1+TGFBR2	outer_train	inner_val	389	1
+r1_f2	1	2	1101	3102	4102	OSR2+PTPN12	outer_train	inner_train	283	1
+r1_f2	1	2	1101	3102	4102	OSR2+UBASH3B	outer_train	inner_val	677	1
+r1_f2	1	2	1101	3102	4102	PLK4+STIL	outer_train	inner_train	66	1
+r1_f2	1	2	1101	3102	4102	PRTG+TGFBR2	outer_train	inner_val	208	1
+r1_f2	1	2	1101	3102	4102	PTPN12+PTPN9	outer_train	inner_train	295	1
+r1_f2	1	2	1101	3102	4102	PTPN12+SAMD1	outer_train	inner_train	292	1
+r1_f2	1	2	1101	3102	4102	PTPN12+SNAI1	outer_train	inner_train	244	1
+r1_f2	1	2	1101	3102	4102	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r1_f2	1	2	1101	3102	4102	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r1_f2	1	2	1101	3102	4102	PTPN12+ZBTB10	outer_train	inner_val	230	1
+r1_f2	1	2	1101	3102	4102	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r1_f2	1	2	1101	3102	4102	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r1_f2	1	2	1101	3102	4102	S1PR2+SGK1	outer_train	inner_train	312	1
+r1_f2	1	2	1101	3102	4102	SAMD1+TGFBR2	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r1_f2	1	2	1101	3102	4102	SAMD1+ZBTB1	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	SGK1+TBX2	outer_train	inner_train	287	1
+r1_f2	1	2	1101	3102	4102	SGK1+TBX3	outer_train	inner_train	243	1
+r1_f2	1	2	1101	3102	4102	SNAI1+UBASH3B	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	SNAI1+ZBTB10	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	TBX2+TBX3	outer_train	inner_train	969	1
+r1_f2	1	2	1101	3102	4102	UBASH3A+UBASH3B	outer_test		0	0
+r1_f2	1	2	1101	3102	4102	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r1_f3	1	3	1101	3103	4103	AHR+FEV	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	AHR+KLF1	outer_train	inner_val	412	1
+r1_f3	1	3	1101	3103	4103	BAK1+BCL2L11	outer_train	inner_val	153	1
+r1_f3	1	3	1101	3103	4103	BAK1+KLF1	outer_train	inner_train	323	1
+r1_f3	1	3	1101	3103	4103	BAK1+TMSB4X	outer_train	inner_train	267	1
+r1_f3	1	3	1101	3103	4103	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r1_f3	1	3	1101	3103	4103	BPGM+SAMD1	outer_train	inner_val	240	1
+r1_f3	1	3	1101	3103	4103	BPGM+ZBTB1	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	C19orf26+TGFBR2	outer_train	inner_val	274	1
+r1_f3	1	3	1101	3103	4103	C3orf72+FOXL2	outer_train	inner_train	49	1
+r1_f3	1	3	1101	3103	4103	CBFA2T3+FEV	outer_train	inner_train	153	1
+r1_f3	1	3	1101	3103	4103	CBFA2T3+POU3F2	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	CBFA2T3+PRDM1	outer_train	inner_train	109	1
+r1_f3	1	3	1101	3103	4103	CBL+CNN1	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	CBL+PTPN12	outer_train	inner_train	257	1
+r1_f3	1	3	1101	3103	4103	CBL+PTPN9	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	CBL+TGFBR2	outer_train	inner_train	156	1
+r1_f3	1	3	1101	3103	4103	CBL+UBASH3A	outer_train	inner_val	50	1
+r1_f3	1	3	1101	3103	4103	CBL+UBASH3B	outer_train	inner_train	326	1
+r1_f3	1	3	1101	3103	4103	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r1_f3	1	3	1101	3103	4103	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r1_f3	1	3	1101	3103	4103	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r1_f3	1	3	1101	3103	4103	CEBPA+CEBPB	outer_train	inner_train	75	1
+r1_f3	1	3	1101	3103	4103	CEBPA+CEBPE	outer_train	inner_val	240	1
+r1_f3	1	3	1101	3103	4103	CEBPA+JUN	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	CEBPA+KLF1	outer_train	inner_train	308	1
+r1_f3	1	3	1101	3103	4103	CEBPA+ZC3HAV1	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	CEBPB+CEBPE	outer_train	inner_val	111	1
+r1_f3	1	3	1101	3103	4103	CEBPB+FOSB	outer_train	inner_val	85	1
+r1_f3	1	3	1101	3103	4103	CEBPB+JUN	outer_train	inner_train	52	1
+r1_f3	1	3	1101	3103	4103	CEBPB+LYL1	outer_train	inner_train	159	1
+r1_f3	1	3	1101	3103	4103	CEBPB+MAPK1	outer_train	inner_train	337	1
+r1_f3	1	3	1101	3103	4103	CEBPB+OSR2	outer_train	inner_val	188	1
+r1_f3	1	3	1101	3103	4103	CEBPB+PTPN12	outer_train	inner_train	266	1
+r1_f3	1	3	1101	3103	4103	CEBPE+CNN1	outer_train	inner_val	194	1
+r1_f3	1	3	1101	3103	4103	CEBPE+ETS2	outer_train	inner_train	320	1
+r1_f3	1	3	1101	3103	4103	CEBPE+FOSB	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	CEBPE+KLF1	outer_train	inner_train	389	1
+r1_f3	1	3	1101	3103	4103	CEBPE+PTPN12	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r1_f3	1	3	1101	3103	4103	CEBPE+SET	outer_train	inner_train	529	1
+r1_f3	1	3	1101	3103	4103	CEBPE+SPI1	outer_train	inner_train	175	1
+r1_f3	1	3	1101	3103	4103	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r1_f3	1	3	1101	3103	4103	CLDN6+KLF1	outer_train	inner_train	215	1
+r1_f3	1	3	1101	3103	4103	CNN1+ETS2	outer_train	inner_train	785	1
+r1_f3	1	3	1101	3103	4103	CNN1+MAPK1	outer_train	inner_val	325	1
+r1_f3	1	3	1101	3103	4103	CNN1+UBASH3A	outer_train	inner_train	144	1
+r1_f3	1	3	1101	3103	4103	CNN1+UBASH3B	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	COL2A1+KLF1	outer_train	inner_train	251	1
+r1_f3	1	3	1101	3103	4103	DLX2+SNAI1	outer_train	inner_val	107	1
+r1_f3	1	3	1101	3103	4103	DLX2+ZBTB10	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	DUSP9+ETS2	outer_train	inner_train	698	1
+r1_f3	1	3	1101	3103	4103	DUSP9+IGDCC3	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	DUSP9+KLF1	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	DUSP9+MAPK1	outer_train	inner_train	247	1
+r1_f3	1	3	1101	3103	4103	DUSP9+PRTG	outer_train	inner_train	238	1
+r1_f3	1	3	1101	3103	4103	DUSP9+SNAI1	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	ELMSAN1+LHX1	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	ELMSAN1+MAP2K3	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r1_f3	1	3	1101	3103	4103	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r1_f3	1	3	1101	3103	4103	ETS2+IGDCC3	outer_train	inner_train	365	1
+r1_f3	1	3	1101	3103	4103	ETS2+IKZF3	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	ETS2+MAP7D1	outer_train	inner_train	265	1
+r1_f3	1	3	1101	3103	4103	ETS2+MAPK1	outer_train	inner_train	432	1
+r1_f3	1	3	1101	3103	4103	ETS2+PRTG	outer_train	inner_train	354	1
+r1_f3	1	3	1101	3103	4103	ETS2+TGFBR2	outer_train	inner_train	275	1
+r1_f3	1	3	1101	3103	4103	FEV+ISL2	outer_train	inner_train	272	1
+r1_f3	1	3	1101	3103	4103	FEV+MAP7D1	outer_train	inner_train	246	1
+r1_f3	1	3	1101	3103	4103	FOSB+IKZF3	outer_train	inner_train	204	1
+r1_f3	1	3	1101	3103	4103	FOSB+OSR2	outer_train	inner_val	324	1
+r1_f3	1	3	1101	3103	4103	FOSB+PTPN12	outer_train	inner_train	291	1
+r1_f3	1	3	1101	3103	4103	FOSB+UBASH3B	outer_train	inner_train	363	1
+r1_f3	1	3	1101	3103	4103	FOXA1+FOXA3	outer_train	inner_train	181	1
+r1_f3	1	3	1101	3103	4103	FOXA1+FOXF1	outer_train	inner_train	237	1
+r1_f3	1	3	1101	3103	4103	FOXA1+FOXL2	outer_train	inner_train	179	1
+r1_f3	1	3	1101	3103	4103	FOXA1+HOXB9	outer_train	inner_train	266	1
+r1_f3	1	3	1101	3103	4103	FOXA1+KLF1	outer_train	inner_val	323	1
+r1_f3	1	3	1101	3103	4103	FOXA3+FOXF1	outer_train	inner_train	146	1
+r1_f3	1	3	1101	3103	4103	FOXA3+FOXL2	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	FOXA3+HOXB9	outer_train	inner_train	301	1
+r1_f3	1	3	1101	3103	4103	FOXF1+FOXL2	outer_train	inner_train	173	1
+r1_f3	1	3	1101	3103	4103	FOXF1+HOXB9	outer_train	inner_train	173	1
+r1_f3	1	3	1101	3103	4103	FOXL2+HOXB9	outer_train	inner_train	87	1
+r1_f3	1	3	1101	3103	4103	FOXL2+MEIS1	outer_train	inner_train	177	1
+r1_f3	1	3	1101	3103	4103	FOXL2+POU3F2	outer_train	inner_train	286	1
+r1_f3	1	3	1101	3103	4103	FOXL2+ZNF318	outer_train	inner_val	197	1
+r1_f3	1	3	1101	3103	4103	HOXC13+ZC3HAV1	outer_train	inner_val	543	1
+r1_f3	1	3	1101	3103	4103	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r1_f3	1	3	1101	3103	4103	IGDCC3+PRTG	outer_train	inner_val	108	1
+r1_f3	1	3	1101	3103	4103	IGDCC3+TGFBR2	outer_train	inner_val	262	1
+r1_f3	1	3	1101	3103	4103	IGDCC3+ZBTB25	outer_train	inner_val	99	1
+r1_f3	1	3	1101	3103	4103	IKZF3+MAP2K3	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	IKZF3+MAP2K6	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	IKZF3+MAPK1	outer_train	inner_train	264	1
+r1_f3	1	3	1101	3103	4103	IRF1+SET	outer_train	inner_train	367	1
+r1_f3	1	3	1101	3103	4103	KIF18B+KIF2C	outer_train	inner_train	83	1
+r1_f3	1	3	1101	3103	4103	KLF1+MAP2K6	outer_train	inner_train	222	1
+r1_f3	1	3	1101	3103	4103	KLF1+SET	outer_train	inner_train	541	1
+r1_f3	1	3	1101	3103	4103	KLF1+TGFBR2	outer_train	inner_train	263	1
+r1_f3	1	3	1101	3103	4103	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r1_f3	1	3	1101	3103	4103	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r1_f3	1	3	1101	3103	4103	MAP2K6+SPI1	outer_train	inner_train	242	1
+r1_f3	1	3	1101	3103	4103	MAPK1+PRTG	outer_train	inner_train	380	1
+r1_f3	1	3	1101	3103	4103	MAPK1+TGFBR2	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	OSR2+PTPN12	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	OSR2+UBASH3B	outer_train	inner_train	677	1
+r1_f3	1	3	1101	3103	4103	PLK4+STIL	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	PRTG+TGFBR2	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	PTPN12+PTPN9	outer_train	inner_train	295	1
+r1_f3	1	3	1101	3103	4103	PTPN12+SAMD1	outer_train	inner_val	292	1
+r1_f3	1	3	1101	3103	4103	PTPN12+SNAI1	outer_train	inner_train	244	1
+r1_f3	1	3	1101	3103	4103	PTPN12+UBASH3A	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r1_f3	1	3	1101	3103	4103	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r1_f3	1	3	1101	3103	4103	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r1_f3	1	3	1101	3103	4103	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r1_f3	1	3	1101	3103	4103	S1PR2+SGK1	outer_train	inner_train	312	1
+r1_f3	1	3	1101	3103	4103	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r1_f3	1	3	1101	3103	4103	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r1_f3	1	3	1101	3103	4103	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r1_f3	1	3	1101	3103	4103	SGK1+TBX2	outer_train	inner_train	287	1
+r1_f3	1	3	1101	3103	4103	SGK1+TBX3	outer_train	inner_train	243	1
+r1_f3	1	3	1101	3103	4103	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r1_f3	1	3	1101	3103	4103	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r1_f3	1	3	1101	3103	4103	TBX2+TBX3	outer_test		0	0
+r1_f3	1	3	1101	3103	4103	UBASH3A+UBASH3B	outer_train	inner_val	426	1
+r1_f3	1	3	1101	3103	4103	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r1_f4	1	4	1101	3104	4104	AHR+FEV	outer_train	inner_train	264	1
+r1_f4	1	4	1101	3104	4104	AHR+KLF1	outer_train	inner_train	412	1
+r1_f4	1	4	1101	3104	4104	BAK1+BCL2L11	outer_train	inner_val	153	1
+r1_f4	1	4	1101	3104	4104	BAK1+KLF1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	BAK1+TMSB4X	outer_train	inner_train	267	1
+r1_f4	1	4	1101	3104	4104	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r1_f4	1	4	1101	3104	4104	BPGM+SAMD1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	BPGM+ZBTB1	outer_train	inner_train	283	1
+r1_f4	1	4	1101	3104	4104	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r1_f4	1	4	1101	3104	4104	C3orf72+FOXL2	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	CBFA2T3+FEV	outer_train	inner_train	153	1
+r1_f4	1	4	1101	3104	4104	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r1_f4	1	4	1101	3104	4104	CBFA2T3+PRDM1	outer_train	inner_val	109	1
+r1_f4	1	4	1101	3104	4104	CBL+CNN1	outer_train	inner_train	288	1
+r1_f4	1	4	1101	3104	4104	CBL+PTPN12	outer_train	inner_train	257	1
+r1_f4	1	4	1101	3104	4104	CBL+PTPN9	outer_train	inner_train	234	1
+r1_f4	1	4	1101	3104	4104	CBL+TGFBR2	outer_train	inner_train	156	1
+r1_f4	1	4	1101	3104	4104	CBL+UBASH3A	outer_train	inner_train	50	1
+r1_f4	1	4	1101	3104	4104	CBL+UBASH3B	outer_train	inner_train	326	1
+r1_f4	1	4	1101	3104	4104	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r1_f4	1	4	1101	3104	4104	CDKN1A+CDKN1C	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	CDKN1B+CDKN1C	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	CEBPA+CEBPB	outer_train	inner_val	75	1
+r1_f4	1	4	1101	3104	4104	CEBPA+CEBPE	outer_train	inner_train	240	1
+r1_f4	1	4	1101	3104	4104	CEBPA+JUN	outer_train	inner_train	70	1
+r1_f4	1	4	1101	3104	4104	CEBPA+KLF1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r1_f4	1	4	1101	3104	4104	CEBPB+CEBPE	outer_train	inner_val	111	1
+r1_f4	1	4	1101	3104	4104	CEBPB+FOSB	outer_train	inner_train	85	1
+r1_f4	1	4	1101	3104	4104	CEBPB+JUN	outer_train	inner_train	52	1
+r1_f4	1	4	1101	3104	4104	CEBPB+LYL1	outer_train	inner_train	159	1
+r1_f4	1	4	1101	3104	4104	CEBPB+MAPK1	outer_train	inner_train	337	1
+r1_f4	1	4	1101	3104	4104	CEBPB+OSR2	outer_train	inner_train	188	1
+r1_f4	1	4	1101	3104	4104	CEBPB+PTPN12	outer_train	inner_train	266	1
+r1_f4	1	4	1101	3104	4104	CEBPE+CNN1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	CEBPE+ETS2	outer_train	inner_train	320	1
+r1_f4	1	4	1101	3104	4104	CEBPE+FOSB	outer_train	inner_train	142	1
+r1_f4	1	4	1101	3104	4104	CEBPE+KLF1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	CEBPE+PTPN12	outer_train	inner_train	317	1
+r1_f4	1	4	1101	3104	4104	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r1_f4	1	4	1101	3104	4104	CEBPE+SET	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	CEBPE+SPI1	outer_train	inner_train	175	1
+r1_f4	1	4	1101	3104	4104	CEBPE+ZC3HAV1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	CLDN6+KLF1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	CNN1+ETS2	outer_train	inner_train	785	1
+r1_f4	1	4	1101	3104	4104	CNN1+MAPK1	outer_train	inner_val	325	1
+r1_f4	1	4	1101	3104	4104	CNN1+UBASH3A	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	CNN1+UBASH3B	outer_train	inner_train	355	1
+r1_f4	1	4	1101	3104	4104	COL2A1+KLF1	outer_train	inner_val	251	1
+r1_f4	1	4	1101	3104	4104	DLX2+SNAI1	outer_train	inner_val	107	1
+r1_f4	1	4	1101	3104	4104	DLX2+ZBTB10	outer_train	inner_val	74	1
+r1_f4	1	4	1101	3104	4104	DUSP9+ETS2	outer_train	inner_val	698	1
+r1_f4	1	4	1101	3104	4104	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r1_f4	1	4	1101	3104	4104	DUSP9+KLF1	outer_train	inner_train	320	1
+r1_f4	1	4	1101	3104	4104	DUSP9+MAPK1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	DUSP9+PRTG	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	DUSP9+SNAI1	outer_train	inner_train	168	1
+r1_f4	1	4	1101	3104	4104	ELMSAN1+LHX1	outer_train	inner_val	547	1
+r1_f4	1	4	1101	3104	4104	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r1_f4	1	4	1101	3104	4104	ELMSAN1+MAP2K6	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r1_f4	1	4	1101	3104	4104	ETS2+IGDCC3	outer_train	inner_val	365	1
+r1_f4	1	4	1101	3104	4104	ETS2+IKZF3	outer_train	inner_train	388	1
+r1_f4	1	4	1101	3104	4104	ETS2+MAP7D1	outer_train	inner_train	265	1
+r1_f4	1	4	1101	3104	4104	ETS2+MAPK1	outer_train	inner_train	432	1
+r1_f4	1	4	1101	3104	4104	ETS2+PRTG	outer_train	inner_train	354	1
+r1_f4	1	4	1101	3104	4104	ETS2+TGFBR2	outer_train	inner_train	275	1
+r1_f4	1	4	1101	3104	4104	FEV+ISL2	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	FEV+MAP7D1	outer_train	inner_val	246	1
+r1_f4	1	4	1101	3104	4104	FOSB+IKZF3	outer_train	inner_train	204	1
+r1_f4	1	4	1101	3104	4104	FOSB+OSR2	outer_train	inner_train	324	1
+r1_f4	1	4	1101	3104	4104	FOSB+PTPN12	outer_train	inner_val	291	1
+r1_f4	1	4	1101	3104	4104	FOSB+UBASH3B	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	FOXA1+FOXA3	outer_train	inner_train	181	1
+r1_f4	1	4	1101	3104	4104	FOXA1+FOXF1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	FOXA1+FOXL2	outer_train	inner_train	179	1
+r1_f4	1	4	1101	3104	4104	FOXA1+HOXB9	outer_train	inner_val	266	1
+r1_f4	1	4	1101	3104	4104	FOXA1+KLF1	outer_train	inner_val	323	1
+r1_f4	1	4	1101	3104	4104	FOXA3+FOXF1	outer_train	inner_train	146	1
+r1_f4	1	4	1101	3104	4104	FOXA3+FOXL2	outer_train	inner_train	113	1
+r1_f4	1	4	1101	3104	4104	FOXA3+HOXB9	outer_train	inner_train	301	1
+r1_f4	1	4	1101	3104	4104	FOXF1+FOXL2	outer_train	inner_val	173	1
+r1_f4	1	4	1101	3104	4104	FOXF1+HOXB9	outer_train	inner_train	173	1
+r1_f4	1	4	1101	3104	4104	FOXL2+HOXB9	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	FOXL2+MEIS1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	FOXL2+POU3F2	outer_train	inner_train	286	1
+r1_f4	1	4	1101	3104	4104	FOXL2+ZNF318	outer_train	inner_train	197	1
+r1_f4	1	4	1101	3104	4104	HOXC13+ZC3HAV1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r1_f4	1	4	1101	3104	4104	IGDCC3+PRTG	outer_train	inner_train	108	1
+r1_f4	1	4	1101	3104	4104	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r1_f4	1	4	1101	3104	4104	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r1_f4	1	4	1101	3104	4104	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r1_f4	1	4	1101	3104	4104	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r1_f4	1	4	1101	3104	4104	IKZF3+MAPK1	outer_train	inner_train	264	1
+r1_f4	1	4	1101	3104	4104	IRF1+SET	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	KIF18B+KIF2C	outer_train	inner_train	83	1
+r1_f4	1	4	1101	3104	4104	KLF1+MAP2K6	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	KLF1+SET	outer_train	inner_train	541	1
+r1_f4	1	4	1101	3104	4104	KLF1+TGFBR2	outer_train	inner_train	263	1
+r1_f4	1	4	1101	3104	4104	MAP2K3+MAP2K6	outer_train	inner_val	458	1
+r1_f4	1	4	1101	3104	4104	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r1_f4	1	4	1101	3104	4104	MAP2K6+SPI1	outer_train	inner_train	242	1
+r1_f4	1	4	1101	3104	4104	MAPK1+PRTG	outer_train	inner_val	380	1
+r1_f4	1	4	1101	3104	4104	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r1_f4	1	4	1101	3104	4104	OSR2+PTPN12	outer_train	inner_train	283	1
+r1_f4	1	4	1101	3104	4104	OSR2+UBASH3B	outer_train	inner_train	677	1
+r1_f4	1	4	1101	3104	4104	PLK4+STIL	outer_train	inner_train	66	1
+r1_f4	1	4	1101	3104	4104	PRTG+TGFBR2	outer_train	inner_val	208	1
+r1_f4	1	4	1101	3104	4104	PTPN12+PTPN9	outer_train	inner_train	295	1
+r1_f4	1	4	1101	3104	4104	PTPN12+SAMD1	outer_train	inner_train	292	1
+r1_f4	1	4	1101	3104	4104	PTPN12+SNAI1	outer_train	inner_val	244	1
+r1_f4	1	4	1101	3104	4104	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r1_f4	1	4	1101	3104	4104	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r1_f4	1	4	1101	3104	4104	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r1_f4	1	4	1101	3104	4104	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r1_f4	1	4	1101	3104	4104	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r1_f4	1	4	1101	3104	4104	S1PR2+SGK1	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r1_f4	1	4	1101	3104	4104	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r1_f4	1	4	1101	3104	4104	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r1_f4	1	4	1101	3104	4104	SGK1+TBX2	outer_test		0	0
+r1_f4	1	4	1101	3104	4104	SGK1+TBX3	outer_train	inner_train	243	1
+r1_f4	1	4	1101	3104	4104	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r1_f4	1	4	1101	3104	4104	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r1_f4	1	4	1101	3104	4104	TBX2+TBX3	outer_train	inner_train	969	1
+r1_f4	1	4	1101	3104	4104	UBASH3A+UBASH3B	outer_train	inner_val	426	1
+r1_f4	1	4	1101	3104	4104	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r1_f5	1	5	1101	3105	4105	AHR+FEV	outer_train	inner_train	264	1
+r1_f5	1	5	1101	3105	4105	AHR+KLF1	outer_train	inner_train	412	1
+r1_f5	1	5	1101	3105	4105	BAK1+BCL2L11	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	BAK1+KLF1	outer_train	inner_val	323	1
+r1_f5	1	5	1101	3105	4105	BAK1+TMSB4X	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r1_f5	1	5	1101	3105	4105	BPGM+SAMD1	outer_train	inner_train	240	1
+r1_f5	1	5	1101	3105	4105	BPGM+ZBTB1	outer_train	inner_train	283	1
+r1_f5	1	5	1101	3105	4105	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r1_f5	1	5	1101	3105	4105	C3orf72+FOXL2	outer_train	inner_train	49	1
+r1_f5	1	5	1101	3105	4105	CBFA2T3+FEV	outer_train	inner_train	153	1
+r1_f5	1	5	1101	3105	4105	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r1_f5	1	5	1101	3105	4105	CBFA2T3+PRDM1	outer_train	inner_val	109	1
+r1_f5	1	5	1101	3105	4105	CBL+CNN1	outer_train	inner_val	288	1
+r1_f5	1	5	1101	3105	4105	CBL+PTPN12	outer_train	inner_train	257	1
+r1_f5	1	5	1101	3105	4105	CBL+PTPN9	outer_train	inner_train	234	1
+r1_f5	1	5	1101	3105	4105	CBL+TGFBR2	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	CBL+UBASH3A	outer_train	inner_val	50	1
+r1_f5	1	5	1101	3105	4105	CBL+UBASH3B	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r1_f5	1	5	1101	3105	4105	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r1_f5	1	5	1101	3105	4105	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r1_f5	1	5	1101	3105	4105	CEBPA+CEBPB	outer_train	inner_train	75	1
+r1_f5	1	5	1101	3105	4105	CEBPA+CEBPE	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	CEBPA+JUN	outer_train	inner_train	70	1
+r1_f5	1	5	1101	3105	4105	CEBPA+KLF1	outer_train	inner_val	308	1
+r1_f5	1	5	1101	3105	4105	CEBPA+ZC3HAV1	outer_train	inner_val	124	1
+r1_f5	1	5	1101	3105	4105	CEBPB+CEBPE	outer_train	inner_train	111	1
+r1_f5	1	5	1101	3105	4105	CEBPB+FOSB	outer_train	inner_train	85	1
+r1_f5	1	5	1101	3105	4105	CEBPB+JUN	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	CEBPB+LYL1	outer_train	inner_train	159	1
+r1_f5	1	5	1101	3105	4105	CEBPB+MAPK1	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	CEBPB+OSR2	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	CEBPB+PTPN12	outer_train	inner_train	266	1
+r1_f5	1	5	1101	3105	4105	CEBPE+CNN1	outer_train	inner_train	194	1
+r1_f5	1	5	1101	3105	4105	CEBPE+ETS2	outer_train	inner_train	320	1
+r1_f5	1	5	1101	3105	4105	CEBPE+FOSB	outer_train	inner_val	142	1
+r1_f5	1	5	1101	3105	4105	CEBPE+KLF1	outer_train	inner_val	389	1
+r1_f5	1	5	1101	3105	4105	CEBPE+PTPN12	outer_train	inner_train	317	1
+r1_f5	1	5	1101	3105	4105	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r1_f5	1	5	1101	3105	4105	CEBPE+SET	outer_train	inner_train	529	1
+r1_f5	1	5	1101	3105	4105	CEBPE+SPI1	outer_train	inner_train	175	1
+r1_f5	1	5	1101	3105	4105	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r1_f5	1	5	1101	3105	4105	CLDN6+KLF1	outer_train	inner_train	215	1
+r1_f5	1	5	1101	3105	4105	CNN1+ETS2	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	CNN1+MAPK1	outer_train	inner_train	325	1
+r1_f5	1	5	1101	3105	4105	CNN1+UBASH3A	outer_train	inner_train	144	1
+r1_f5	1	5	1101	3105	4105	CNN1+UBASH3B	outer_train	inner_train	355	1
+r1_f5	1	5	1101	3105	4105	COL2A1+KLF1	outer_train	inner_train	251	1
+r1_f5	1	5	1101	3105	4105	DLX2+SNAI1	outer_train	inner_train	107	1
+r1_f5	1	5	1101	3105	4105	DLX2+ZBTB10	outer_train	inner_train	74	1
+r1_f5	1	5	1101	3105	4105	DUSP9+ETS2	outer_train	inner_train	698	1
+r1_f5	1	5	1101	3105	4105	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r1_f5	1	5	1101	3105	4105	DUSP9+KLF1	outer_train	inner_train	320	1
+r1_f5	1	5	1101	3105	4105	DUSP9+MAPK1	outer_train	inner_train	247	1
+r1_f5	1	5	1101	3105	4105	DUSP9+PRTG	outer_train	inner_train	238	1
+r1_f5	1	5	1101	3105	4105	DUSP9+SNAI1	outer_train	inner_train	168	1
+r1_f5	1	5	1101	3105	4105	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r1_f5	1	5	1101	3105	4105	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r1_f5	1	5	1101	3105	4105	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r1_f5	1	5	1101	3105	4105	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r1_f5	1	5	1101	3105	4105	ETS2+IGDCC3	outer_train	inner_train	365	1
+r1_f5	1	5	1101	3105	4105	ETS2+IKZF3	outer_train	inner_train	388	1
+r1_f5	1	5	1101	3105	4105	ETS2+MAP7D1	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	ETS2+MAPK1	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	ETS2+PRTG	outer_train	inner_train	354	1
+r1_f5	1	5	1101	3105	4105	ETS2+TGFBR2	outer_train	inner_train	275	1
+r1_f5	1	5	1101	3105	4105	FEV+ISL2	outer_train	inner_val	272	1
+r1_f5	1	5	1101	3105	4105	FEV+MAP7D1	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	FOSB+IKZF3	outer_train	inner_train	204	1
+r1_f5	1	5	1101	3105	4105	FOSB+OSR2	outer_train	inner_train	324	1
+r1_f5	1	5	1101	3105	4105	FOSB+PTPN12	outer_train	inner_train	291	1
+r1_f5	1	5	1101	3105	4105	FOSB+UBASH3B	outer_train	inner_train	363	1
+r1_f5	1	5	1101	3105	4105	FOXA1+FOXA3	outer_train	inner_train	181	1
+r1_f5	1	5	1101	3105	4105	FOXA1+FOXF1	outer_train	inner_val	237	1
+r1_f5	1	5	1101	3105	4105	FOXA1+FOXL2	outer_train	inner_train	179	1
+r1_f5	1	5	1101	3105	4105	FOXA1+HOXB9	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	FOXA1+KLF1	outer_train	inner_val	323	1
+r1_f5	1	5	1101	3105	4105	FOXA3+FOXF1	outer_train	inner_train	146	1
+r1_f5	1	5	1101	3105	4105	FOXA3+FOXL2	outer_train	inner_train	113	1
+r1_f5	1	5	1101	3105	4105	FOXA3+HOXB9	outer_train	inner_train	301	1
+r1_f5	1	5	1101	3105	4105	FOXF1+FOXL2	outer_train	inner_train	173	1
+r1_f5	1	5	1101	3105	4105	FOXF1+HOXB9	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	FOXL2+HOXB9	outer_train	inner_val	87	1
+r1_f5	1	5	1101	3105	4105	FOXL2+MEIS1	outer_train	inner_val	177	1
+r1_f5	1	5	1101	3105	4105	FOXL2+POU3F2	outer_train	inner_val	286	1
+r1_f5	1	5	1101	3105	4105	FOXL2+ZNF318	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r1_f5	1	5	1101	3105	4105	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r1_f5	1	5	1101	3105	4105	IGDCC3+PRTG	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	IGDCC3+TGFBR2	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r1_f5	1	5	1101	3105	4105	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r1_f5	1	5	1101	3105	4105	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r1_f5	1	5	1101	3105	4105	IKZF3+MAPK1	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	IRF1+SET	outer_train	inner_val	367	1
+r1_f5	1	5	1101	3105	4105	KIF18B+KIF2C	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	KLF1+MAP2K6	outer_train	inner_val	222	1
+r1_f5	1	5	1101	3105	4105	KLF1+SET	outer_train	inner_train	541	1
+r1_f5	1	5	1101	3105	4105	KLF1+TGFBR2	outer_train	inner_train	263	1
+r1_f5	1	5	1101	3105	4105	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r1_f5	1	5	1101	3105	4105	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r1_f5	1	5	1101	3105	4105	MAP2K6+SPI1	outer_train	inner_val	242	1
+r1_f5	1	5	1101	3105	4105	MAPK1+PRTG	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r1_f5	1	5	1101	3105	4105	OSR2+PTPN12	outer_train	inner_val	283	1
+r1_f5	1	5	1101	3105	4105	OSR2+UBASH3B	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	PLK4+STIL	outer_train	inner_val	66	1
+r1_f5	1	5	1101	3105	4105	PRTG+TGFBR2	outer_train	inner_train	208	1
+r1_f5	1	5	1101	3105	4105	PTPN12+PTPN9	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	PTPN12+SAMD1	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	PTPN12+SNAI1	outer_train	inner_train	244	1
+r1_f5	1	5	1101	3105	4105	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r1_f5	1	5	1101	3105	4105	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r1_f5	1	5	1101	3105	4105	PTPN12+ZBTB10	outer_train	inner_val	230	1
+r1_f5	1	5	1101	3105	4105	PTPN12+ZBTB25	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r1_f5	1	5	1101	3105	4105	S1PR2+SGK1	outer_train	inner_train	312	1
+r1_f5	1	5	1101	3105	4105	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r1_f5	1	5	1101	3105	4105	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r1_f5	1	5	1101	3105	4105	SAMD1+ZBTB1	outer_train	inner_val	164	1
+r1_f5	1	5	1101	3105	4105	SGK1+TBX2	outer_train	inner_train	287	1
+r1_f5	1	5	1101	3105	4105	SGK1+TBX3	outer_test		0	0
+r1_f5	1	5	1101	3105	4105	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r1_f5	1	5	1101	3105	4105	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r1_f5	1	5	1101	3105	4105	TBX2+TBX3	outer_train	inner_train	969	1
+r1_f5	1	5	1101	3105	4105	UBASH3A+UBASH3B	outer_train	inner_train	426	1
+r1_f5	1	5	1101	3105	4105	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r2_f1	2	1	1102	3106	4106	AHR+FEV	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	AHR+KLF1	outer_train	inner_train	412	1
+r2_f1	2	1	1102	3106	4106	BAK1+BCL2L11	outer_train	inner_train	153	1
+r2_f1	2	1	1102	3106	4106	BAK1+KLF1	outer_train	inner_train	323	1
+r2_f1	2	1	1102	3106	4106	BAK1+TMSB4X	outer_train	inner_train	267	1
+r2_f1	2	1	1102	3106	4106	BCL2L11+TGFBR2	outer_train	inner_val	382	1
+r2_f1	2	1	1102	3106	4106	BPGM+SAMD1	outer_train	inner_train	240	1
+r2_f1	2	1	1102	3106	4106	BPGM+ZBTB1	outer_train	inner_train	283	1
+r2_f1	2	1	1102	3106	4106	C19orf26+TGFBR2	outer_train	inner_val	274	1
+r2_f1	2	1	1102	3106	4106	C3orf72+FOXL2	outer_train	inner_train	49	1
+r2_f1	2	1	1102	3106	4106	CBFA2T3+FEV	outer_train	inner_train	153	1
+r2_f1	2	1	1102	3106	4106	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r2_f1	2	1	1102	3106	4106	CBFA2T3+PRDM1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	CBL+CNN1	outer_train	inner_train	288	1
+r2_f1	2	1	1102	3106	4106	CBL+PTPN12	outer_train	inner_train	257	1
+r2_f1	2	1	1102	3106	4106	CBL+PTPN9	outer_train	inner_train	234	1
+r2_f1	2	1	1102	3106	4106	CBL+TGFBR2	outer_train	inner_train	156	1
+r2_f1	2	1	1102	3106	4106	CBL+UBASH3A	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	CBL+UBASH3B	outer_train	inner_train	326	1
+r2_f1	2	1	1102	3106	4106	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r2_f1	2	1	1102	3106	4106	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r2_f1	2	1	1102	3106	4106	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r2_f1	2	1	1102	3106	4106	CEBPA+CEBPB	outer_train	inner_train	75	1
+r2_f1	2	1	1102	3106	4106	CEBPA+CEBPE	outer_train	inner_val	240	1
+r2_f1	2	1	1102	3106	4106	CEBPA+JUN	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	CEBPA+KLF1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r2_f1	2	1	1102	3106	4106	CEBPB+CEBPE	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	CEBPB+FOSB	outer_train	inner_train	85	1
+r2_f1	2	1	1102	3106	4106	CEBPB+JUN	outer_train	inner_val	52	1
+r2_f1	2	1	1102	3106	4106	CEBPB+LYL1	outer_train	inner_val	159	1
+r2_f1	2	1	1102	3106	4106	CEBPB+MAPK1	outer_train	inner_val	337	1
+r2_f1	2	1	1102	3106	4106	CEBPB+OSR2	outer_train	inner_val	188	1
+r2_f1	2	1	1102	3106	4106	CEBPB+PTPN12	outer_train	inner_train	266	1
+r2_f1	2	1	1102	3106	4106	CEBPE+CNN1	outer_train	inner_train	194	1
+r2_f1	2	1	1102	3106	4106	CEBPE+ETS2	outer_train	inner_train	320	1
+r2_f1	2	1	1102	3106	4106	CEBPE+FOSB	outer_train	inner_train	142	1
+r2_f1	2	1	1102	3106	4106	CEBPE+KLF1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	CEBPE+PTPN12	outer_train	inner_train	317	1
+r2_f1	2	1	1102	3106	4106	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r2_f1	2	1	1102	3106	4106	CEBPE+SET	outer_train	inner_train	529	1
+r2_f1	2	1	1102	3106	4106	CEBPE+SPI1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r2_f1	2	1	1102	3106	4106	CLDN6+KLF1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	CNN1+ETS2	outer_train	inner_train	785	1
+r2_f1	2	1	1102	3106	4106	CNN1+MAPK1	outer_train	inner_train	325	1
+r2_f1	2	1	1102	3106	4106	CNN1+UBASH3A	outer_train	inner_val	144	1
+r2_f1	2	1	1102	3106	4106	CNN1+UBASH3B	outer_train	inner_val	355	1
+r2_f1	2	1	1102	3106	4106	COL2A1+KLF1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	DLX2+SNAI1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	DLX2+ZBTB10	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	DUSP9+ETS2	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r2_f1	2	1	1102	3106	4106	DUSP9+KLF1	outer_train	inner_train	320	1
+r2_f1	2	1	1102	3106	4106	DUSP9+MAPK1	outer_train	inner_train	247	1
+r2_f1	2	1	1102	3106	4106	DUSP9+PRTG	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	DUSP9+SNAI1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	ELMSAN1+LHX1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r2_f1	2	1	1102	3106	4106	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r2_f1	2	1	1102	3106	4106	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r2_f1	2	1	1102	3106	4106	ETS2+IGDCC3	outer_train	inner_train	365	1
+r2_f1	2	1	1102	3106	4106	ETS2+IKZF3	outer_train	inner_train	388	1
+r2_f1	2	1	1102	3106	4106	ETS2+MAP7D1	outer_train	inner_train	265	1
+r2_f1	2	1	1102	3106	4106	ETS2+MAPK1	outer_train	inner_val	432	1
+r2_f1	2	1	1102	3106	4106	ETS2+PRTG	outer_train	inner_train	354	1
+r2_f1	2	1	1102	3106	4106	ETS2+TGFBR2	outer_train	inner_train	275	1
+r2_f1	2	1	1102	3106	4106	FEV+ISL2	outer_train	inner_train	272	1
+r2_f1	2	1	1102	3106	4106	FEV+MAP7D1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	FOSB+IKZF3	outer_train	inner_train	204	1
+r2_f1	2	1	1102	3106	4106	FOSB+OSR2	outer_train	inner_val	324	1
+r2_f1	2	1	1102	3106	4106	FOSB+PTPN12	outer_train	inner_val	291	1
+r2_f1	2	1	1102	3106	4106	FOSB+UBASH3B	outer_train	inner_val	363	1
+r2_f1	2	1	1102	3106	4106	FOXA1+FOXA3	outer_train	inner_val	181	1
+r2_f1	2	1	1102	3106	4106	FOXA1+FOXF1	outer_train	inner_train	237	1
+r2_f1	2	1	1102	3106	4106	FOXA1+FOXL2	outer_train	inner_train	179	1
+r2_f1	2	1	1102	3106	4106	FOXA1+HOXB9	outer_train	inner_train	266	1
+r2_f1	2	1	1102	3106	4106	FOXA1+KLF1	outer_train	inner_train	323	1
+r2_f1	2	1	1102	3106	4106	FOXA3+FOXF1	outer_train	inner_train	146	1
+r2_f1	2	1	1102	3106	4106	FOXA3+FOXL2	outer_train	inner_train	113	1
+r2_f1	2	1	1102	3106	4106	FOXA3+HOXB9	outer_train	inner_train	301	1
+r2_f1	2	1	1102	3106	4106	FOXF1+FOXL2	outer_train	inner_train	173	1
+r2_f1	2	1	1102	3106	4106	FOXF1+HOXB9	outer_train	inner_train	173	1
+r2_f1	2	1	1102	3106	4106	FOXL2+HOXB9	outer_train	inner_train	87	1
+r2_f1	2	1	1102	3106	4106	FOXL2+MEIS1	outer_train	inner_train	177	1
+r2_f1	2	1	1102	3106	4106	FOXL2+POU3F2	outer_train	inner_train	286	1
+r2_f1	2	1	1102	3106	4106	FOXL2+ZNF318	outer_train	inner_val	197	1
+r2_f1	2	1	1102	3106	4106	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r2_f1	2	1	1102	3106	4106	IGDCC3+MAPK1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	IGDCC3+PRTG	outer_train	inner_train	108	1
+r2_f1	2	1	1102	3106	4106	IGDCC3+TGFBR2	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r2_f1	2	1	1102	3106	4106	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r2_f1	2	1	1102	3106	4106	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r2_f1	2	1	1102	3106	4106	IKZF3+MAPK1	outer_train	inner_train	264	1
+r2_f1	2	1	1102	3106	4106	IRF1+SET	outer_train	inner_train	367	1
+r2_f1	2	1	1102	3106	4106	KIF18B+KIF2C	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	KLF1+MAP2K6	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	KLF1+SET	outer_train	inner_train	541	1
+r2_f1	2	1	1102	3106	4106	KLF1+TGFBR2	outer_train	inner_val	263	1
+r2_f1	2	1	1102	3106	4106	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r2_f1	2	1	1102	3106	4106	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r2_f1	2	1	1102	3106	4106	MAP2K6+SPI1	outer_train	inner_val	242	1
+r2_f1	2	1	1102	3106	4106	MAPK1+PRTG	outer_train	inner_val	380	1
+r2_f1	2	1	1102	3106	4106	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r2_f1	2	1	1102	3106	4106	OSR2+PTPN12	outer_train	inner_train	283	1
+r2_f1	2	1	1102	3106	4106	OSR2+UBASH3B	outer_train	inner_val	677	1
+r2_f1	2	1	1102	3106	4106	PLK4+STIL	outer_train	inner_train	66	1
+r2_f1	2	1	1102	3106	4106	PRTG+TGFBR2	outer_train	inner_val	208	1
+r2_f1	2	1	1102	3106	4106	PTPN12+PTPN9	outer_train	inner_train	295	1
+r2_f1	2	1	1102	3106	4106	PTPN12+SAMD1	outer_train	inner_train	292	1
+r2_f1	2	1	1102	3106	4106	PTPN12+SNAI1	outer_train	inner_train	244	1
+r2_f1	2	1	1102	3106	4106	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r2_f1	2	1	1102	3106	4106	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r2_f1	2	1	1102	3106	4106	PTPN12+ZBTB10	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r2_f1	2	1	1102	3106	4106	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r2_f1	2	1	1102	3106	4106	S1PR2+SGK1	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	SAMD1+TGFBR2	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r2_f1	2	1	1102	3106	4106	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r2_f1	2	1	1102	3106	4106	SGK1+TBX2	outer_train	inner_train	287	1
+r2_f1	2	1	1102	3106	4106	SGK1+TBX3	outer_train	inner_train	243	1
+r2_f1	2	1	1102	3106	4106	SNAI1+UBASH3B	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r2_f1	2	1	1102	3106	4106	TBX2+TBX3	outer_train	inner_train	969	1
+r2_f1	2	1	1102	3106	4106	UBASH3A+UBASH3B	outer_test		0	0
+r2_f1	2	1	1102	3106	4106	UBASH3B+ZBTB25	outer_train	inner_val	224	1
+r2_f2	2	2	1102	3107	4107	AHR+FEV	outer_train	inner_val	264	1
+r2_f2	2	2	1102	3107	4107	AHR+KLF1	outer_train	inner_train	412	1
+r2_f2	2	2	1102	3107	4107	BAK1+BCL2L11	outer_train	inner_train	153	1
+r2_f2	2	2	1102	3107	4107	BAK1+KLF1	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	BAK1+TMSB4X	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r2_f2	2	2	1102	3107	4107	BPGM+SAMD1	outer_train	inner_train	240	1
+r2_f2	2	2	1102	3107	4107	BPGM+ZBTB1	outer_train	inner_train	283	1
+r2_f2	2	2	1102	3107	4107	C19orf26+TGFBR2	outer_train	inner_val	274	1
+r2_f2	2	2	1102	3107	4107	C3orf72+FOXL2	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	CBFA2T3+FEV	outer_train	inner_val	153	1
+r2_f2	2	2	1102	3107	4107	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r2_f2	2	2	1102	3107	4107	CBFA2T3+PRDM1	outer_train	inner_train	109	1
+r2_f2	2	2	1102	3107	4107	CBL+CNN1	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	CBL+PTPN12	outer_train	inner_train	257	1
+r2_f2	2	2	1102	3107	4107	CBL+PTPN9	outer_train	inner_train	234	1
+r2_f2	2	2	1102	3107	4107	CBL+TGFBR2	outer_train	inner_train	156	1
+r2_f2	2	2	1102	3107	4107	CBL+UBASH3A	outer_train	inner_val	50	1
+r2_f2	2	2	1102	3107	4107	CBL+UBASH3B	outer_train	inner_train	326	1
+r2_f2	2	2	1102	3107	4107	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r2_f2	2	2	1102	3107	4107	CDKN1A+CDKN1C	outer_train	inner_val	80	1
+r2_f2	2	2	1102	3107	4107	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r2_f2	2	2	1102	3107	4107	CEBPA+CEBPB	outer_train	inner_train	75	1
+r2_f2	2	2	1102	3107	4107	CEBPA+CEBPE	outer_train	inner_train	240	1
+r2_f2	2	2	1102	3107	4107	CEBPA+JUN	outer_train	inner_val	70	1
+r2_f2	2	2	1102	3107	4107	CEBPA+KLF1	outer_train	inner_val	308	1
+r2_f2	2	2	1102	3107	4107	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r2_f2	2	2	1102	3107	4107	CEBPB+CEBPE	outer_train	inner_train	111	1
+r2_f2	2	2	1102	3107	4107	CEBPB+FOSB	outer_train	inner_val	85	1
+r2_f2	2	2	1102	3107	4107	CEBPB+JUN	outer_train	inner_train	52	1
+r2_f2	2	2	1102	3107	4107	CEBPB+LYL1	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	CEBPB+MAPK1	outer_train	inner_train	337	1
+r2_f2	2	2	1102	3107	4107	CEBPB+OSR2	outer_train	inner_train	188	1
+r2_f2	2	2	1102	3107	4107	CEBPB+PTPN12	outer_train	inner_train	266	1
+r2_f2	2	2	1102	3107	4107	CEBPE+CNN1	outer_train	inner_val	194	1
+r2_f2	2	2	1102	3107	4107	CEBPE+ETS2	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	CEBPE+FOSB	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	CEBPE+KLF1	outer_train	inner_val	389	1
+r2_f2	2	2	1102	3107	4107	CEBPE+PTPN12	outer_train	inner_train	317	1
+r2_f2	2	2	1102	3107	4107	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r2_f2	2	2	1102	3107	4107	CEBPE+SET	outer_train	inner_train	529	1
+r2_f2	2	2	1102	3107	4107	CEBPE+SPI1	outer_train	inner_train	175	1
+r2_f2	2	2	1102	3107	4107	CEBPE+ZC3HAV1	outer_train	inner_val	346	1
+r2_f2	2	2	1102	3107	4107	CLDN6+KLF1	outer_train	inner_train	215	1
+r2_f2	2	2	1102	3107	4107	CNN1+ETS2	outer_train	inner_train	785	1
+r2_f2	2	2	1102	3107	4107	CNN1+MAPK1	outer_train	inner_train	325	1
+r2_f2	2	2	1102	3107	4107	CNN1+UBASH3A	outer_train	inner_train	144	1
+r2_f2	2	2	1102	3107	4107	CNN1+UBASH3B	outer_train	inner_val	355	1
+r2_f2	2	2	1102	3107	4107	COL2A1+KLF1	outer_train	inner_train	251	1
+r2_f2	2	2	1102	3107	4107	DLX2+SNAI1	outer_train	inner_val	107	1
+r2_f2	2	2	1102	3107	4107	DLX2+ZBTB10	outer_train	inner_train	74	1
+r2_f2	2	2	1102	3107	4107	DUSP9+ETS2	outer_train	inner_train	698	1
+r2_f2	2	2	1102	3107	4107	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r2_f2	2	2	1102	3107	4107	DUSP9+KLF1	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	DUSP9+MAPK1	outer_train	inner_train	247	1
+r2_f2	2	2	1102	3107	4107	DUSP9+PRTG	outer_train	inner_train	238	1
+r2_f2	2	2	1102	3107	4107	DUSP9+SNAI1	outer_train	inner_train	168	1
+r2_f2	2	2	1102	3107	4107	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r2_f2	2	2	1102	3107	4107	ELMSAN1+MAP2K3	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	ELMSAN1+MAP2K6	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	ELMSAN1+ZBTB10	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	ETS2+IGDCC3	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	ETS2+IKZF3	outer_train	inner_train	388	1
+r2_f2	2	2	1102	3107	4107	ETS2+MAP7D1	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	ETS2+MAPK1	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	ETS2+PRTG	outer_train	inner_train	354	1
+r2_f2	2	2	1102	3107	4107	ETS2+TGFBR2	outer_train	inner_train	275	1
+r2_f2	2	2	1102	3107	4107	FEV+ISL2	outer_train	inner_val	272	1
+r2_f2	2	2	1102	3107	4107	FEV+MAP7D1	outer_train	inner_train	246	1
+r2_f2	2	2	1102	3107	4107	FOSB+IKZF3	outer_train	inner_train	204	1
+r2_f2	2	2	1102	3107	4107	FOSB+OSR2	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	FOSB+PTPN12	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	FOSB+UBASH3B	outer_train	inner_train	363	1
+r2_f2	2	2	1102	3107	4107	FOXA1+FOXA3	outer_train	inner_train	181	1
+r2_f2	2	2	1102	3107	4107	FOXA1+FOXF1	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	FOXA1+FOXL2	outer_train	inner_train	179	1
+r2_f2	2	2	1102	3107	4107	FOXA1+HOXB9	outer_train	inner_train	266	1
+r2_f2	2	2	1102	3107	4107	FOXA1+KLF1	outer_train	inner_train	323	1
+r2_f2	2	2	1102	3107	4107	FOXA3+FOXF1	outer_train	inner_val	146	1
+r2_f2	2	2	1102	3107	4107	FOXA3+FOXL2	outer_train	inner_train	113	1
+r2_f2	2	2	1102	3107	4107	FOXA3+HOXB9	outer_train	inner_train	301	1
+r2_f2	2	2	1102	3107	4107	FOXF1+FOXL2	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	FOXF1+HOXB9	outer_train	inner_train	173	1
+r2_f2	2	2	1102	3107	4107	FOXL2+HOXB9	outer_train	inner_train	87	1
+r2_f2	2	2	1102	3107	4107	FOXL2+MEIS1	outer_train	inner_val	177	1
+r2_f2	2	2	1102	3107	4107	FOXL2+POU3F2	outer_train	inner_train	286	1
+r2_f2	2	2	1102	3107	4107	FOXL2+ZNF318	outer_train	inner_train	197	1
+r2_f2	2	2	1102	3107	4107	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r2_f2	2	2	1102	3107	4107	IGDCC3+MAPK1	outer_train	inner_val	293	1
+r2_f2	2	2	1102	3107	4107	IGDCC3+PRTG	outer_train	inner_train	108	1
+r2_f2	2	2	1102	3107	4107	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r2_f2	2	2	1102	3107	4107	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r2_f2	2	2	1102	3107	4107	IKZF3+MAP2K3	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	IKZF3+MAP2K6	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	IKZF3+MAPK1	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	IRF1+SET	outer_train	inner_train	367	1
+r2_f2	2	2	1102	3107	4107	KIF18B+KIF2C	outer_train	inner_train	83	1
+r2_f2	2	2	1102	3107	4107	KLF1+MAP2K6	outer_train	inner_train	222	1
+r2_f2	2	2	1102	3107	4107	KLF1+SET	outer_train	inner_train	541	1
+r2_f2	2	2	1102	3107	4107	KLF1+TGFBR2	outer_train	inner_val	263	1
+r2_f2	2	2	1102	3107	4107	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r2_f2	2	2	1102	3107	4107	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r2_f2	2	2	1102	3107	4107	MAP2K6+SPI1	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	MAPK1+PRTG	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	MAPK1+TGFBR2	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	OSR2+PTPN12	outer_train	inner_train	283	1
+r2_f2	2	2	1102	3107	4107	OSR2+UBASH3B	outer_train	inner_train	677	1
+r2_f2	2	2	1102	3107	4107	PLK4+STIL	outer_train	inner_train	66	1
+r2_f2	2	2	1102	3107	4107	PRTG+TGFBR2	outer_train	inner_train	208	1
+r2_f2	2	2	1102	3107	4107	PTPN12+PTPN9	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	PTPN12+SAMD1	outer_train	inner_train	292	1
+r2_f2	2	2	1102	3107	4107	PTPN12+SNAI1	outer_train	inner_train	244	1
+r2_f2	2	2	1102	3107	4107	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r2_f2	2	2	1102	3107	4107	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r2_f2	2	2	1102	3107	4107	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r2_f2	2	2	1102	3107	4107	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r2_f2	2	2	1102	3107	4107	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r2_f2	2	2	1102	3107	4107	S1PR2+SGK1	outer_train	inner_train	312	1
+r2_f2	2	2	1102	3107	4107	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r2_f2	2	2	1102	3107	4107	SAMD1+UBASH3B	outer_train	inner_val	209	1
+r2_f2	2	2	1102	3107	4107	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r2_f2	2	2	1102	3107	4107	SGK1+TBX2	outer_test		0	0
+r2_f2	2	2	1102	3107	4107	SGK1+TBX3	outer_train	inner_train	243	1
+r2_f2	2	2	1102	3107	4107	SNAI1+UBASH3B	outer_train	inner_val	256	1
+r2_f2	2	2	1102	3107	4107	SNAI1+ZBTB10	outer_train	inner_val	85	1
+r2_f2	2	2	1102	3107	4107	TBX2+TBX3	outer_train	inner_train	969	1
+r2_f2	2	2	1102	3107	4107	UBASH3A+UBASH3B	outer_train	inner_train	426	1
+r2_f2	2	2	1102	3107	4107	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r2_f3	2	3	1102	3108	4108	AHR+FEV	outer_train	inner_train	264	1
+r2_f3	2	3	1102	3108	4108	AHR+KLF1	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	BAK1+BCL2L11	outer_train	inner_train	153	1
+r2_f3	2	3	1102	3108	4108	BAK1+KLF1	outer_train	inner_train	323	1
+r2_f3	2	3	1102	3108	4108	BAK1+TMSB4X	outer_train	inner_train	267	1
+r2_f3	2	3	1102	3108	4108	BCL2L11+TGFBR2	outer_train	inner_val	382	1
+r2_f3	2	3	1102	3108	4108	BPGM+SAMD1	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	BPGM+ZBTB1	outer_train	inner_train	283	1
+r2_f3	2	3	1102	3108	4108	C19orf26+TGFBR2	outer_train	inner_val	274	1
+r2_f3	2	3	1102	3108	4108	C3orf72+FOXL2	outer_train	inner_val	49	1
+r2_f3	2	3	1102	3108	4108	CBFA2T3+FEV	outer_train	inner_train	153	1
+r2_f3	2	3	1102	3108	4108	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r2_f3	2	3	1102	3108	4108	CBFA2T3+PRDM1	outer_train	inner_train	109	1
+r2_f3	2	3	1102	3108	4108	CBL+CNN1	outer_train	inner_train	288	1
+r2_f3	2	3	1102	3108	4108	CBL+PTPN12	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CBL+PTPN9	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CBL+TGFBR2	outer_train	inner_train	156	1
+r2_f3	2	3	1102	3108	4108	CBL+UBASH3A	outer_train	inner_train	50	1
+r2_f3	2	3	1102	3108	4108	CBL+UBASH3B	outer_train	inner_train	326	1
+r2_f3	2	3	1102	3108	4108	CDKN1A+CDKN1B	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CDKN1A+CDKN1C	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r2_f3	2	3	1102	3108	4108	CEBPA+CEBPB	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CEBPA+CEBPE	outer_train	inner_train	240	1
+r2_f3	2	3	1102	3108	4108	CEBPA+JUN	outer_train	inner_train	70	1
+r2_f3	2	3	1102	3108	4108	CEBPA+KLF1	outer_train	inner_val	308	1
+r2_f3	2	3	1102	3108	4108	CEBPA+ZC3HAV1	outer_train	inner_val	124	1
+r2_f3	2	3	1102	3108	4108	CEBPB+CEBPE	outer_train	inner_train	111	1
+r2_f3	2	3	1102	3108	4108	CEBPB+FOSB	outer_train	inner_train	85	1
+r2_f3	2	3	1102	3108	4108	CEBPB+JUN	outer_train	inner_train	52	1
+r2_f3	2	3	1102	3108	4108	CEBPB+LYL1	outer_train	inner_train	159	1
+r2_f3	2	3	1102	3108	4108	CEBPB+MAPK1	outer_train	inner_train	337	1
+r2_f3	2	3	1102	3108	4108	CEBPB+OSR2	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CEBPB+PTPN12	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CEBPE+CNN1	outer_train	inner_train	194	1
+r2_f3	2	3	1102	3108	4108	CEBPE+ETS2	outer_train	inner_train	320	1
+r2_f3	2	3	1102	3108	4108	CEBPE+FOSB	outer_train	inner_train	142	1
+r2_f3	2	3	1102	3108	4108	CEBPE+KLF1	outer_train	inner_val	389	1
+r2_f3	2	3	1102	3108	4108	CEBPE+PTPN12	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CEBPE+RUNX1T1	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CEBPE+SET	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CEBPE+SPI1	outer_train	inner_val	175	1
+r2_f3	2	3	1102	3108	4108	CEBPE+ZC3HAV1	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	CLDN6+KLF1	outer_train	inner_train	215	1
+r2_f3	2	3	1102	3108	4108	CNN1+ETS2	outer_train	inner_train	785	1
+r2_f3	2	3	1102	3108	4108	CNN1+MAPK1	outer_train	inner_train	325	1
+r2_f3	2	3	1102	3108	4108	CNN1+UBASH3A	outer_train	inner_train	144	1
+r2_f3	2	3	1102	3108	4108	CNN1+UBASH3B	outer_train	inner_train	355	1
+r2_f3	2	3	1102	3108	4108	COL2A1+KLF1	outer_train	inner_val	251	1
+r2_f3	2	3	1102	3108	4108	DLX2+SNAI1	outer_train	inner_train	107	1
+r2_f3	2	3	1102	3108	4108	DLX2+ZBTB10	outer_train	inner_train	74	1
+r2_f3	2	3	1102	3108	4108	DUSP9+ETS2	outer_train	inner_train	698	1
+r2_f3	2	3	1102	3108	4108	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r2_f3	2	3	1102	3108	4108	DUSP9+KLF1	outer_train	inner_train	320	1
+r2_f3	2	3	1102	3108	4108	DUSP9+MAPK1	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	DUSP9+PRTG	outer_train	inner_train	238	1
+r2_f3	2	3	1102	3108	4108	DUSP9+SNAI1	outer_train	inner_val	168	1
+r2_f3	2	3	1102	3108	4108	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r2_f3	2	3	1102	3108	4108	ELMSAN1+MAP2K3	outer_train	inner_val	484	1
+r2_f3	2	3	1102	3108	4108	ELMSAN1+MAP2K6	outer_train	inner_val	365	1
+r2_f3	2	3	1102	3108	4108	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r2_f3	2	3	1102	3108	4108	ETS2+IGDCC3	outer_train	inner_train	365	1
+r2_f3	2	3	1102	3108	4108	ETS2+IKZF3	outer_train	inner_train	388	1
+r2_f3	2	3	1102	3108	4108	ETS2+MAP7D1	outer_train	inner_train	265	1
+r2_f3	2	3	1102	3108	4108	ETS2+MAPK1	outer_train	inner_train	432	1
+r2_f3	2	3	1102	3108	4108	ETS2+PRTG	outer_train	inner_val	354	1
+r2_f3	2	3	1102	3108	4108	ETS2+TGFBR2	outer_train	inner_val	275	1
+r2_f3	2	3	1102	3108	4108	FEV+ISL2	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	FEV+MAP7D1	outer_train	inner_train	246	1
+r2_f3	2	3	1102	3108	4108	FOSB+IKZF3	outer_train	inner_train	204	1
+r2_f3	2	3	1102	3108	4108	FOSB+OSR2	outer_train	inner_train	324	1
+r2_f3	2	3	1102	3108	4108	FOSB+PTPN12	outer_train	inner_train	291	1
+r2_f3	2	3	1102	3108	4108	FOSB+UBASH3B	outer_train	inner_val	363	1
+r2_f3	2	3	1102	3108	4108	FOXA1+FOXA3	outer_train	inner_val	181	1
+r2_f3	2	3	1102	3108	4108	FOXA1+FOXF1	outer_train	inner_train	237	1
+r2_f3	2	3	1102	3108	4108	FOXA1+FOXL2	outer_train	inner_val	179	1
+r2_f3	2	3	1102	3108	4108	FOXA1+HOXB9	outer_train	inner_val	266	1
+r2_f3	2	3	1102	3108	4108	FOXA1+KLF1	outer_train	inner_val	323	1
+r2_f3	2	3	1102	3108	4108	FOXA3+FOXF1	outer_train	inner_train	146	1
+r2_f3	2	3	1102	3108	4108	FOXA3+FOXL2	outer_train	inner_train	113	1
+r2_f3	2	3	1102	3108	4108	FOXA3+HOXB9	outer_train	inner_train	301	1
+r2_f3	2	3	1102	3108	4108	FOXF1+FOXL2	outer_train	inner_train	173	1
+r2_f3	2	3	1102	3108	4108	FOXF1+HOXB9	outer_train	inner_train	173	1
+r2_f3	2	3	1102	3108	4108	FOXL2+HOXB9	outer_train	inner_train	87	1
+r2_f3	2	3	1102	3108	4108	FOXL2+MEIS1	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	FOXL2+POU3F2	outer_train	inner_val	286	1
+r2_f3	2	3	1102	3108	4108	FOXL2+ZNF318	outer_train	inner_train	197	1
+r2_f3	2	3	1102	3108	4108	HOXC13+ZC3HAV1	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r2_f3	2	3	1102	3108	4108	IGDCC3+PRTG	outer_train	inner_train	108	1
+r2_f3	2	3	1102	3108	4108	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r2_f3	2	3	1102	3108	4108	IGDCC3+ZBTB25	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r2_f3	2	3	1102	3108	4108	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r2_f3	2	3	1102	3108	4108	IKZF3+MAPK1	outer_train	inner_train	264	1
+r2_f3	2	3	1102	3108	4108	IRF1+SET	outer_train	inner_train	367	1
+r2_f3	2	3	1102	3108	4108	KIF18B+KIF2C	outer_train	inner_train	83	1
+r2_f3	2	3	1102	3108	4108	KLF1+MAP2K6	outer_train	inner_train	222	1
+r2_f3	2	3	1102	3108	4108	KLF1+SET	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	KLF1+TGFBR2	outer_train	inner_train	263	1
+r2_f3	2	3	1102	3108	4108	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r2_f3	2	3	1102	3108	4108	MAP2K3+SLC38A2	outer_train	inner_val	297	1
+r2_f3	2	3	1102	3108	4108	MAP2K6+SPI1	outer_train	inner_train	242	1
+r2_f3	2	3	1102	3108	4108	MAPK1+PRTG	outer_train	inner_train	380	1
+r2_f3	2	3	1102	3108	4108	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r2_f3	2	3	1102	3108	4108	OSR2+PTPN12	outer_train	inner_train	283	1
+r2_f3	2	3	1102	3108	4108	OSR2+UBASH3B	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	PLK4+STIL	outer_train	inner_train	66	1
+r2_f3	2	3	1102	3108	4108	PRTG+TGFBR2	outer_train	inner_train	208	1
+r2_f3	2	3	1102	3108	4108	PTPN12+PTPN9	outer_train	inner_train	295	1
+r2_f3	2	3	1102	3108	4108	PTPN12+SAMD1	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	PTPN12+SNAI1	outer_train	inner_train	244	1
+r2_f3	2	3	1102	3108	4108	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r2_f3	2	3	1102	3108	4108	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r2_f3	2	3	1102	3108	4108	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r2_f3	2	3	1102	3108	4108	PTPN12+ZBTB25	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	PTPN9+UBASH3B	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	S1PR2+SGK1	outer_train	inner_train	312	1
+r2_f3	2	3	1102	3108	4108	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r2_f3	2	3	1102	3108	4108	SAMD1+UBASH3B	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	SAMD1+ZBTB1	outer_train	inner_val	164	1
+r2_f3	2	3	1102	3108	4108	SGK1+TBX2	outer_train	inner_train	287	1
+r2_f3	2	3	1102	3108	4108	SGK1+TBX3	outer_test		0	0
+r2_f3	2	3	1102	3108	4108	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r2_f3	2	3	1102	3108	4108	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r2_f3	2	3	1102	3108	4108	TBX2+TBX3	outer_train	inner_train	969	1
+r2_f3	2	3	1102	3108	4108	UBASH3A+UBASH3B	outer_train	inner_train	426	1
+r2_f3	2	3	1102	3108	4108	UBASH3B+ZBTB25	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	AHR+FEV	outer_train	inner_train	264	1
+r2_f4	2	4	1102	3109	4109	AHR+KLF1	outer_train	inner_val	412	1
+r2_f4	2	4	1102	3109	4109	BAK1+BCL2L11	outer_train	inner_val	153	1
+r2_f4	2	4	1102	3109	4109	BAK1+KLF1	outer_train	inner_train	323	1
+r2_f4	2	4	1102	3109	4109	BAK1+TMSB4X	outer_train	inner_train	267	1
+r2_f4	2	4	1102	3109	4109	BCL2L11+TGFBR2	outer_train	inner_val	382	1
+r2_f4	2	4	1102	3109	4109	BPGM+SAMD1	outer_train	inner_train	240	1
+r2_f4	2	4	1102	3109	4109	BPGM+ZBTB1	outer_train	inner_val	283	1
+r2_f4	2	4	1102	3109	4109	C19orf26+TGFBR2	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	C3orf72+FOXL2	outer_train	inner_train	49	1
+r2_f4	2	4	1102	3109	4109	CBFA2T3+FEV	outer_train	inner_train	153	1
+r2_f4	2	4	1102	3109	4109	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r2_f4	2	4	1102	3109	4109	CBFA2T3+PRDM1	outer_train	inner_val	109	1
+r2_f4	2	4	1102	3109	4109	CBL+CNN1	outer_train	inner_train	288	1
+r2_f4	2	4	1102	3109	4109	CBL+PTPN12	outer_train	inner_train	257	1
+r2_f4	2	4	1102	3109	4109	CBL+PTPN9	outer_train	inner_val	234	1
+r2_f4	2	4	1102	3109	4109	CBL+TGFBR2	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	CBL+UBASH3A	outer_train	inner_train	50	1
+r2_f4	2	4	1102	3109	4109	CBL+UBASH3B	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r2_f4	2	4	1102	3109	4109	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r2_f4	2	4	1102	3109	4109	CDKN1B+CDKN1C	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	CEBPA+CEBPB	outer_train	inner_train	75	1
+r2_f4	2	4	1102	3109	4109	CEBPA+CEBPE	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	CEBPA+JUN	outer_train	inner_train	70	1
+r2_f4	2	4	1102	3109	4109	CEBPA+KLF1	outer_train	inner_train	308	1
+r2_f4	2	4	1102	3109	4109	CEBPA+ZC3HAV1	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	CEBPB+CEBPE	outer_train	inner_train	111	1
+r2_f4	2	4	1102	3109	4109	CEBPB+FOSB	outer_train	inner_train	85	1
+r2_f4	2	4	1102	3109	4109	CEBPB+JUN	outer_train	inner_train	52	1
+r2_f4	2	4	1102	3109	4109	CEBPB+LYL1	outer_train	inner_val	159	1
+r2_f4	2	4	1102	3109	4109	CEBPB+MAPK1	outer_train	inner_train	337	1
+r2_f4	2	4	1102	3109	4109	CEBPB+OSR2	outer_train	inner_train	188	1
+r2_f4	2	4	1102	3109	4109	CEBPB+PTPN12	outer_train	inner_train	266	1
+r2_f4	2	4	1102	3109	4109	CEBPE+CNN1	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	CEBPE+ETS2	outer_train	inner_train	320	1
+r2_f4	2	4	1102	3109	4109	CEBPE+FOSB	outer_train	inner_val	142	1
+r2_f4	2	4	1102	3109	4109	CEBPE+KLF1	outer_train	inner_train	389	1
+r2_f4	2	4	1102	3109	4109	CEBPE+PTPN12	outer_train	inner_train	317	1
+r2_f4	2	4	1102	3109	4109	CEBPE+RUNX1T1	outer_train	inner_val	1030	1
+r2_f4	2	4	1102	3109	4109	CEBPE+SET	outer_train	inner_train	529	1
+r2_f4	2	4	1102	3109	4109	CEBPE+SPI1	outer_train	inner_train	175	1
+r2_f4	2	4	1102	3109	4109	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r2_f4	2	4	1102	3109	4109	CLDN6+KLF1	outer_train	inner_train	215	1
+r2_f4	2	4	1102	3109	4109	CNN1+ETS2	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	CNN1+MAPK1	outer_train	inner_train	325	1
+r2_f4	2	4	1102	3109	4109	CNN1+UBASH3A	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	CNN1+UBASH3B	outer_train	inner_val	355	1
+r2_f4	2	4	1102	3109	4109	COL2A1+KLF1	outer_train	inner_train	251	1
+r2_f4	2	4	1102	3109	4109	DLX2+SNAI1	outer_train	inner_train	107	1
+r2_f4	2	4	1102	3109	4109	DLX2+ZBTB10	outer_train	inner_val	74	1
+r2_f4	2	4	1102	3109	4109	DUSP9+ETS2	outer_train	inner_val	698	1
+r2_f4	2	4	1102	3109	4109	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r2_f4	2	4	1102	3109	4109	DUSP9+KLF1	outer_train	inner_train	320	1
+r2_f4	2	4	1102	3109	4109	DUSP9+MAPK1	outer_train	inner_val	247	1
+r2_f4	2	4	1102	3109	4109	DUSP9+PRTG	outer_train	inner_train	238	1
+r2_f4	2	4	1102	3109	4109	DUSP9+SNAI1	outer_train	inner_val	168	1
+r2_f4	2	4	1102	3109	4109	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r2_f4	2	4	1102	3109	4109	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r2_f4	2	4	1102	3109	4109	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r2_f4	2	4	1102	3109	4109	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r2_f4	2	4	1102	3109	4109	ETS2+IGDCC3	outer_train	inner_val	365	1
+r2_f4	2	4	1102	3109	4109	ETS2+IKZF3	outer_train	inner_train	388	1
+r2_f4	2	4	1102	3109	4109	ETS2+MAP7D1	outer_train	inner_train	265	1
+r2_f4	2	4	1102	3109	4109	ETS2+MAPK1	outer_train	inner_train	432	1
+r2_f4	2	4	1102	3109	4109	ETS2+PRTG	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	ETS2+TGFBR2	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	FEV+ISL2	outer_train	inner_train	272	1
+r2_f4	2	4	1102	3109	4109	FEV+MAP7D1	outer_train	inner_train	246	1
+r2_f4	2	4	1102	3109	4109	FOSB+IKZF3	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	FOSB+OSR2	outer_train	inner_train	324	1
+r2_f4	2	4	1102	3109	4109	FOSB+PTPN12	outer_train	inner_train	291	1
+r2_f4	2	4	1102	3109	4109	FOSB+UBASH3B	outer_train	inner_val	363	1
+r2_f4	2	4	1102	3109	4109	FOXA1+FOXA3	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	FOXA1+FOXF1	outer_train	inner_train	237	1
+r2_f4	2	4	1102	3109	4109	FOXA1+FOXL2	outer_train	inner_train	179	1
+r2_f4	2	4	1102	3109	4109	FOXA1+HOXB9	outer_train	inner_train	266	1
+r2_f4	2	4	1102	3109	4109	FOXA1+KLF1	outer_train	inner_train	323	1
+r2_f4	2	4	1102	3109	4109	FOXA3+FOXF1	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	FOXA3+FOXL2	outer_train	inner_train	113	1
+r2_f4	2	4	1102	3109	4109	FOXA3+HOXB9	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	FOXF1+FOXL2	outer_train	inner_train	173	1
+r2_f4	2	4	1102	3109	4109	FOXF1+HOXB9	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	FOXL2+HOXB9	outer_train	inner_train	87	1
+r2_f4	2	4	1102	3109	4109	FOXL2+MEIS1	outer_train	inner_train	177	1
+r2_f4	2	4	1102	3109	4109	FOXL2+POU3F2	outer_train	inner_train	286	1
+r2_f4	2	4	1102	3109	4109	FOXL2+ZNF318	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r2_f4	2	4	1102	3109	4109	IGDCC3+MAPK1	outer_train	inner_val	293	1
+r2_f4	2	4	1102	3109	4109	IGDCC3+PRTG	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r2_f4	2	4	1102	3109	4109	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r2_f4	2	4	1102	3109	4109	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r2_f4	2	4	1102	3109	4109	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r2_f4	2	4	1102	3109	4109	IKZF3+MAPK1	outer_train	inner_train	264	1
+r2_f4	2	4	1102	3109	4109	IRF1+SET	outer_train	inner_train	367	1
+r2_f4	2	4	1102	3109	4109	KIF18B+KIF2C	outer_train	inner_train	83	1
+r2_f4	2	4	1102	3109	4109	KLF1+MAP2K6	outer_train	inner_val	222	1
+r2_f4	2	4	1102	3109	4109	KLF1+SET	outer_train	inner_train	541	1
+r2_f4	2	4	1102	3109	4109	KLF1+TGFBR2	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	MAP2K3+MAP2K6	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	MAP2K3+SLC38A2	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	MAP2K6+SPI1	outer_train	inner_val	242	1
+r2_f4	2	4	1102	3109	4109	MAPK1+PRTG	outer_train	inner_train	380	1
+r2_f4	2	4	1102	3109	4109	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r2_f4	2	4	1102	3109	4109	OSR2+PTPN12	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	OSR2+UBASH3B	outer_train	inner_train	677	1
+r2_f4	2	4	1102	3109	4109	PLK4+STIL	outer_train	inner_train	66	1
+r2_f4	2	4	1102	3109	4109	PRTG+TGFBR2	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	PTPN12+PTPN9	outer_train	inner_train	295	1
+r2_f4	2	4	1102	3109	4109	PTPN12+SAMD1	outer_train	inner_train	292	1
+r2_f4	2	4	1102	3109	4109	PTPN12+SNAI1	outer_train	inner_train	244	1
+r2_f4	2	4	1102	3109	4109	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r2_f4	2	4	1102	3109	4109	PTPN12+UBASH3B	outer_train	inner_val	260	1
+r2_f4	2	4	1102	3109	4109	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r2_f4	2	4	1102	3109	4109	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r2_f4	2	4	1102	3109	4109	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r2_f4	2	4	1102	3109	4109	S1PR2+SGK1	outer_train	inner_train	312	1
+r2_f4	2	4	1102	3109	4109	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r2_f4	2	4	1102	3109	4109	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r2_f4	2	4	1102	3109	4109	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r2_f4	2	4	1102	3109	4109	SGK1+TBX2	outer_train	inner_train	287	1
+r2_f4	2	4	1102	3109	4109	SGK1+TBX3	outer_train	inner_train	243	1
+r2_f4	2	4	1102	3109	4109	SNAI1+UBASH3B	outer_train	inner_val	256	1
+r2_f4	2	4	1102	3109	4109	SNAI1+ZBTB10	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	TBX2+TBX3	outer_test		0	0
+r2_f4	2	4	1102	3109	4109	UBASH3A+UBASH3B	outer_train	inner_train	426	1
+r2_f4	2	4	1102	3109	4109	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r2_f5	2	5	1102	3110	4110	AHR+FEV	outer_train	inner_train	264	1
+r2_f5	2	5	1102	3110	4110	AHR+KLF1	outer_train	inner_train	412	1
+r2_f5	2	5	1102	3110	4110	BAK1+BCL2L11	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	BAK1+KLF1	outer_train	inner_train	323	1
+r2_f5	2	5	1102	3110	4110	BAK1+TMSB4X	outer_train	inner_train	267	1
+r2_f5	2	5	1102	3110	4110	BCL2L11+TGFBR2	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	BPGM+SAMD1	outer_train	inner_train	240	1
+r2_f5	2	5	1102	3110	4110	BPGM+ZBTB1	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	C19orf26+TGFBR2	outer_train	inner_val	274	1
+r2_f5	2	5	1102	3110	4110	C3orf72+FOXL2	outer_train	inner_train	49	1
+r2_f5	2	5	1102	3110	4110	CBFA2T3+FEV	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	CBFA2T3+POU3F2	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	CBFA2T3+PRDM1	outer_train	inner_val	109	1
+r2_f5	2	5	1102	3110	4110	CBL+CNN1	outer_train	inner_train	288	1
+r2_f5	2	5	1102	3110	4110	CBL+PTPN12	outer_train	inner_train	257	1
+r2_f5	2	5	1102	3110	4110	CBL+PTPN9	outer_train	inner_train	234	1
+r2_f5	2	5	1102	3110	4110	CBL+TGFBR2	outer_train	inner_train	156	1
+r2_f5	2	5	1102	3110	4110	CBL+UBASH3A	outer_train	inner_train	50	1
+r2_f5	2	5	1102	3110	4110	CBL+UBASH3B	outer_train	inner_train	326	1
+r2_f5	2	5	1102	3110	4110	CDKN1A+CDKN1B	outer_train	inner_val	98	1
+r2_f5	2	5	1102	3110	4110	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r2_f5	2	5	1102	3110	4110	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r2_f5	2	5	1102	3110	4110	CEBPA+CEBPB	outer_train	inner_train	75	1
+r2_f5	2	5	1102	3110	4110	CEBPA+CEBPE	outer_train	inner_train	240	1
+r2_f5	2	5	1102	3110	4110	CEBPA+JUN	outer_train	inner_val	70	1
+r2_f5	2	5	1102	3110	4110	CEBPA+KLF1	outer_train	inner_train	308	1
+r2_f5	2	5	1102	3110	4110	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r2_f5	2	5	1102	3110	4110	CEBPB+CEBPE	outer_train	inner_train	111	1
+r2_f5	2	5	1102	3110	4110	CEBPB+FOSB	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	CEBPB+JUN	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	CEBPB+LYL1	outer_train	inner_train	159	1
+r2_f5	2	5	1102	3110	4110	CEBPB+MAPK1	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	CEBPB+OSR2	outer_train	inner_train	188	1
+r2_f5	2	5	1102	3110	4110	CEBPB+PTPN12	outer_train	inner_train	266	1
+r2_f5	2	5	1102	3110	4110	CEBPE+CNN1	outer_train	inner_train	194	1
+r2_f5	2	5	1102	3110	4110	CEBPE+ETS2	outer_train	inner_train	320	1
+r2_f5	2	5	1102	3110	4110	CEBPE+FOSB	outer_train	inner_train	142	1
+r2_f5	2	5	1102	3110	4110	CEBPE+KLF1	outer_train	inner_val	389	1
+r2_f5	2	5	1102	3110	4110	CEBPE+PTPN12	outer_train	inner_train	317	1
+r2_f5	2	5	1102	3110	4110	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r2_f5	2	5	1102	3110	4110	CEBPE+SET	outer_train	inner_train	529	1
+r2_f5	2	5	1102	3110	4110	CEBPE+SPI1	outer_train	inner_train	175	1
+r2_f5	2	5	1102	3110	4110	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r2_f5	2	5	1102	3110	4110	CLDN6+KLF1	outer_train	inner_train	215	1
+r2_f5	2	5	1102	3110	4110	CNN1+ETS2	outer_train	inner_train	785	1
+r2_f5	2	5	1102	3110	4110	CNN1+MAPK1	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	CNN1+UBASH3A	outer_train	inner_train	144	1
+r2_f5	2	5	1102	3110	4110	CNN1+UBASH3B	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	COL2A1+KLF1	outer_train	inner_val	251	1
+r2_f5	2	5	1102	3110	4110	DLX2+SNAI1	outer_train	inner_train	107	1
+r2_f5	2	5	1102	3110	4110	DLX2+ZBTB10	outer_train	inner_train	74	1
+r2_f5	2	5	1102	3110	4110	DUSP9+ETS2	outer_train	inner_train	698	1
+r2_f5	2	5	1102	3110	4110	DUSP9+IGDCC3	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	DUSP9+KLF1	outer_train	inner_train	320	1
+r2_f5	2	5	1102	3110	4110	DUSP9+MAPK1	outer_train	inner_train	247	1
+r2_f5	2	5	1102	3110	4110	DUSP9+PRTG	outer_train	inner_train	238	1
+r2_f5	2	5	1102	3110	4110	DUSP9+SNAI1	outer_train	inner_train	168	1
+r2_f5	2	5	1102	3110	4110	ELMSAN1+LHX1	outer_train	inner_val	547	1
+r2_f5	2	5	1102	3110	4110	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r2_f5	2	5	1102	3110	4110	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r2_f5	2	5	1102	3110	4110	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r2_f5	2	5	1102	3110	4110	ETS2+IGDCC3	outer_train	inner_train	365	1
+r2_f5	2	5	1102	3110	4110	ETS2+IKZF3	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	ETS2+MAP7D1	outer_train	inner_train	265	1
+r2_f5	2	5	1102	3110	4110	ETS2+MAPK1	outer_train	inner_train	432	1
+r2_f5	2	5	1102	3110	4110	ETS2+PRTG	outer_train	inner_val	354	1
+r2_f5	2	5	1102	3110	4110	ETS2+TGFBR2	outer_train	inner_train	275	1
+r2_f5	2	5	1102	3110	4110	FEV+ISL2	outer_train	inner_train	272	1
+r2_f5	2	5	1102	3110	4110	FEV+MAP7D1	outer_train	inner_val	246	1
+r2_f5	2	5	1102	3110	4110	FOSB+IKZF3	outer_train	inner_val	204	1
+r2_f5	2	5	1102	3110	4110	FOSB+OSR2	outer_train	inner_train	324	1
+r2_f5	2	5	1102	3110	4110	FOSB+PTPN12	outer_train	inner_val	291	1
+r2_f5	2	5	1102	3110	4110	FOSB+UBASH3B	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	FOXA1+FOXA3	outer_train	inner_train	181	1
+r2_f5	2	5	1102	3110	4110	FOXA1+FOXF1	outer_train	inner_train	237	1
+r2_f5	2	5	1102	3110	4110	FOXA1+FOXL2	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	FOXA1+HOXB9	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	FOXA1+KLF1	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	FOXA3+FOXF1	outer_train	inner_train	146	1
+r2_f5	2	5	1102	3110	4110	FOXA3+FOXL2	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	FOXA3+HOXB9	outer_train	inner_val	301	1
+r2_f5	2	5	1102	3110	4110	FOXF1+FOXL2	outer_train	inner_train	173	1
+r2_f5	2	5	1102	3110	4110	FOXF1+HOXB9	outer_train	inner_train	173	1
+r2_f5	2	5	1102	3110	4110	FOXL2+HOXB9	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	FOXL2+MEIS1	outer_train	inner_val	177	1
+r2_f5	2	5	1102	3110	4110	FOXL2+POU3F2	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	FOXL2+ZNF318	outer_train	inner_train	197	1
+r2_f5	2	5	1102	3110	4110	HOXC13+ZC3HAV1	outer_train	inner_val	543	1
+r2_f5	2	5	1102	3110	4110	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r2_f5	2	5	1102	3110	4110	IGDCC3+PRTG	outer_train	inner_train	108	1
+r2_f5	2	5	1102	3110	4110	IGDCC3+TGFBR2	outer_train	inner_val	262	1
+r2_f5	2	5	1102	3110	4110	IGDCC3+ZBTB25	outer_train	inner_val	99	1
+r2_f5	2	5	1102	3110	4110	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r2_f5	2	5	1102	3110	4110	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r2_f5	2	5	1102	3110	4110	IKZF3+MAPK1	outer_train	inner_train	264	1
+r2_f5	2	5	1102	3110	4110	IRF1+SET	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	KIF18B+KIF2C	outer_train	inner_train	83	1
+r2_f5	2	5	1102	3110	4110	KLF1+MAP2K6	outer_train	inner_train	222	1
+r2_f5	2	5	1102	3110	4110	KLF1+SET	outer_train	inner_train	541	1
+r2_f5	2	5	1102	3110	4110	KLF1+TGFBR2	outer_train	inner_train	263	1
+r2_f5	2	5	1102	3110	4110	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r2_f5	2	5	1102	3110	4110	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r2_f5	2	5	1102	3110	4110	MAP2K6+SPI1	outer_train	inner_train	242	1
+r2_f5	2	5	1102	3110	4110	MAPK1+PRTG	outer_train	inner_val	380	1
+r2_f5	2	5	1102	3110	4110	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r2_f5	2	5	1102	3110	4110	OSR2+PTPN12	outer_train	inner_train	283	1
+r2_f5	2	5	1102	3110	4110	OSR2+UBASH3B	outer_train	inner_train	677	1
+r2_f5	2	5	1102	3110	4110	PLK4+STIL	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	PRTG+TGFBR2	outer_train	inner_train	208	1
+r2_f5	2	5	1102	3110	4110	PTPN12+PTPN9	outer_train	inner_train	295	1
+r2_f5	2	5	1102	3110	4110	PTPN12+SAMD1	outer_train	inner_train	292	1
+r2_f5	2	5	1102	3110	4110	PTPN12+SNAI1	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	PTPN12+UBASH3A	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	PTPN12+UBASH3B	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r2_f5	2	5	1102	3110	4110	PTPN12+ZBTB25	outer_train	inner_val	257	1
+r2_f5	2	5	1102	3110	4110	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r2_f5	2	5	1102	3110	4110	S1PR2+SGK1	outer_train	inner_train	312	1
+r2_f5	2	5	1102	3110	4110	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r2_f5	2	5	1102	3110	4110	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r2_f5	2	5	1102	3110	4110	SAMD1+ZBTB1	outer_test		0	0
+r2_f5	2	5	1102	3110	4110	SGK1+TBX2	outer_train	inner_train	287	1
+r2_f5	2	5	1102	3110	4110	SGK1+TBX3	outer_train	inner_train	243	1
+r2_f5	2	5	1102	3110	4110	SNAI1+UBASH3B	outer_train	inner_val	256	1
+r2_f5	2	5	1102	3110	4110	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r2_f5	2	5	1102	3110	4110	TBX2+TBX3	outer_train	inner_val	969	1
+r2_f5	2	5	1102	3110	4110	UBASH3A+UBASH3B	outer_train	inner_val	426	1
+r2_f5	2	5	1102	3110	4110	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r3_f1	3	1	1103	3111	4111	AHR+FEV	outer_train	inner_train	264	1
+r3_f1	3	1	1103	3111	4111	AHR+KLF1	outer_train	inner_train	412	1
+r3_f1	3	1	1103	3111	4111	BAK1+BCL2L11	outer_train	inner_train	153	1
+r3_f1	3	1	1103	3111	4111	BAK1+KLF1	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	BAK1+TMSB4X	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r3_f1	3	1	1103	3111	4111	BPGM+SAMD1	outer_train	inner_val	240	1
+r3_f1	3	1	1103	3111	4111	BPGM+ZBTB1	outer_train	inner_val	283	1
+r3_f1	3	1	1103	3111	4111	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r3_f1	3	1	1103	3111	4111	C3orf72+FOXL2	outer_train	inner_val	49	1
+r3_f1	3	1	1103	3111	4111	CBFA2T3+FEV	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r3_f1	3	1	1103	3111	4111	CBFA2T3+PRDM1	outer_train	inner_train	109	1
+r3_f1	3	1	1103	3111	4111	CBL+CNN1	outer_train	inner_train	288	1
+r3_f1	3	1	1103	3111	4111	CBL+PTPN12	outer_train	inner_train	257	1
+r3_f1	3	1	1103	3111	4111	CBL+PTPN9	outer_train	inner_train	234	1
+r3_f1	3	1	1103	3111	4111	CBL+TGFBR2	outer_train	inner_train	156	1
+r3_f1	3	1	1103	3111	4111	CBL+UBASH3A	outer_train	inner_val	50	1
+r3_f1	3	1	1103	3111	4111	CBL+UBASH3B	outer_train	inner_val	326	1
+r3_f1	3	1	1103	3111	4111	CDKN1A+CDKN1B	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r3_f1	3	1	1103	3111	4111	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r3_f1	3	1	1103	3111	4111	CEBPA+CEBPB	outer_train	inner_train	75	1
+r3_f1	3	1	1103	3111	4111	CEBPA+CEBPE	outer_train	inner_train	240	1
+r3_f1	3	1	1103	3111	4111	CEBPA+JUN	outer_train	inner_train	70	1
+r3_f1	3	1	1103	3111	4111	CEBPA+KLF1	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r3_f1	3	1	1103	3111	4111	CEBPB+CEBPE	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	CEBPB+FOSB	outer_train	inner_train	85	1
+r3_f1	3	1	1103	3111	4111	CEBPB+JUN	outer_train	inner_train	52	1
+r3_f1	3	1	1103	3111	4111	CEBPB+LYL1	outer_train	inner_train	159	1
+r3_f1	3	1	1103	3111	4111	CEBPB+MAPK1	outer_train	inner_train	337	1
+r3_f1	3	1	1103	3111	4111	CEBPB+OSR2	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	CEBPB+PTPN12	outer_train	inner_train	266	1
+r3_f1	3	1	1103	3111	4111	CEBPE+CNN1	outer_train	inner_train	194	1
+r3_f1	3	1	1103	3111	4111	CEBPE+ETS2	outer_train	inner_val	320	1
+r3_f1	3	1	1103	3111	4111	CEBPE+FOSB	outer_train	inner_val	142	1
+r3_f1	3	1	1103	3111	4111	CEBPE+KLF1	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	CEBPE+PTPN12	outer_train	inner_val	317	1
+r3_f1	3	1	1103	3111	4111	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r3_f1	3	1	1103	3111	4111	CEBPE+SET	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	CEBPE+SPI1	outer_train	inner_train	175	1
+r3_f1	3	1	1103	3111	4111	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r3_f1	3	1	1103	3111	4111	CLDN6+KLF1	outer_train	inner_train	215	1
+r3_f1	3	1	1103	3111	4111	CNN1+ETS2	outer_train	inner_train	785	1
+r3_f1	3	1	1103	3111	4111	CNN1+MAPK1	outer_train	inner_val	325	1
+r3_f1	3	1	1103	3111	4111	CNN1+UBASH3A	outer_train	inner_train	144	1
+r3_f1	3	1	1103	3111	4111	CNN1+UBASH3B	outer_train	inner_val	355	1
+r3_f1	3	1	1103	3111	4111	COL2A1+KLF1	outer_train	inner_train	251	1
+r3_f1	3	1	1103	3111	4111	DLX2+SNAI1	outer_train	inner_train	107	1
+r3_f1	3	1	1103	3111	4111	DLX2+ZBTB10	outer_train	inner_train	74	1
+r3_f1	3	1	1103	3111	4111	DUSP9+ETS2	outer_train	inner_train	698	1
+r3_f1	3	1	1103	3111	4111	DUSP9+IGDCC3	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	DUSP9+KLF1	outer_train	inner_train	320	1
+r3_f1	3	1	1103	3111	4111	DUSP9+MAPK1	outer_train	inner_train	247	1
+r3_f1	3	1	1103	3111	4111	DUSP9+PRTG	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	DUSP9+SNAI1	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r3_f1	3	1	1103	3111	4111	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r3_f1	3	1	1103	3111	4111	ELMSAN1+MAP2K6	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	ELMSAN1+ZBTB10	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	ETS2+IGDCC3	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	ETS2+IKZF3	outer_train	inner_train	388	1
+r3_f1	3	1	1103	3111	4111	ETS2+MAP7D1	outer_train	inner_val	265	1
+r3_f1	3	1	1103	3111	4111	ETS2+MAPK1	outer_train	inner_train	432	1
+r3_f1	3	1	1103	3111	4111	ETS2+PRTG	outer_train	inner_val	354	1
+r3_f1	3	1	1103	3111	4111	ETS2+TGFBR2	outer_train	inner_train	275	1
+r3_f1	3	1	1103	3111	4111	FEV+ISL2	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	FEV+MAP7D1	outer_train	inner_train	246	1
+r3_f1	3	1	1103	3111	4111	FOSB+IKZF3	outer_train	inner_train	204	1
+r3_f1	3	1	1103	3111	4111	FOSB+OSR2	outer_train	inner_val	324	1
+r3_f1	3	1	1103	3111	4111	FOSB+PTPN12	outer_train	inner_train	291	1
+r3_f1	3	1	1103	3111	4111	FOSB+UBASH3B	outer_train	inner_train	363	1
+r3_f1	3	1	1103	3111	4111	FOXA1+FOXA3	outer_train	inner_train	181	1
+r3_f1	3	1	1103	3111	4111	FOXA1+FOXF1	outer_train	inner_train	237	1
+r3_f1	3	1	1103	3111	4111	FOXA1+FOXL2	outer_train	inner_train	179	1
+r3_f1	3	1	1103	3111	4111	FOXA1+HOXB9	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	FOXA1+KLF1	outer_train	inner_val	323	1
+r3_f1	3	1	1103	3111	4111	FOXA3+FOXF1	outer_train	inner_train	146	1
+r3_f1	3	1	1103	3111	4111	FOXA3+FOXL2	outer_train	inner_train	113	1
+r3_f1	3	1	1103	3111	4111	FOXA3+HOXB9	outer_train	inner_train	301	1
+r3_f1	3	1	1103	3111	4111	FOXF1+FOXL2	outer_train	inner_train	173	1
+r3_f1	3	1	1103	3111	4111	FOXF1+HOXB9	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	FOXL2+HOXB9	outer_train	inner_train	87	1
+r3_f1	3	1	1103	3111	4111	FOXL2+MEIS1	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	FOXL2+POU3F2	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	FOXL2+ZNF318	outer_train	inner_train	197	1
+r3_f1	3	1	1103	3111	4111	HOXC13+ZC3HAV1	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	IGDCC3+MAPK1	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	IGDCC3+PRTG	outer_train	inner_train	108	1
+r3_f1	3	1	1103	3111	4111	IGDCC3+TGFBR2	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r3_f1	3	1	1103	3111	4111	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r3_f1	3	1	1103	3111	4111	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r3_f1	3	1	1103	3111	4111	IKZF3+MAPK1	outer_train	inner_train	264	1
+r3_f1	3	1	1103	3111	4111	IRF1+SET	outer_train	inner_val	367	1
+r3_f1	3	1	1103	3111	4111	KIF18B+KIF2C	outer_train	inner_train	83	1
+r3_f1	3	1	1103	3111	4111	KLF1+MAP2K6	outer_train	inner_train	222	1
+r3_f1	3	1	1103	3111	4111	KLF1+SET	outer_train	inner_train	541	1
+r3_f1	3	1	1103	3111	4111	KLF1+TGFBR2	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r3_f1	3	1	1103	3111	4111	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r3_f1	3	1	1103	3111	4111	MAP2K6+SPI1	outer_train	inner_train	242	1
+r3_f1	3	1	1103	3111	4111	MAPK1+PRTG	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r3_f1	3	1	1103	3111	4111	OSR2+PTPN12	outer_train	inner_train	283	1
+r3_f1	3	1	1103	3111	4111	OSR2+UBASH3B	outer_train	inner_val	677	1
+r3_f1	3	1	1103	3111	4111	PLK4+STIL	outer_train	inner_val	66	1
+r3_f1	3	1	1103	3111	4111	PRTG+TGFBR2	outer_train	inner_train	208	1
+r3_f1	3	1	1103	3111	4111	PTPN12+PTPN9	outer_train	inner_val	295	1
+r3_f1	3	1	1103	3111	4111	PTPN12+SAMD1	outer_train	inner_train	292	1
+r3_f1	3	1	1103	3111	4111	PTPN12+SNAI1	outer_train	inner_train	244	1
+r3_f1	3	1	1103	3111	4111	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r3_f1	3	1	1103	3111	4111	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r3_f1	3	1	1103	3111	4111	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r3_f1	3	1	1103	3111	4111	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r3_f1	3	1	1103	3111	4111	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r3_f1	3	1	1103	3111	4111	S1PR2+SGK1	outer_train	inner_val	312	1
+r3_f1	3	1	1103	3111	4111	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r3_f1	3	1	1103	3111	4111	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r3_f1	3	1	1103	3111	4111	SAMD1+ZBTB1	outer_test		0	0
+r3_f1	3	1	1103	3111	4111	SGK1+TBX2	outer_train	inner_train	287	1
+r3_f1	3	1	1103	3111	4111	SGK1+TBX3	outer_train	inner_train	243	1
+r3_f1	3	1	1103	3111	4111	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r3_f1	3	1	1103	3111	4111	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r3_f1	3	1	1103	3111	4111	TBX2+TBX3	outer_train	inner_val	969	1
+r3_f1	3	1	1103	3111	4111	UBASH3A+UBASH3B	outer_train	inner_train	426	1
+r3_f1	3	1	1103	3111	4111	UBASH3B+ZBTB25	outer_train	inner_val	224	1
+r3_f2	3	2	1103	3112	4112	AHR+FEV	outer_train	inner_train	264	1
+r3_f2	3	2	1103	3112	4112	AHR+KLF1	outer_train	inner_train	412	1
+r3_f2	3	2	1103	3112	4112	BAK1+BCL2L11	outer_train	inner_val	153	1
+r3_f2	3	2	1103	3112	4112	BAK1+KLF1	outer_train	inner_val	323	1
+r3_f2	3	2	1103	3112	4112	BAK1+TMSB4X	outer_train	inner_train	267	1
+r3_f2	3	2	1103	3112	4112	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r3_f2	3	2	1103	3112	4112	BPGM+SAMD1	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	BPGM+ZBTB1	outer_train	inner_train	283	1
+r3_f2	3	2	1103	3112	4112	C19orf26+TGFBR2	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	C3orf72+FOXL2	outer_train	inner_val	49	1
+r3_f2	3	2	1103	3112	4112	CBFA2T3+FEV	outer_train	inner_train	153	1
+r3_f2	3	2	1103	3112	4112	CBFA2T3+POU3F2	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	CBFA2T3+PRDM1	outer_train	inner_train	109	1
+r3_f2	3	2	1103	3112	4112	CBL+CNN1	outer_train	inner_train	288	1
+r3_f2	3	2	1103	3112	4112	CBL+PTPN12	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	CBL+PTPN9	outer_train	inner_train	234	1
+r3_f2	3	2	1103	3112	4112	CBL+TGFBR2	outer_train	inner_train	156	1
+r3_f2	3	2	1103	3112	4112	CBL+UBASH3A	outer_train	inner_train	50	1
+r3_f2	3	2	1103	3112	4112	CBL+UBASH3B	outer_train	inner_train	326	1
+r3_f2	3	2	1103	3112	4112	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r3_f2	3	2	1103	3112	4112	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r3_f2	3	2	1103	3112	4112	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r3_f2	3	2	1103	3112	4112	CEBPA+CEBPB	outer_train	inner_train	75	1
+r3_f2	3	2	1103	3112	4112	CEBPA+CEBPE	outer_train	inner_val	240	1
+r3_f2	3	2	1103	3112	4112	CEBPA+JUN	outer_train	inner_train	70	1
+r3_f2	3	2	1103	3112	4112	CEBPA+KLF1	outer_train	inner_train	308	1
+r3_f2	3	2	1103	3112	4112	CEBPA+ZC3HAV1	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	CEBPB+CEBPE	outer_train	inner_train	111	1
+r3_f2	3	2	1103	3112	4112	CEBPB+FOSB	outer_train	inner_train	85	1
+r3_f2	3	2	1103	3112	4112	CEBPB+JUN	outer_train	inner_train	52	1
+r3_f2	3	2	1103	3112	4112	CEBPB+LYL1	outer_train	inner_train	159	1
+r3_f2	3	2	1103	3112	4112	CEBPB+MAPK1	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	CEBPB+OSR2	outer_train	inner_train	188	1
+r3_f2	3	2	1103	3112	4112	CEBPB+PTPN12	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	CEBPE+CNN1	outer_train	inner_train	194	1
+r3_f2	3	2	1103	3112	4112	CEBPE+ETS2	outer_train	inner_val	320	1
+r3_f2	3	2	1103	3112	4112	CEBPE+FOSB	outer_train	inner_val	142	1
+r3_f2	3	2	1103	3112	4112	CEBPE+KLF1	outer_train	inner_train	389	1
+r3_f2	3	2	1103	3112	4112	CEBPE+PTPN12	outer_train	inner_train	317	1
+r3_f2	3	2	1103	3112	4112	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r3_f2	3	2	1103	3112	4112	CEBPE+SET	outer_train	inner_train	529	1
+r3_f2	3	2	1103	3112	4112	CEBPE+SPI1	outer_train	inner_train	175	1
+r3_f2	3	2	1103	3112	4112	CEBPE+ZC3HAV1	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	CLDN6+KLF1	outer_train	inner_train	215	1
+r3_f2	3	2	1103	3112	4112	CNN1+ETS2	outer_train	inner_val	785	1
+r3_f2	3	2	1103	3112	4112	CNN1+MAPK1	outer_train	inner_train	325	1
+r3_f2	3	2	1103	3112	4112	CNN1+UBASH3A	outer_train	inner_train	144	1
+r3_f2	3	2	1103	3112	4112	CNN1+UBASH3B	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	COL2A1+KLF1	outer_train	inner_val	251	1
+r3_f2	3	2	1103	3112	4112	DLX2+SNAI1	outer_train	inner_train	107	1
+r3_f2	3	2	1103	3112	4112	DLX2+ZBTB10	outer_train	inner_train	74	1
+r3_f2	3	2	1103	3112	4112	DUSP9+ETS2	outer_train	inner_train	698	1
+r3_f2	3	2	1103	3112	4112	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r3_f2	3	2	1103	3112	4112	DUSP9+KLF1	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	DUSP9+MAPK1	outer_train	inner_train	247	1
+r3_f2	3	2	1103	3112	4112	DUSP9+PRTG	outer_train	inner_val	238	1
+r3_f2	3	2	1103	3112	4112	DUSP9+SNAI1	outer_train	inner_val	168	1
+r3_f2	3	2	1103	3112	4112	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r3_f2	3	2	1103	3112	4112	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r3_f2	3	2	1103	3112	4112	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r3_f2	3	2	1103	3112	4112	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r3_f2	3	2	1103	3112	4112	ETS2+IGDCC3	outer_train	inner_train	365	1
+r3_f2	3	2	1103	3112	4112	ETS2+IKZF3	outer_train	inner_val	388	1
+r3_f2	3	2	1103	3112	4112	ETS2+MAP7D1	outer_train	inner_train	265	1
+r3_f2	3	2	1103	3112	4112	ETS2+MAPK1	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	ETS2+PRTG	outer_train	inner_train	354	1
+r3_f2	3	2	1103	3112	4112	ETS2+TGFBR2	outer_train	inner_val	275	1
+r3_f2	3	2	1103	3112	4112	FEV+ISL2	outer_train	inner_train	272	1
+r3_f2	3	2	1103	3112	4112	FEV+MAP7D1	outer_train	inner_val	246	1
+r3_f2	3	2	1103	3112	4112	FOSB+IKZF3	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	FOSB+OSR2	outer_train	inner_train	324	1
+r3_f2	3	2	1103	3112	4112	FOSB+PTPN12	outer_train	inner_train	291	1
+r3_f2	3	2	1103	3112	4112	FOSB+UBASH3B	outer_train	inner_train	363	1
+r3_f2	3	2	1103	3112	4112	FOXA1+FOXA3	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	FOXA1+FOXF1	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	FOXA1+FOXL2	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	FOXA1+HOXB9	outer_train	inner_train	266	1
+r3_f2	3	2	1103	3112	4112	FOXA1+KLF1	outer_train	inner_train	323	1
+r3_f2	3	2	1103	3112	4112	FOXA3+FOXF1	outer_train	inner_train	146	1
+r3_f2	3	2	1103	3112	4112	FOXA3+FOXL2	outer_train	inner_train	113	1
+r3_f2	3	2	1103	3112	4112	FOXA3+HOXB9	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	FOXF1+FOXL2	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	FOXF1+HOXB9	outer_train	inner_train	173	1
+r3_f2	3	2	1103	3112	4112	FOXL2+HOXB9	outer_train	inner_train	87	1
+r3_f2	3	2	1103	3112	4112	FOXL2+MEIS1	outer_train	inner_train	177	1
+r3_f2	3	2	1103	3112	4112	FOXL2+POU3F2	outer_train	inner_train	286	1
+r3_f2	3	2	1103	3112	4112	FOXL2+ZNF318	outer_train	inner_train	197	1
+r3_f2	3	2	1103	3112	4112	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r3_f2	3	2	1103	3112	4112	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r3_f2	3	2	1103	3112	4112	IGDCC3+PRTG	outer_train	inner_train	108	1
+r3_f2	3	2	1103	3112	4112	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r3_f2	3	2	1103	3112	4112	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r3_f2	3	2	1103	3112	4112	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r3_f2	3	2	1103	3112	4112	IKZF3+MAP2K6	outer_train	inner_val	251	1
+r3_f2	3	2	1103	3112	4112	IKZF3+MAPK1	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	IRF1+SET	outer_train	inner_train	367	1
+r3_f2	3	2	1103	3112	4112	KIF18B+KIF2C	outer_train	inner_train	83	1
+r3_f2	3	2	1103	3112	4112	KLF1+MAP2K6	outer_train	inner_val	222	1
+r3_f2	3	2	1103	3112	4112	KLF1+SET	outer_train	inner_val	541	1
+r3_f2	3	2	1103	3112	4112	KLF1+TGFBR2	outer_train	inner_train	263	1
+r3_f2	3	2	1103	3112	4112	MAP2K3+MAP2K6	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r3_f2	3	2	1103	3112	4112	MAP2K6+SPI1	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	MAPK1+PRTG	outer_train	inner_val	380	1
+r3_f2	3	2	1103	3112	4112	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r3_f2	3	2	1103	3112	4112	OSR2+PTPN12	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	OSR2+UBASH3B	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	PLK4+STIL	outer_train	inner_train	66	1
+r3_f2	3	2	1103	3112	4112	PRTG+TGFBR2	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	PTPN12+PTPN9	outer_train	inner_train	295	1
+r3_f2	3	2	1103	3112	4112	PTPN12+SAMD1	outer_train	inner_train	292	1
+r3_f2	3	2	1103	3112	4112	PTPN12+SNAI1	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r3_f2	3	2	1103	3112	4112	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r3_f2	3	2	1103	3112	4112	PTPN12+ZBTB10	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	PTPN12+ZBTB25	outer_train	inner_val	257	1
+r3_f2	3	2	1103	3112	4112	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r3_f2	3	2	1103	3112	4112	S1PR2+SGK1	outer_train	inner_val	312	1
+r3_f2	3	2	1103	3112	4112	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r3_f2	3	2	1103	3112	4112	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r3_f2	3	2	1103	3112	4112	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r3_f2	3	2	1103	3112	4112	SGK1+TBX2	outer_train	inner_train	287	1
+r3_f2	3	2	1103	3112	4112	SGK1+TBX3	outer_train	inner_train	243	1
+r3_f2	3	2	1103	3112	4112	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r3_f2	3	2	1103	3112	4112	SNAI1+ZBTB10	outer_test		0	0
+r3_f2	3	2	1103	3112	4112	TBX2+TBX3	outer_train	inner_train	969	1
+r3_f2	3	2	1103	3112	4112	UBASH3A+UBASH3B	outer_train	inner_val	426	1
+r3_f2	3	2	1103	3112	4112	UBASH3B+ZBTB25	outer_train	inner_val	224	1
+r3_f3	3	3	1103	3113	4113	AHR+FEV	outer_train	inner_val	264	1
+r3_f3	3	3	1103	3113	4113	AHR+KLF1	outer_train	inner_train	412	1
+r3_f3	3	3	1103	3113	4113	BAK1+BCL2L11	outer_train	inner_train	153	1
+r3_f3	3	3	1103	3113	4113	BAK1+KLF1	outer_train	inner_train	323	1
+r3_f3	3	3	1103	3113	4113	BAK1+TMSB4X	outer_train	inner_train	267	1
+r3_f3	3	3	1103	3113	4113	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r3_f3	3	3	1103	3113	4113	BPGM+SAMD1	outer_train	inner_val	240	1
+r3_f3	3	3	1103	3113	4113	BPGM+ZBTB1	outer_train	inner_train	283	1
+r3_f3	3	3	1103	3113	4113	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r3_f3	3	3	1103	3113	4113	C3orf72+FOXL2	outer_train	inner_val	49	1
+r3_f3	3	3	1103	3113	4113	CBFA2T3+FEV	outer_train	inner_val	153	1
+r3_f3	3	3	1103	3113	4113	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r3_f3	3	3	1103	3113	4113	CBFA2T3+PRDM1	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	CBL+CNN1	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	CBL+PTPN12	outer_train	inner_train	257	1
+r3_f3	3	3	1103	3113	4113	CBL+PTPN9	outer_train	inner_train	234	1
+r3_f3	3	3	1103	3113	4113	CBL+TGFBR2	outer_train	inner_train	156	1
+r3_f3	3	3	1103	3113	4113	CBL+UBASH3A	outer_train	inner_train	50	1
+r3_f3	3	3	1103	3113	4113	CBL+UBASH3B	outer_train	inner_val	326	1
+r3_f3	3	3	1103	3113	4113	CDKN1A+CDKN1B	outer_train	inner_val	98	1
+r3_f3	3	3	1103	3113	4113	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r3_f3	3	3	1103	3113	4113	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r3_f3	3	3	1103	3113	4113	CEBPA+CEBPB	outer_train	inner_train	75	1
+r3_f3	3	3	1103	3113	4113	CEBPA+CEBPE	outer_train	inner_train	240	1
+r3_f3	3	3	1103	3113	4113	CEBPA+JUN	outer_train	inner_train	70	1
+r3_f3	3	3	1103	3113	4113	CEBPA+KLF1	outer_train	inner_val	308	1
+r3_f3	3	3	1103	3113	4113	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r3_f3	3	3	1103	3113	4113	CEBPB+CEBPE	outer_train	inner_train	111	1
+r3_f3	3	3	1103	3113	4113	CEBPB+FOSB	outer_train	inner_train	85	1
+r3_f3	3	3	1103	3113	4113	CEBPB+JUN	outer_train	inner_train	52	1
+r3_f3	3	3	1103	3113	4113	CEBPB+LYL1	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	CEBPB+MAPK1	outer_train	inner_train	337	1
+r3_f3	3	3	1103	3113	4113	CEBPB+OSR2	outer_train	inner_train	188	1
+r3_f3	3	3	1103	3113	4113	CEBPB+PTPN12	outer_train	inner_val	266	1
+r3_f3	3	3	1103	3113	4113	CEBPE+CNN1	outer_train	inner_train	194	1
+r3_f3	3	3	1103	3113	4113	CEBPE+ETS2	outer_train	inner_train	320	1
+r3_f3	3	3	1103	3113	4113	CEBPE+FOSB	outer_train	inner_train	142	1
+r3_f3	3	3	1103	3113	4113	CEBPE+KLF1	outer_train	inner_val	389	1
+r3_f3	3	3	1103	3113	4113	CEBPE+PTPN12	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r3_f3	3	3	1103	3113	4113	CEBPE+SET	outer_train	inner_train	529	1
+r3_f3	3	3	1103	3113	4113	CEBPE+SPI1	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	CEBPE+ZC3HAV1	outer_train	inner_val	346	1
+r3_f3	3	3	1103	3113	4113	CLDN6+KLF1	outer_train	inner_val	215	1
+r3_f3	3	3	1103	3113	4113	CNN1+ETS2	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	CNN1+MAPK1	outer_train	inner_train	325	1
+r3_f3	3	3	1103	3113	4113	CNN1+UBASH3A	outer_train	inner_train	144	1
+r3_f3	3	3	1103	3113	4113	CNN1+UBASH3B	outer_train	inner_train	355	1
+r3_f3	3	3	1103	3113	4113	COL2A1+KLF1	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	DLX2+SNAI1	outer_train	inner_val	107	1
+r3_f3	3	3	1103	3113	4113	DLX2+ZBTB10	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	DUSP9+ETS2	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r3_f3	3	3	1103	3113	4113	DUSP9+KLF1	outer_train	inner_val	320	1
+r3_f3	3	3	1103	3113	4113	DUSP9+MAPK1	outer_train	inner_train	247	1
+r3_f3	3	3	1103	3113	4113	DUSP9+PRTG	outer_train	inner_val	238	1
+r3_f3	3	3	1103	3113	4113	DUSP9+SNAI1	outer_train	inner_train	168	1
+r3_f3	3	3	1103	3113	4113	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r3_f3	3	3	1103	3113	4113	ELMSAN1+MAP2K3	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r3_f3	3	3	1103	3113	4113	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r3_f3	3	3	1103	3113	4113	ETS2+IGDCC3	outer_train	inner_train	365	1
+r3_f3	3	3	1103	3113	4113	ETS2+IKZF3	outer_train	inner_train	388	1
+r3_f3	3	3	1103	3113	4113	ETS2+MAP7D1	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	ETS2+MAPK1	outer_train	inner_val	432	1
+r3_f3	3	3	1103	3113	4113	ETS2+PRTG	outer_train	inner_train	354	1
+r3_f3	3	3	1103	3113	4113	ETS2+TGFBR2	outer_train	inner_train	275	1
+r3_f3	3	3	1103	3113	4113	FEV+ISL2	outer_train	inner_train	272	1
+r3_f3	3	3	1103	3113	4113	FEV+MAP7D1	outer_train	inner_train	246	1
+r3_f3	3	3	1103	3113	4113	FOSB+IKZF3	outer_train	inner_train	204	1
+r3_f3	3	3	1103	3113	4113	FOSB+OSR2	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	FOSB+PTPN12	outer_train	inner_train	291	1
+r3_f3	3	3	1103	3113	4113	FOSB+UBASH3B	outer_train	inner_train	363	1
+r3_f3	3	3	1103	3113	4113	FOXA1+FOXA3	outer_train	inner_train	181	1
+r3_f3	3	3	1103	3113	4113	FOXA1+FOXF1	outer_train	inner_train	237	1
+r3_f3	3	3	1103	3113	4113	FOXA1+FOXL2	outer_train	inner_train	179	1
+r3_f3	3	3	1103	3113	4113	FOXA1+HOXB9	outer_train	inner_train	266	1
+r3_f3	3	3	1103	3113	4113	FOXA1+KLF1	outer_train	inner_train	323	1
+r3_f3	3	3	1103	3113	4113	FOXA3+FOXF1	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	FOXA3+FOXL2	outer_train	inner_train	113	1
+r3_f3	3	3	1103	3113	4113	FOXA3+HOXB9	outer_train	inner_val	301	1
+r3_f3	3	3	1103	3113	4113	FOXF1+FOXL2	outer_train	inner_train	173	1
+r3_f3	3	3	1103	3113	4113	FOXF1+HOXB9	outer_train	inner_val	173	1
+r3_f3	3	3	1103	3113	4113	FOXL2+HOXB9	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	FOXL2+MEIS1	outer_train	inner_train	177	1
+r3_f3	3	3	1103	3113	4113	FOXL2+POU3F2	outer_train	inner_train	286	1
+r3_f3	3	3	1103	3113	4113	FOXL2+ZNF318	outer_train	inner_train	197	1
+r3_f3	3	3	1103	3113	4113	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r3_f3	3	3	1103	3113	4113	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r3_f3	3	3	1103	3113	4113	IGDCC3+PRTG	outer_train	inner_train	108	1
+r3_f3	3	3	1103	3113	4113	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r3_f3	3	3	1103	3113	4113	IGDCC3+ZBTB25	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	IKZF3+MAP2K3	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r3_f3	3	3	1103	3113	4113	IKZF3+MAPK1	outer_train	inner_train	264	1
+r3_f3	3	3	1103	3113	4113	IRF1+SET	outer_train	inner_train	367	1
+r3_f3	3	3	1103	3113	4113	KIF18B+KIF2C	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	KLF1+MAP2K6	outer_train	inner_val	222	1
+r3_f3	3	3	1103	3113	4113	KLF1+SET	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	KLF1+TGFBR2	outer_train	inner_val	263	1
+r3_f3	3	3	1103	3113	4113	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r3_f3	3	3	1103	3113	4113	MAP2K3+SLC38A2	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	MAP2K6+SPI1	outer_train	inner_train	242	1
+r3_f3	3	3	1103	3113	4113	MAPK1+PRTG	outer_train	inner_val	380	1
+r3_f3	3	3	1103	3113	4113	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r3_f3	3	3	1103	3113	4113	OSR2+PTPN12	outer_train	inner_train	283	1
+r3_f3	3	3	1103	3113	4113	OSR2+UBASH3B	outer_train	inner_train	677	1
+r3_f3	3	3	1103	3113	4113	PLK4+STIL	outer_train	inner_train	66	1
+r3_f3	3	3	1103	3113	4113	PRTG+TGFBR2	outer_train	inner_train	208	1
+r3_f3	3	3	1103	3113	4113	PTPN12+PTPN9	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	PTPN12+SAMD1	outer_train	inner_train	292	1
+r3_f3	3	3	1103	3113	4113	PTPN12+SNAI1	outer_train	inner_train	244	1
+r3_f3	3	3	1103	3113	4113	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r3_f3	3	3	1103	3113	4113	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r3_f3	3	3	1103	3113	4113	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r3_f3	3	3	1103	3113	4113	PTPN12+ZBTB25	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	PTPN9+UBASH3B	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	S1PR2+SGK1	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r3_f3	3	3	1103	3113	4113	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r3_f3	3	3	1103	3113	4113	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r3_f3	3	3	1103	3113	4113	SGK1+TBX2	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	SGK1+TBX3	outer_train	inner_train	243	1
+r3_f3	3	3	1103	3113	4113	SNAI1+UBASH3B	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r3_f3	3	3	1103	3113	4113	TBX2+TBX3	outer_test		0	0
+r3_f3	3	3	1103	3113	4113	UBASH3A+UBASH3B	outer_train	inner_val	426	1
+r3_f3	3	3	1103	3113	4113	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r3_f4	3	4	1103	3114	4114	AHR+FEV	outer_train	inner_train	264	1
+r3_f4	3	4	1103	3114	4114	AHR+KLF1	outer_train	inner_train	412	1
+r3_f4	3	4	1103	3114	4114	BAK1+BCL2L11	outer_train	inner_val	153	1
+r3_f4	3	4	1103	3114	4114	BAK1+KLF1	outer_train	inner_val	323	1
+r3_f4	3	4	1103	3114	4114	BAK1+TMSB4X	outer_train	inner_train	267	1
+r3_f4	3	4	1103	3114	4114	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r3_f4	3	4	1103	3114	4114	BPGM+SAMD1	outer_train	inner_train	240	1
+r3_f4	3	4	1103	3114	4114	BPGM+ZBTB1	outer_train	inner_val	283	1
+r3_f4	3	4	1103	3114	4114	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r3_f4	3	4	1103	3114	4114	C3orf72+FOXL2	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	CBFA2T3+FEV	outer_train	inner_train	153	1
+r3_f4	3	4	1103	3114	4114	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r3_f4	3	4	1103	3114	4114	CBFA2T3+PRDM1	outer_train	inner_val	109	1
+r3_f4	3	4	1103	3114	4114	CBL+CNN1	outer_train	inner_val	288	1
+r3_f4	3	4	1103	3114	4114	CBL+PTPN12	outer_train	inner_val	257	1
+r3_f4	3	4	1103	3114	4114	CBL+PTPN9	outer_train	inner_train	234	1
+r3_f4	3	4	1103	3114	4114	CBL+TGFBR2	outer_train	inner_train	156	1
+r3_f4	3	4	1103	3114	4114	CBL+UBASH3A	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	CBL+UBASH3B	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	CDKN1A+CDKN1B	outer_train	inner_val	98	1
+r3_f4	3	4	1103	3114	4114	CDKN1A+CDKN1C	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r3_f4	3	4	1103	3114	4114	CEBPA+CEBPB	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	CEBPA+CEBPE	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	CEBPA+JUN	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	CEBPA+KLF1	outer_train	inner_train	308	1
+r3_f4	3	4	1103	3114	4114	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r3_f4	3	4	1103	3114	4114	CEBPB+CEBPE	outer_train	inner_train	111	1
+r3_f4	3	4	1103	3114	4114	CEBPB+FOSB	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	CEBPB+JUN	outer_train	inner_train	52	1
+r3_f4	3	4	1103	3114	4114	CEBPB+LYL1	outer_train	inner_train	159	1
+r3_f4	3	4	1103	3114	4114	CEBPB+MAPK1	outer_train	inner_train	337	1
+r3_f4	3	4	1103	3114	4114	CEBPB+OSR2	outer_train	inner_train	188	1
+r3_f4	3	4	1103	3114	4114	CEBPB+PTPN12	outer_train	inner_train	266	1
+r3_f4	3	4	1103	3114	4114	CEBPE+CNN1	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	CEBPE+ETS2	outer_train	inner_train	320	1
+r3_f4	3	4	1103	3114	4114	CEBPE+FOSB	outer_train	inner_val	142	1
+r3_f4	3	4	1103	3114	4114	CEBPE+KLF1	outer_train	inner_train	389	1
+r3_f4	3	4	1103	3114	4114	CEBPE+PTPN12	outer_train	inner_train	317	1
+r3_f4	3	4	1103	3114	4114	CEBPE+RUNX1T1	outer_train	inner_val	1030	1
+r3_f4	3	4	1103	3114	4114	CEBPE+SET	outer_train	inner_val	529	1
+r3_f4	3	4	1103	3114	4114	CEBPE+SPI1	outer_train	inner_val	175	1
+r3_f4	3	4	1103	3114	4114	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r3_f4	3	4	1103	3114	4114	CLDN6+KLF1	outer_train	inner_train	215	1
+r3_f4	3	4	1103	3114	4114	CNN1+ETS2	outer_train	inner_val	785	1
+r3_f4	3	4	1103	3114	4114	CNN1+MAPK1	outer_train	inner_train	325	1
+r3_f4	3	4	1103	3114	4114	CNN1+UBASH3A	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	CNN1+UBASH3B	outer_train	inner_train	355	1
+r3_f4	3	4	1103	3114	4114	COL2A1+KLF1	outer_train	inner_train	251	1
+r3_f4	3	4	1103	3114	4114	DLX2+SNAI1	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	DLX2+ZBTB10	outer_train	inner_train	74	1
+r3_f4	3	4	1103	3114	4114	DUSP9+ETS2	outer_train	inner_val	698	1
+r3_f4	3	4	1103	3114	4114	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r3_f4	3	4	1103	3114	4114	DUSP9+KLF1	outer_train	inner_train	320	1
+r3_f4	3	4	1103	3114	4114	DUSP9+MAPK1	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	DUSP9+PRTG	outer_train	inner_train	238	1
+r3_f4	3	4	1103	3114	4114	DUSP9+SNAI1	outer_train	inner_train	168	1
+r3_f4	3	4	1103	3114	4114	ELMSAN1+LHX1	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r3_f4	3	4	1103	3114	4114	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r3_f4	3	4	1103	3114	4114	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r3_f4	3	4	1103	3114	4114	ETS2+IGDCC3	outer_train	inner_train	365	1
+r3_f4	3	4	1103	3114	4114	ETS2+IKZF3	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	ETS2+MAP7D1	outer_train	inner_train	265	1
+r3_f4	3	4	1103	3114	4114	ETS2+MAPK1	outer_train	inner_train	432	1
+r3_f4	3	4	1103	3114	4114	ETS2+PRTG	outer_train	inner_val	354	1
+r3_f4	3	4	1103	3114	4114	ETS2+TGFBR2	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	FEV+ISL2	outer_train	inner_val	272	1
+r3_f4	3	4	1103	3114	4114	FEV+MAP7D1	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	FOSB+IKZF3	outer_train	inner_train	204	1
+r3_f4	3	4	1103	3114	4114	FOSB+OSR2	outer_train	inner_train	324	1
+r3_f4	3	4	1103	3114	4114	FOSB+PTPN12	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	FOSB+UBASH3B	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	FOXA1+FOXA3	outer_train	inner_val	181	1
+r3_f4	3	4	1103	3114	4114	FOXA1+FOXF1	outer_train	inner_train	237	1
+r3_f4	3	4	1103	3114	4114	FOXA1+FOXL2	outer_train	inner_train	179	1
+r3_f4	3	4	1103	3114	4114	FOXA1+HOXB9	outer_train	inner_train	266	1
+r3_f4	3	4	1103	3114	4114	FOXA1+KLF1	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	FOXA3+FOXF1	outer_train	inner_train	146	1
+r3_f4	3	4	1103	3114	4114	FOXA3+FOXL2	outer_train	inner_train	113	1
+r3_f4	3	4	1103	3114	4114	FOXA3+HOXB9	outer_train	inner_val	301	1
+r3_f4	3	4	1103	3114	4114	FOXF1+FOXL2	outer_train	inner_train	173	1
+r3_f4	3	4	1103	3114	4114	FOXF1+HOXB9	outer_train	inner_train	173	1
+r3_f4	3	4	1103	3114	4114	FOXL2+HOXB9	outer_train	inner_train	87	1
+r3_f4	3	4	1103	3114	4114	FOXL2+MEIS1	outer_train	inner_train	177	1
+r3_f4	3	4	1103	3114	4114	FOXL2+POU3F2	outer_train	inner_train	286	1
+r3_f4	3	4	1103	3114	4114	FOXL2+ZNF318	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r3_f4	3	4	1103	3114	4114	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r3_f4	3	4	1103	3114	4114	IGDCC3+PRTG	outer_train	inner_train	108	1
+r3_f4	3	4	1103	3114	4114	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r3_f4	3	4	1103	3114	4114	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r3_f4	3	4	1103	3114	4114	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r3_f4	3	4	1103	3114	4114	IKZF3+MAP2K6	outer_train	inner_val	251	1
+r3_f4	3	4	1103	3114	4114	IKZF3+MAPK1	outer_train	inner_train	264	1
+r3_f4	3	4	1103	3114	4114	IRF1+SET	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	KIF18B+KIF2C	outer_train	inner_train	83	1
+r3_f4	3	4	1103	3114	4114	KLF1+MAP2K6	outer_train	inner_train	222	1
+r3_f4	3	4	1103	3114	4114	KLF1+SET	outer_train	inner_val	541	1
+r3_f4	3	4	1103	3114	4114	KLF1+TGFBR2	outer_train	inner_train	263	1
+r3_f4	3	4	1103	3114	4114	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r3_f4	3	4	1103	3114	4114	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r3_f4	3	4	1103	3114	4114	MAP2K6+SPI1	outer_train	inner_train	242	1
+r3_f4	3	4	1103	3114	4114	MAPK1+PRTG	outer_train	inner_train	380	1
+r3_f4	3	4	1103	3114	4114	MAPK1+TGFBR2	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	OSR2+PTPN12	outer_train	inner_train	283	1
+r3_f4	3	4	1103	3114	4114	OSR2+UBASH3B	outer_train	inner_train	677	1
+r3_f4	3	4	1103	3114	4114	PLK4+STIL	outer_train	inner_train	66	1
+r3_f4	3	4	1103	3114	4114	PRTG+TGFBR2	outer_train	inner_train	208	1
+r3_f4	3	4	1103	3114	4114	PTPN12+PTPN9	outer_train	inner_train	295	1
+r3_f4	3	4	1103	3114	4114	PTPN12+SAMD1	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	PTPN12+SNAI1	outer_train	inner_train	244	1
+r3_f4	3	4	1103	3114	4114	PTPN12+UBASH3A	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r3_f4	3	4	1103	3114	4114	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r3_f4	3	4	1103	3114	4114	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r3_f4	3	4	1103	3114	4114	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r3_f4	3	4	1103	3114	4114	S1PR2+SGK1	outer_train	inner_train	312	1
+r3_f4	3	4	1103	3114	4114	SAMD1+TGFBR2	outer_test		0	0
+r3_f4	3	4	1103	3114	4114	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r3_f4	3	4	1103	3114	4114	SAMD1+ZBTB1	outer_train	inner_val	164	1
+r3_f4	3	4	1103	3114	4114	SGK1+TBX2	outer_train	inner_train	287	1
+r3_f4	3	4	1103	3114	4114	SGK1+TBX3	outer_train	inner_train	243	1
+r3_f4	3	4	1103	3114	4114	SNAI1+UBASH3B	outer_train	inner_val	256	1
+r3_f4	3	4	1103	3114	4114	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r3_f4	3	4	1103	3114	4114	TBX2+TBX3	outer_train	inner_train	969	1
+r3_f4	3	4	1103	3114	4114	UBASH3A+UBASH3B	outer_train	inner_train	426	1
+r3_f4	3	4	1103	3114	4114	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r3_f5	3	5	1103	3115	4115	AHR+FEV	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	AHR+KLF1	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	BAK1+BCL2L11	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	BAK1+KLF1	outer_train	inner_train	323	1
+r3_f5	3	5	1103	3115	4115	BAK1+TMSB4X	outer_train	inner_train	267	1
+r3_f5	3	5	1103	3115	4115	BCL2L11+TGFBR2	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	BPGM+SAMD1	outer_train	inner_train	240	1
+r3_f5	3	5	1103	3115	4115	BPGM+ZBTB1	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r3_f5	3	5	1103	3115	4115	C3orf72+FOXL2	outer_train	inner_train	49	1
+r3_f5	3	5	1103	3115	4115	CBFA2T3+FEV	outer_train	inner_train	153	1
+r3_f5	3	5	1103	3115	4115	CBFA2T3+POU3F2	outer_train	inner_val	202	1
+r3_f5	3	5	1103	3115	4115	CBFA2T3+PRDM1	outer_train	inner_train	109	1
+r3_f5	3	5	1103	3115	4115	CBL+CNN1	outer_train	inner_train	288	1
+r3_f5	3	5	1103	3115	4115	CBL+PTPN12	outer_train	inner_train	257	1
+r3_f5	3	5	1103	3115	4115	CBL+PTPN9	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	CBL+TGFBR2	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	CBL+UBASH3A	outer_train	inner_train	50	1
+r3_f5	3	5	1103	3115	4115	CBL+UBASH3B	outer_train	inner_train	326	1
+r3_f5	3	5	1103	3115	4115	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r3_f5	3	5	1103	3115	4115	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r3_f5	3	5	1103	3115	4115	CDKN1B+CDKN1C	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	CEBPA+CEBPB	outer_train	inner_val	75	1
+r3_f5	3	5	1103	3115	4115	CEBPA+CEBPE	outer_train	inner_val	240	1
+r3_f5	3	5	1103	3115	4115	CEBPA+JUN	outer_train	inner_train	70	1
+r3_f5	3	5	1103	3115	4115	CEBPA+KLF1	outer_train	inner_train	308	1
+r3_f5	3	5	1103	3115	4115	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r3_f5	3	5	1103	3115	4115	CEBPB+CEBPE	outer_train	inner_val	111	1
+r3_f5	3	5	1103	3115	4115	CEBPB+FOSB	outer_train	inner_train	85	1
+r3_f5	3	5	1103	3115	4115	CEBPB+JUN	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	CEBPB+LYL1	outer_train	inner_train	159	1
+r3_f5	3	5	1103	3115	4115	CEBPB+MAPK1	outer_train	inner_val	337	1
+r3_f5	3	5	1103	3115	4115	CEBPB+OSR2	outer_train	inner_train	188	1
+r3_f5	3	5	1103	3115	4115	CEBPB+PTPN12	outer_train	inner_val	266	1
+r3_f5	3	5	1103	3115	4115	CEBPE+CNN1	outer_train	inner_val	194	1
+r3_f5	3	5	1103	3115	4115	CEBPE+ETS2	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	CEBPE+FOSB	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	CEBPE+KLF1	outer_train	inner_train	389	1
+r3_f5	3	5	1103	3115	4115	CEBPE+PTPN12	outer_train	inner_train	317	1
+r3_f5	3	5	1103	3115	4115	CEBPE+RUNX1T1	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	CEBPE+SET	outer_train	inner_train	529	1
+r3_f5	3	5	1103	3115	4115	CEBPE+SPI1	outer_train	inner_train	175	1
+r3_f5	3	5	1103	3115	4115	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r3_f5	3	5	1103	3115	4115	CLDN6+KLF1	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	CNN1+ETS2	outer_train	inner_val	785	1
+r3_f5	3	5	1103	3115	4115	CNN1+MAPK1	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	CNN1+UBASH3A	outer_train	inner_train	144	1
+r3_f5	3	5	1103	3115	4115	CNN1+UBASH3B	outer_train	inner_train	355	1
+r3_f5	3	5	1103	3115	4115	COL2A1+KLF1	outer_train	inner_val	251	1
+r3_f5	3	5	1103	3115	4115	DLX2+SNAI1	outer_train	inner_train	107	1
+r3_f5	3	5	1103	3115	4115	DLX2+ZBTB10	outer_train	inner_train	74	1
+r3_f5	3	5	1103	3115	4115	DUSP9+ETS2	outer_train	inner_train	698	1
+r3_f5	3	5	1103	3115	4115	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r3_f5	3	5	1103	3115	4115	DUSP9+KLF1	outer_train	inner_train	320	1
+r3_f5	3	5	1103	3115	4115	DUSP9+MAPK1	outer_train	inner_train	247	1
+r3_f5	3	5	1103	3115	4115	DUSP9+PRTG	outer_train	inner_train	238	1
+r3_f5	3	5	1103	3115	4115	DUSP9+SNAI1	outer_train	inner_train	168	1
+r3_f5	3	5	1103	3115	4115	ELMSAN1+LHX1	outer_train	inner_val	547	1
+r3_f5	3	5	1103	3115	4115	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r3_f5	3	5	1103	3115	4115	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r3_f5	3	5	1103	3115	4115	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r3_f5	3	5	1103	3115	4115	ETS2+IGDCC3	outer_train	inner_val	365	1
+r3_f5	3	5	1103	3115	4115	ETS2+IKZF3	outer_train	inner_train	388	1
+r3_f5	3	5	1103	3115	4115	ETS2+MAP7D1	outer_train	inner_train	265	1
+r3_f5	3	5	1103	3115	4115	ETS2+MAPK1	outer_train	inner_train	432	1
+r3_f5	3	5	1103	3115	4115	ETS2+PRTG	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	ETS2+TGFBR2	outer_train	inner_train	275	1
+r3_f5	3	5	1103	3115	4115	FEV+ISL2	outer_train	inner_val	272	1
+r3_f5	3	5	1103	3115	4115	FEV+MAP7D1	outer_train	inner_train	246	1
+r3_f5	3	5	1103	3115	4115	FOSB+IKZF3	outer_train	inner_train	204	1
+r3_f5	3	5	1103	3115	4115	FOSB+OSR2	outer_train	inner_val	324	1
+r3_f5	3	5	1103	3115	4115	FOSB+PTPN12	outer_train	inner_val	291	1
+r3_f5	3	5	1103	3115	4115	FOSB+UBASH3B	outer_train	inner_train	363	1
+r3_f5	3	5	1103	3115	4115	FOXA1+FOXA3	outer_train	inner_train	181	1
+r3_f5	3	5	1103	3115	4115	FOXA1+FOXF1	outer_train	inner_train	237	1
+r3_f5	3	5	1103	3115	4115	FOXA1+FOXL2	outer_train	inner_train	179	1
+r3_f5	3	5	1103	3115	4115	FOXA1+HOXB9	outer_train	inner_train	266	1
+r3_f5	3	5	1103	3115	4115	FOXA1+KLF1	outer_train	inner_val	323	1
+r3_f5	3	5	1103	3115	4115	FOXA3+FOXF1	outer_train	inner_val	146	1
+r3_f5	3	5	1103	3115	4115	FOXA3+FOXL2	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	FOXA3+HOXB9	outer_train	inner_train	301	1
+r3_f5	3	5	1103	3115	4115	FOXF1+FOXL2	outer_train	inner_train	173	1
+r3_f5	3	5	1103	3115	4115	FOXF1+HOXB9	outer_train	inner_train	173	1
+r3_f5	3	5	1103	3115	4115	FOXL2+HOXB9	outer_train	inner_train	87	1
+r3_f5	3	5	1103	3115	4115	FOXL2+MEIS1	outer_train	inner_val	177	1
+r3_f5	3	5	1103	3115	4115	FOXL2+POU3F2	outer_train	inner_val	286	1
+r3_f5	3	5	1103	3115	4115	FOXL2+ZNF318	outer_train	inner_train	197	1
+r3_f5	3	5	1103	3115	4115	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r3_f5	3	5	1103	3115	4115	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r3_f5	3	5	1103	3115	4115	IGDCC3+PRTG	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r3_f5	3	5	1103	3115	4115	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r3_f5	3	5	1103	3115	4115	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r3_f5	3	5	1103	3115	4115	IKZF3+MAP2K6	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	IKZF3+MAPK1	outer_train	inner_train	264	1
+r3_f5	3	5	1103	3115	4115	IRF1+SET	outer_train	inner_train	367	1
+r3_f5	3	5	1103	3115	4115	KIF18B+KIF2C	outer_train	inner_train	83	1
+r3_f5	3	5	1103	3115	4115	KLF1+MAP2K6	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	KLF1+SET	outer_train	inner_train	541	1
+r3_f5	3	5	1103	3115	4115	KLF1+TGFBR2	outer_train	inner_val	263	1
+r3_f5	3	5	1103	3115	4115	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r3_f5	3	5	1103	3115	4115	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r3_f5	3	5	1103	3115	4115	MAP2K6+SPI1	outer_train	inner_train	242	1
+r3_f5	3	5	1103	3115	4115	MAPK1+PRTG	outer_train	inner_train	380	1
+r3_f5	3	5	1103	3115	4115	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r3_f5	3	5	1103	3115	4115	OSR2+PTPN12	outer_train	inner_train	283	1
+r3_f5	3	5	1103	3115	4115	OSR2+UBASH3B	outer_train	inner_train	677	1
+r3_f5	3	5	1103	3115	4115	PLK4+STIL	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	PRTG+TGFBR2	outer_train	inner_train	208	1
+r3_f5	3	5	1103	3115	4115	PTPN12+PTPN9	outer_train	inner_train	295	1
+r3_f5	3	5	1103	3115	4115	PTPN12+SAMD1	outer_train	inner_train	292	1
+r3_f5	3	5	1103	3115	4115	PTPN12+SNAI1	outer_train	inner_train	244	1
+r3_f5	3	5	1103	3115	4115	PTPN12+UBASH3A	outer_train	inner_val	255	1
+r3_f5	3	5	1103	3115	4115	PTPN12+UBASH3B	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r3_f5	3	5	1103	3115	4115	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r3_f5	3	5	1103	3115	4115	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r3_f5	3	5	1103	3115	4115	S1PR2+SGK1	outer_train	inner_train	312	1
+r3_f5	3	5	1103	3115	4115	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r3_f5	3	5	1103	3115	4115	SAMD1+UBASH3B	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r3_f5	3	5	1103	3115	4115	SGK1+TBX2	outer_train	inner_train	287	1
+r3_f5	3	5	1103	3115	4115	SGK1+TBX3	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	SNAI1+UBASH3B	outer_train	inner_val	256	1
+r3_f5	3	5	1103	3115	4115	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r3_f5	3	5	1103	3115	4115	TBX2+TBX3	outer_train	inner_train	969	1
+r3_f5	3	5	1103	3115	4115	UBASH3A+UBASH3B	outer_test		0	0
+r3_f5	3	5	1103	3115	4115	UBASH3B+ZBTB25	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	AHR+FEV	outer_train	inner_train	264	1
+r4_f1	4	1	1104	3116	4116	AHR+KLF1	outer_train	inner_train	412	1
+r4_f1	4	1	1104	3116	4116	BAK1+BCL2L11	outer_train	inner_train	153	1
+r4_f1	4	1	1104	3116	4116	BAK1+KLF1	outer_train	inner_train	323	1
+r4_f1	4	1	1104	3116	4116	BAK1+TMSB4X	outer_train	inner_train	267	1
+r4_f1	4	1	1104	3116	4116	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r4_f1	4	1	1104	3116	4116	BPGM+SAMD1	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	BPGM+ZBTB1	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	C19orf26+TGFBR2	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	C3orf72+FOXL2	outer_train	inner_train	49	1
+r4_f1	4	1	1104	3116	4116	CBFA2T3+FEV	outer_train	inner_train	153	1
+r4_f1	4	1	1104	3116	4116	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r4_f1	4	1	1104	3116	4116	CBFA2T3+PRDM1	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	CBL+CNN1	outer_train	inner_val	288	1
+r4_f1	4	1	1104	3116	4116	CBL+PTPN12	outer_train	inner_train	257	1
+r4_f1	4	1	1104	3116	4116	CBL+PTPN9	outer_train	inner_train	234	1
+r4_f1	4	1	1104	3116	4116	CBL+TGFBR2	outer_train	inner_train	156	1
+r4_f1	4	1	1104	3116	4116	CBL+UBASH3A	outer_train	inner_val	50	1
+r4_f1	4	1	1104	3116	4116	CBL+UBASH3B	outer_train	inner_val	326	1
+r4_f1	4	1	1104	3116	4116	CDKN1A+CDKN1B	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r4_f1	4	1	1104	3116	4116	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r4_f1	4	1	1104	3116	4116	CEBPA+CEBPB	outer_train	inner_val	75	1
+r4_f1	4	1	1104	3116	4116	CEBPA+CEBPE	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	CEBPA+JUN	outer_train	inner_train	70	1
+r4_f1	4	1	1104	3116	4116	CEBPA+KLF1	outer_train	inner_train	308	1
+r4_f1	4	1	1104	3116	4116	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r4_f1	4	1	1104	3116	4116	CEBPB+CEBPE	outer_train	inner_val	111	1
+r4_f1	4	1	1104	3116	4116	CEBPB+FOSB	outer_train	inner_train	85	1
+r4_f1	4	1	1104	3116	4116	CEBPB+JUN	outer_train	inner_train	52	1
+r4_f1	4	1	1104	3116	4116	CEBPB+LYL1	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	CEBPB+MAPK1	outer_train	inner_val	337	1
+r4_f1	4	1	1104	3116	4116	CEBPB+OSR2	outer_train	inner_train	188	1
+r4_f1	4	1	1104	3116	4116	CEBPB+PTPN12	outer_train	inner_train	266	1
+r4_f1	4	1	1104	3116	4116	CEBPE+CNN1	outer_train	inner_val	194	1
+r4_f1	4	1	1104	3116	4116	CEBPE+ETS2	outer_train	inner_train	320	1
+r4_f1	4	1	1104	3116	4116	CEBPE+FOSB	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	CEBPE+KLF1	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	CEBPE+PTPN12	outer_train	inner_train	317	1
+r4_f1	4	1	1104	3116	4116	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r4_f1	4	1	1104	3116	4116	CEBPE+SET	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	CEBPE+SPI1	outer_train	inner_train	175	1
+r4_f1	4	1	1104	3116	4116	CEBPE+ZC3HAV1	outer_train	inner_val	346	1
+r4_f1	4	1	1104	3116	4116	CLDN6+KLF1	outer_train	inner_train	215	1
+r4_f1	4	1	1104	3116	4116	CNN1+ETS2	outer_train	inner_val	785	1
+r4_f1	4	1	1104	3116	4116	CNN1+MAPK1	outer_train	inner_train	325	1
+r4_f1	4	1	1104	3116	4116	CNN1+UBASH3A	outer_train	inner_train	144	1
+r4_f1	4	1	1104	3116	4116	CNN1+UBASH3B	outer_train	inner_train	355	1
+r4_f1	4	1	1104	3116	4116	COL2A1+KLF1	outer_train	inner_train	251	1
+r4_f1	4	1	1104	3116	4116	DLX2+SNAI1	outer_train	inner_train	107	1
+r4_f1	4	1	1104	3116	4116	DLX2+ZBTB10	outer_train	inner_train	74	1
+r4_f1	4	1	1104	3116	4116	DUSP9+ETS2	outer_train	inner_train	698	1
+r4_f1	4	1	1104	3116	4116	DUSP9+IGDCC3	outer_train	inner_val	323	1
+r4_f1	4	1	1104	3116	4116	DUSP9+KLF1	outer_train	inner_train	320	1
+r4_f1	4	1	1104	3116	4116	DUSP9+MAPK1	outer_train	inner_train	247	1
+r4_f1	4	1	1104	3116	4116	DUSP9+PRTG	outer_train	inner_train	238	1
+r4_f1	4	1	1104	3116	4116	DUSP9+SNAI1	outer_train	inner_train	168	1
+r4_f1	4	1	1104	3116	4116	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r4_f1	4	1	1104	3116	4116	ELMSAN1+MAP2K3	outer_train	inner_val	484	1
+r4_f1	4	1	1104	3116	4116	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r4_f1	4	1	1104	3116	4116	ELMSAN1+ZBTB10	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	ETS2+IGDCC3	outer_train	inner_train	365	1
+r4_f1	4	1	1104	3116	4116	ETS2+IKZF3	outer_train	inner_train	388	1
+r4_f1	4	1	1104	3116	4116	ETS2+MAP7D1	outer_train	inner_val	265	1
+r4_f1	4	1	1104	3116	4116	ETS2+MAPK1	outer_train	inner_val	432	1
+r4_f1	4	1	1104	3116	4116	ETS2+PRTG	outer_train	inner_train	354	1
+r4_f1	4	1	1104	3116	4116	ETS2+TGFBR2	outer_train	inner_train	275	1
+r4_f1	4	1	1104	3116	4116	FEV+ISL2	outer_train	inner_train	272	1
+r4_f1	4	1	1104	3116	4116	FEV+MAP7D1	outer_train	inner_train	246	1
+r4_f1	4	1	1104	3116	4116	FOSB+IKZF3	outer_train	inner_train	204	1
+r4_f1	4	1	1104	3116	4116	FOSB+OSR2	outer_train	inner_train	324	1
+r4_f1	4	1	1104	3116	4116	FOSB+PTPN12	outer_train	inner_train	291	1
+r4_f1	4	1	1104	3116	4116	FOSB+UBASH3B	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	FOXA1+FOXA3	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	FOXA1+FOXF1	outer_train	inner_train	237	1
+r4_f1	4	1	1104	3116	4116	FOXA1+FOXL2	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	FOXA1+HOXB9	outer_train	inner_train	266	1
+r4_f1	4	1	1104	3116	4116	FOXA1+KLF1	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	FOXA3+FOXF1	outer_train	inner_train	146	1
+r4_f1	4	1	1104	3116	4116	FOXA3+FOXL2	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	FOXA3+HOXB9	outer_train	inner_train	301	1
+r4_f1	4	1	1104	3116	4116	FOXF1+FOXL2	outer_train	inner_train	173	1
+r4_f1	4	1	1104	3116	4116	FOXF1+HOXB9	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	FOXL2+HOXB9	outer_train	inner_train	87	1
+r4_f1	4	1	1104	3116	4116	FOXL2+MEIS1	outer_train	inner_train	177	1
+r4_f1	4	1	1104	3116	4116	FOXL2+POU3F2	outer_train	inner_val	286	1
+r4_f1	4	1	1104	3116	4116	FOXL2+ZNF318	outer_train	inner_train	197	1
+r4_f1	4	1	1104	3116	4116	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r4_f1	4	1	1104	3116	4116	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r4_f1	4	1	1104	3116	4116	IGDCC3+PRTG	outer_train	inner_val	108	1
+r4_f1	4	1	1104	3116	4116	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r4_f1	4	1	1104	3116	4116	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r4_f1	4	1	1104	3116	4116	IKZF3+MAP2K3	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r4_f1	4	1	1104	3116	4116	IKZF3+MAPK1	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	IRF1+SET	outer_train	inner_train	367	1
+r4_f1	4	1	1104	3116	4116	KIF18B+KIF2C	outer_train	inner_train	83	1
+r4_f1	4	1	1104	3116	4116	KLF1+MAP2K6	outer_train	inner_train	222	1
+r4_f1	4	1	1104	3116	4116	KLF1+SET	outer_train	inner_train	541	1
+r4_f1	4	1	1104	3116	4116	KLF1+TGFBR2	outer_train	inner_train	263	1
+r4_f1	4	1	1104	3116	4116	MAP2K3+MAP2K6	outer_train	inner_val	458	1
+r4_f1	4	1	1104	3116	4116	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r4_f1	4	1	1104	3116	4116	MAP2K6+SPI1	outer_train	inner_train	242	1
+r4_f1	4	1	1104	3116	4116	MAPK1+PRTG	outer_train	inner_val	380	1
+r4_f1	4	1	1104	3116	4116	MAPK1+TGFBR2	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	OSR2+PTPN12	outer_train	inner_train	283	1
+r4_f1	4	1	1104	3116	4116	OSR2+UBASH3B	outer_train	inner_train	677	1
+r4_f1	4	1	1104	3116	4116	PLK4+STIL	outer_train	inner_train	66	1
+r4_f1	4	1	1104	3116	4116	PRTG+TGFBR2	outer_train	inner_train	208	1
+r4_f1	4	1	1104	3116	4116	PTPN12+PTPN9	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	PTPN12+SAMD1	outer_train	inner_val	292	1
+r4_f1	4	1	1104	3116	4116	PTPN12+SNAI1	outer_train	inner_train	244	1
+r4_f1	4	1	1104	3116	4116	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r4_f1	4	1	1104	3116	4116	PTPN12+UBASH3B	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	PTPN12+ZBTB10	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	PTPN12+ZBTB25	outer_train	inner_val	257	1
+r4_f1	4	1	1104	3116	4116	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r4_f1	4	1	1104	3116	4116	S1PR2+SGK1	outer_train	inner_val	312	1
+r4_f1	4	1	1104	3116	4116	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r4_f1	4	1	1104	3116	4116	SAMD1+UBASH3B	outer_train	inner_val	209	1
+r4_f1	4	1	1104	3116	4116	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r4_f1	4	1	1104	3116	4116	SGK1+TBX2	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	SGK1+TBX3	outer_train	inner_train	243	1
+r4_f1	4	1	1104	3116	4116	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r4_f1	4	1	1104	3116	4116	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r4_f1	4	1	1104	3116	4116	TBX2+TBX3	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	UBASH3A+UBASH3B	outer_test		0	0
+r4_f1	4	1	1104	3116	4116	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r4_f2	4	2	1104	3117	4117	AHR+FEV	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	AHR+KLF1	outer_train	inner_train	412	1
+r4_f2	4	2	1104	3117	4117	BAK1+BCL2L11	outer_train	inner_train	153	1
+r4_f2	4	2	1104	3117	4117	BAK1+KLF1	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	BAK1+TMSB4X	outer_train	inner_train	267	1
+r4_f2	4	2	1104	3117	4117	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r4_f2	4	2	1104	3117	4117	BPGM+SAMD1	outer_train	inner_val	240	1
+r4_f2	4	2	1104	3117	4117	BPGM+ZBTB1	outer_train	inner_val	283	1
+r4_f2	4	2	1104	3117	4117	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r4_f2	4	2	1104	3117	4117	C3orf72+FOXL2	outer_train	inner_train	49	1
+r4_f2	4	2	1104	3117	4117	CBFA2T3+FEV	outer_train	inner_train	153	1
+r4_f2	4	2	1104	3117	4117	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r4_f2	4	2	1104	3117	4117	CBFA2T3+PRDM1	outer_train	inner_train	109	1
+r4_f2	4	2	1104	3117	4117	CBL+CNN1	outer_train	inner_train	288	1
+r4_f2	4	2	1104	3117	4117	CBL+PTPN12	outer_train	inner_val	257	1
+r4_f2	4	2	1104	3117	4117	CBL+PTPN9	outer_train	inner_train	234	1
+r4_f2	4	2	1104	3117	4117	CBL+TGFBR2	outer_train	inner_train	156	1
+r4_f2	4	2	1104	3117	4117	CBL+UBASH3A	outer_train	inner_train	50	1
+r4_f2	4	2	1104	3117	4117	CBL+UBASH3B	outer_train	inner_val	326	1
+r4_f2	4	2	1104	3117	4117	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r4_f2	4	2	1104	3117	4117	CDKN1A+CDKN1C	outer_train	inner_train	80	1
+r4_f2	4	2	1104	3117	4117	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r4_f2	4	2	1104	3117	4117	CEBPA+CEBPB	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	CEBPA+CEBPE	outer_train	inner_train	240	1
+r4_f2	4	2	1104	3117	4117	CEBPA+JUN	outer_train	inner_train	70	1
+r4_f2	4	2	1104	3117	4117	CEBPA+KLF1	outer_train	inner_train	308	1
+r4_f2	4	2	1104	3117	4117	CEBPA+ZC3HAV1	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	CEBPB+CEBPE	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	CEBPB+FOSB	outer_train	inner_train	85	1
+r4_f2	4	2	1104	3117	4117	CEBPB+JUN	outer_train	inner_train	52	1
+r4_f2	4	2	1104	3117	4117	CEBPB+LYL1	outer_train	inner_val	159	1
+r4_f2	4	2	1104	3117	4117	CEBPB+MAPK1	outer_train	inner_train	337	1
+r4_f2	4	2	1104	3117	4117	CEBPB+OSR2	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	CEBPB+PTPN12	outer_train	inner_train	266	1
+r4_f2	4	2	1104	3117	4117	CEBPE+CNN1	outer_train	inner_val	194	1
+r4_f2	4	2	1104	3117	4117	CEBPE+ETS2	outer_train	inner_train	320	1
+r4_f2	4	2	1104	3117	4117	CEBPE+FOSB	outer_train	inner_train	142	1
+r4_f2	4	2	1104	3117	4117	CEBPE+KLF1	outer_train	inner_train	389	1
+r4_f2	4	2	1104	3117	4117	CEBPE+PTPN12	outer_train	inner_train	317	1
+r4_f2	4	2	1104	3117	4117	CEBPE+RUNX1T1	outer_train	inner_val	1030	1
+r4_f2	4	2	1104	3117	4117	CEBPE+SET	outer_train	inner_train	529	1
+r4_f2	4	2	1104	3117	4117	CEBPE+SPI1	outer_train	inner_train	175	1
+r4_f2	4	2	1104	3117	4117	CEBPE+ZC3HAV1	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	CLDN6+KLF1	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	CNN1+ETS2	outer_train	inner_val	785	1
+r4_f2	4	2	1104	3117	4117	CNN1+MAPK1	outer_train	inner_train	325	1
+r4_f2	4	2	1104	3117	4117	CNN1+UBASH3A	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	CNN1+UBASH3B	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	COL2A1+KLF1	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	DLX2+SNAI1	outer_train	inner_train	107	1
+r4_f2	4	2	1104	3117	4117	DLX2+ZBTB10	outer_train	inner_train	74	1
+r4_f2	4	2	1104	3117	4117	DUSP9+ETS2	outer_train	inner_train	698	1
+r4_f2	4	2	1104	3117	4117	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r4_f2	4	2	1104	3117	4117	DUSP9+KLF1	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	DUSP9+MAPK1	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	DUSP9+PRTG	outer_train	inner_train	238	1
+r4_f2	4	2	1104	3117	4117	DUSP9+SNAI1	outer_train	inner_val	168	1
+r4_f2	4	2	1104	3117	4117	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r4_f2	4	2	1104	3117	4117	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r4_f2	4	2	1104	3117	4117	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r4_f2	4	2	1104	3117	4117	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r4_f2	4	2	1104	3117	4117	ETS2+IGDCC3	outer_train	inner_val	365	1
+r4_f2	4	2	1104	3117	4117	ETS2+IKZF3	outer_train	inner_train	388	1
+r4_f2	4	2	1104	3117	4117	ETS2+MAP7D1	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	ETS2+MAPK1	outer_train	inner_train	432	1
+r4_f2	4	2	1104	3117	4117	ETS2+PRTG	outer_train	inner_train	354	1
+r4_f2	4	2	1104	3117	4117	ETS2+TGFBR2	outer_train	inner_train	275	1
+r4_f2	4	2	1104	3117	4117	FEV+ISL2	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	FEV+MAP7D1	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	FOSB+IKZF3	outer_train	inner_val	204	1
+r4_f2	4	2	1104	3117	4117	FOSB+OSR2	outer_train	inner_train	324	1
+r4_f2	4	2	1104	3117	4117	FOSB+PTPN12	outer_train	inner_val	291	1
+r4_f2	4	2	1104	3117	4117	FOSB+UBASH3B	outer_train	inner_train	363	1
+r4_f2	4	2	1104	3117	4117	FOXA1+FOXA3	outer_train	inner_train	181	1
+r4_f2	4	2	1104	3117	4117	FOXA1+FOXF1	outer_train	inner_val	237	1
+r4_f2	4	2	1104	3117	4117	FOXA1+FOXL2	outer_train	inner_train	179	1
+r4_f2	4	2	1104	3117	4117	FOXA1+HOXB9	outer_train	inner_train	266	1
+r4_f2	4	2	1104	3117	4117	FOXA1+KLF1	outer_train	inner_train	323	1
+r4_f2	4	2	1104	3117	4117	FOXA3+FOXF1	outer_train	inner_train	146	1
+r4_f2	4	2	1104	3117	4117	FOXA3+FOXL2	outer_train	inner_train	113	1
+r4_f2	4	2	1104	3117	4117	FOXA3+HOXB9	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	FOXF1+FOXL2	outer_train	inner_train	173	1
+r4_f2	4	2	1104	3117	4117	FOXF1+HOXB9	outer_train	inner_train	173	1
+r4_f2	4	2	1104	3117	4117	FOXL2+HOXB9	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	FOXL2+MEIS1	outer_train	inner_val	177	1
+r4_f2	4	2	1104	3117	4117	FOXL2+POU3F2	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	FOXL2+ZNF318	outer_train	inner_val	197	1
+r4_f2	4	2	1104	3117	4117	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r4_f2	4	2	1104	3117	4117	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r4_f2	4	2	1104	3117	4117	IGDCC3+PRTG	outer_train	inner_train	108	1
+r4_f2	4	2	1104	3117	4117	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r4_f2	4	2	1104	3117	4117	IGDCC3+ZBTB25	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r4_f2	4	2	1104	3117	4117	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r4_f2	4	2	1104	3117	4117	IKZF3+MAPK1	outer_train	inner_train	264	1
+r4_f2	4	2	1104	3117	4117	IRF1+SET	outer_train	inner_train	367	1
+r4_f2	4	2	1104	3117	4117	KIF18B+KIF2C	outer_train	inner_train	83	1
+r4_f2	4	2	1104	3117	4117	KLF1+MAP2K6	outer_train	inner_val	222	1
+r4_f2	4	2	1104	3117	4117	KLF1+SET	outer_train	inner_train	541	1
+r4_f2	4	2	1104	3117	4117	KLF1+TGFBR2	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	MAP2K3+MAP2K6	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r4_f2	4	2	1104	3117	4117	MAP2K6+SPI1	outer_train	inner_val	242	1
+r4_f2	4	2	1104	3117	4117	MAPK1+PRTG	outer_train	inner_train	380	1
+r4_f2	4	2	1104	3117	4117	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r4_f2	4	2	1104	3117	4117	OSR2+PTPN12	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	OSR2+UBASH3B	outer_train	inner_train	677	1
+r4_f2	4	2	1104	3117	4117	PLK4+STIL	outer_train	inner_val	66	1
+r4_f2	4	2	1104	3117	4117	PRTG+TGFBR2	outer_train	inner_train	208	1
+r4_f2	4	2	1104	3117	4117	PTPN12+PTPN9	outer_train	inner_train	295	1
+r4_f2	4	2	1104	3117	4117	PTPN12+SAMD1	outer_train	inner_train	292	1
+r4_f2	4	2	1104	3117	4117	PTPN12+SNAI1	outer_train	inner_val	244	1
+r4_f2	4	2	1104	3117	4117	PTPN12+UBASH3A	outer_train	inner_val	255	1
+r4_f2	4	2	1104	3117	4117	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r4_f2	4	2	1104	3117	4117	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r4_f2	4	2	1104	3117	4117	PTPN12+ZBTB25	outer_train	inner_val	257	1
+r4_f2	4	2	1104	3117	4117	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r4_f2	4	2	1104	3117	4117	S1PR2+SGK1	outer_train	inner_train	312	1
+r4_f2	4	2	1104	3117	4117	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r4_f2	4	2	1104	3117	4117	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r4_f2	4	2	1104	3117	4117	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r4_f2	4	2	1104	3117	4117	SGK1+TBX2	outer_train	inner_train	287	1
+r4_f2	4	2	1104	3117	4117	SGK1+TBX3	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	SNAI1+UBASH3B	outer_test		0	0
+r4_f2	4	2	1104	3117	4117	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r4_f2	4	2	1104	3117	4117	TBX2+TBX3	outer_train	inner_train	969	1
+r4_f2	4	2	1104	3117	4117	UBASH3A+UBASH3B	outer_train	inner_train	426	1
+r4_f2	4	2	1104	3117	4117	UBASH3B+ZBTB25	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	AHR+FEV	outer_train	inner_train	264	1
+r4_f3	4	3	1104	3118	4118	AHR+KLF1	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	BAK1+BCL2L11	outer_train	inner_val	153	1
+r4_f3	4	3	1104	3118	4118	BAK1+KLF1	outer_train	inner_val	323	1
+r4_f3	4	3	1104	3118	4118	BAK1+TMSB4X	outer_train	inner_train	267	1
+r4_f3	4	3	1104	3118	4118	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r4_f3	4	3	1104	3118	4118	BPGM+SAMD1	outer_train	inner_train	240	1
+r4_f3	4	3	1104	3118	4118	BPGM+ZBTB1	outer_train	inner_val	283	1
+r4_f3	4	3	1104	3118	4118	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r4_f3	4	3	1104	3118	4118	C3orf72+FOXL2	outer_train	inner_train	49	1
+r4_f3	4	3	1104	3118	4118	CBFA2T3+FEV	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	CBFA2T3+POU3F2	outer_train	inner_val	202	1
+r4_f3	4	3	1104	3118	4118	CBFA2T3+PRDM1	outer_train	inner_train	109	1
+r4_f3	4	3	1104	3118	4118	CBL+CNN1	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	CBL+PTPN12	outer_train	inner_val	257	1
+r4_f3	4	3	1104	3118	4118	CBL+PTPN9	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	CBL+TGFBR2	outer_train	inner_train	156	1
+r4_f3	4	3	1104	3118	4118	CBL+UBASH3A	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	CBL+UBASH3B	outer_train	inner_train	326	1
+r4_f3	4	3	1104	3118	4118	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r4_f3	4	3	1104	3118	4118	CDKN1A+CDKN1C	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r4_f3	4	3	1104	3118	4118	CEBPA+CEBPB	outer_train	inner_train	75	1
+r4_f3	4	3	1104	3118	4118	CEBPA+CEBPE	outer_train	inner_train	240	1
+r4_f3	4	3	1104	3118	4118	CEBPA+JUN	outer_train	inner_train	70	1
+r4_f3	4	3	1104	3118	4118	CEBPA+KLF1	outer_train	inner_train	308	1
+r4_f3	4	3	1104	3118	4118	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r4_f3	4	3	1104	3118	4118	CEBPB+CEBPE	outer_train	inner_val	111	1
+r4_f3	4	3	1104	3118	4118	CEBPB+FOSB	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	CEBPB+JUN	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	CEBPB+LYL1	outer_train	inner_val	159	1
+r4_f3	4	3	1104	3118	4118	CEBPB+MAPK1	outer_train	inner_train	337	1
+r4_f3	4	3	1104	3118	4118	CEBPB+OSR2	outer_train	inner_train	188	1
+r4_f3	4	3	1104	3118	4118	CEBPB+PTPN12	outer_train	inner_train	266	1
+r4_f3	4	3	1104	3118	4118	CEBPE+CNN1	outer_train	inner_train	194	1
+r4_f3	4	3	1104	3118	4118	CEBPE+ETS2	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	CEBPE+FOSB	outer_train	inner_val	142	1
+r4_f3	4	3	1104	3118	4118	CEBPE+KLF1	outer_train	inner_train	389	1
+r4_f3	4	3	1104	3118	4118	CEBPE+PTPN12	outer_train	inner_train	317	1
+r4_f3	4	3	1104	3118	4118	CEBPE+RUNX1T1	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	CEBPE+SET	outer_train	inner_val	529	1
+r4_f3	4	3	1104	3118	4118	CEBPE+SPI1	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r4_f3	4	3	1104	3118	4118	CLDN6+KLF1	outer_train	inner_val	215	1
+r4_f3	4	3	1104	3118	4118	CNN1+ETS2	outer_train	inner_val	785	1
+r4_f3	4	3	1104	3118	4118	CNN1+MAPK1	outer_train	inner_train	325	1
+r4_f3	4	3	1104	3118	4118	CNN1+UBASH3A	outer_train	inner_train	144	1
+r4_f3	4	3	1104	3118	4118	CNN1+UBASH3B	outer_train	inner_train	355	1
+r4_f3	4	3	1104	3118	4118	COL2A1+KLF1	outer_train	inner_train	251	1
+r4_f3	4	3	1104	3118	4118	DLX2+SNAI1	outer_train	inner_train	107	1
+r4_f3	4	3	1104	3118	4118	DLX2+ZBTB10	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	DUSP9+ETS2	outer_train	inner_train	698	1
+r4_f3	4	3	1104	3118	4118	DUSP9+IGDCC3	outer_train	inner_train	323	1
+r4_f3	4	3	1104	3118	4118	DUSP9+KLF1	outer_train	inner_train	320	1
+r4_f3	4	3	1104	3118	4118	DUSP9+MAPK1	outer_train	inner_train	247	1
+r4_f3	4	3	1104	3118	4118	DUSP9+PRTG	outer_train	inner_train	238	1
+r4_f3	4	3	1104	3118	4118	DUSP9+SNAI1	outer_train	inner_train	168	1
+r4_f3	4	3	1104	3118	4118	ELMSAN1+LHX1	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r4_f3	4	3	1104	3118	4118	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r4_f3	4	3	1104	3118	4118	ELMSAN1+ZBTB10	outer_train	inner_val	161	1
+r4_f3	4	3	1104	3118	4118	ETS2+IGDCC3	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	ETS2+IKZF3	outer_train	inner_val	388	1
+r4_f3	4	3	1104	3118	4118	ETS2+MAP7D1	outer_train	inner_train	265	1
+r4_f3	4	3	1104	3118	4118	ETS2+MAPK1	outer_train	inner_train	432	1
+r4_f3	4	3	1104	3118	4118	ETS2+PRTG	outer_train	inner_train	354	1
+r4_f3	4	3	1104	3118	4118	ETS2+TGFBR2	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	FEV+ISL2	outer_train	inner_train	272	1
+r4_f3	4	3	1104	3118	4118	FEV+MAP7D1	outer_train	inner_train	246	1
+r4_f3	4	3	1104	3118	4118	FOSB+IKZF3	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	FOSB+OSR2	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	FOSB+PTPN12	outer_train	inner_train	291	1
+r4_f3	4	3	1104	3118	4118	FOSB+UBASH3B	outer_train	inner_train	363	1
+r4_f3	4	3	1104	3118	4118	FOXA1+FOXA3	outer_train	inner_train	181	1
+r4_f3	4	3	1104	3118	4118	FOXA1+FOXF1	outer_train	inner_train	237	1
+r4_f3	4	3	1104	3118	4118	FOXA1+FOXL2	outer_train	inner_train	179	1
+r4_f3	4	3	1104	3118	4118	FOXA1+HOXB9	outer_train	inner_train	266	1
+r4_f3	4	3	1104	3118	4118	FOXA1+KLF1	outer_train	inner_train	323	1
+r4_f3	4	3	1104	3118	4118	FOXA3+FOXF1	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	FOXA3+FOXL2	outer_train	inner_train	113	1
+r4_f3	4	3	1104	3118	4118	FOXA3+HOXB9	outer_train	inner_train	301	1
+r4_f3	4	3	1104	3118	4118	FOXF1+FOXL2	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	FOXF1+HOXB9	outer_train	inner_train	173	1
+r4_f3	4	3	1104	3118	4118	FOXL2+HOXB9	outer_train	inner_train	87	1
+r4_f3	4	3	1104	3118	4118	FOXL2+MEIS1	outer_train	inner_train	177	1
+r4_f3	4	3	1104	3118	4118	FOXL2+POU3F2	outer_train	inner_train	286	1
+r4_f3	4	3	1104	3118	4118	FOXL2+ZNF318	outer_train	inner_val	197	1
+r4_f3	4	3	1104	3118	4118	HOXC13+ZC3HAV1	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	IGDCC3+MAPK1	outer_train	inner_train	293	1
+r4_f3	4	3	1104	3118	4118	IGDCC3+PRTG	outer_train	inner_train	108	1
+r4_f3	4	3	1104	3118	4118	IGDCC3+TGFBR2	outer_train	inner_val	262	1
+r4_f3	4	3	1104	3118	4118	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r4_f3	4	3	1104	3118	4118	IKZF3+MAP2K3	outer_train	inner_val	220	1
+r4_f3	4	3	1104	3118	4118	IKZF3+MAP2K6	outer_train	inner_train	251	1
+r4_f3	4	3	1104	3118	4118	IKZF3+MAPK1	outer_train	inner_train	264	1
+r4_f3	4	3	1104	3118	4118	IRF1+SET	outer_train	inner_train	367	1
+r4_f3	4	3	1104	3118	4118	KIF18B+KIF2C	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	KLF1+MAP2K6	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	KLF1+SET	outer_train	inner_train	541	1
+r4_f3	4	3	1104	3118	4118	KLF1+TGFBR2	outer_train	inner_train	263	1
+r4_f3	4	3	1104	3118	4118	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r4_f3	4	3	1104	3118	4118	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r4_f3	4	3	1104	3118	4118	MAP2K6+SPI1	outer_train	inner_train	242	1
+r4_f3	4	3	1104	3118	4118	MAPK1+PRTG	outer_train	inner_train	380	1
+r4_f3	4	3	1104	3118	4118	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r4_f3	4	3	1104	3118	4118	OSR2+PTPN12	outer_train	inner_val	283	1
+r4_f3	4	3	1104	3118	4118	OSR2+UBASH3B	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	PLK4+STIL	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	PRTG+TGFBR2	outer_train	inner_train	208	1
+r4_f3	4	3	1104	3118	4118	PTPN12+PTPN9	outer_train	inner_train	295	1
+r4_f3	4	3	1104	3118	4118	PTPN12+SAMD1	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	PTPN12+SNAI1	outer_train	inner_train	244	1
+r4_f3	4	3	1104	3118	4118	PTPN12+UBASH3A	outer_test		0	0
+r4_f3	4	3	1104	3118	4118	PTPN12+UBASH3B	outer_train	inner_val	260	1
+r4_f3	4	3	1104	3118	4118	PTPN12+ZBTB10	outer_train	inner_val	230	1
+r4_f3	4	3	1104	3118	4118	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r4_f3	4	3	1104	3118	4118	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r4_f3	4	3	1104	3118	4118	S1PR2+SGK1	outer_train	inner_train	312	1
+r4_f3	4	3	1104	3118	4118	SAMD1+TGFBR2	outer_train	inner_val	59	1
+r4_f3	4	3	1104	3118	4118	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r4_f3	4	3	1104	3118	4118	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r4_f3	4	3	1104	3118	4118	SGK1+TBX2	outer_train	inner_train	287	1
+r4_f3	4	3	1104	3118	4118	SGK1+TBX3	outer_train	inner_train	243	1
+r4_f3	4	3	1104	3118	4118	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r4_f3	4	3	1104	3118	4118	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r4_f3	4	3	1104	3118	4118	TBX2+TBX3	outer_train	inner_train	969	1
+r4_f3	4	3	1104	3118	4118	UBASH3A+UBASH3B	outer_train	inner_val	426	1
+r4_f3	4	3	1104	3118	4118	UBASH3B+ZBTB25	outer_train	inner_train	224	1
+r4_f4	4	4	1104	3119	4119	AHR+FEV	outer_train	inner_train	264	1
+r4_f4	4	4	1104	3119	4119	AHR+KLF1	outer_train	inner_val	412	1
+r4_f4	4	4	1104	3119	4119	BAK1+BCL2L11	outer_train	inner_train	153	1
+r4_f4	4	4	1104	3119	4119	BAK1+KLF1	outer_train	inner_train	323	1
+r4_f4	4	4	1104	3119	4119	BAK1+TMSB4X	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	BCL2L11+TGFBR2	outer_train	inner_train	382	1
+r4_f4	4	4	1104	3119	4119	BPGM+SAMD1	outer_train	inner_train	240	1
+r4_f4	4	4	1104	3119	4119	BPGM+ZBTB1	outer_train	inner_train	283	1
+r4_f4	4	4	1104	3119	4119	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r4_f4	4	4	1104	3119	4119	C3orf72+FOXL2	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	CBFA2T3+FEV	outer_train	inner_train	153	1
+r4_f4	4	4	1104	3119	4119	CBFA2T3+POU3F2	outer_train	inner_train	202	1
+r4_f4	4	4	1104	3119	4119	CBFA2T3+PRDM1	outer_train	inner_val	109	1
+r4_f4	4	4	1104	3119	4119	CBL+CNN1	outer_train	inner_train	288	1
+r4_f4	4	4	1104	3119	4119	CBL+PTPN12	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	CBL+PTPN9	outer_train	inner_train	234	1
+r4_f4	4	4	1104	3119	4119	CBL+TGFBR2	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	CBL+UBASH3A	outer_train	inner_train	50	1
+r4_f4	4	4	1104	3119	4119	CBL+UBASH3B	outer_train	inner_train	326	1
+r4_f4	4	4	1104	3119	4119	CDKN1A+CDKN1B	outer_train	inner_val	98	1
+r4_f4	4	4	1104	3119	4119	CDKN1A+CDKN1C	outer_train	inner_val	80	1
+r4_f4	4	4	1104	3119	4119	CDKN1B+CDKN1C	outer_train	inner_train	79	1
+r4_f4	4	4	1104	3119	4119	CEBPA+CEBPB	outer_train	inner_train	75	1
+r4_f4	4	4	1104	3119	4119	CEBPA+CEBPE	outer_train	inner_train	240	1
+r4_f4	4	4	1104	3119	4119	CEBPA+JUN	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	CEBPA+KLF1	outer_train	inner_train	308	1
+r4_f4	4	4	1104	3119	4119	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r4_f4	4	4	1104	3119	4119	CEBPB+CEBPE	outer_train	inner_train	111	1
+r4_f4	4	4	1104	3119	4119	CEBPB+FOSB	outer_train	inner_train	85	1
+r4_f4	4	4	1104	3119	4119	CEBPB+JUN	outer_train	inner_train	52	1
+r4_f4	4	4	1104	3119	4119	CEBPB+LYL1	outer_train	inner_train	159	1
+r4_f4	4	4	1104	3119	4119	CEBPB+MAPK1	outer_train	inner_val	337	1
+r4_f4	4	4	1104	3119	4119	CEBPB+OSR2	outer_train	inner_train	188	1
+r4_f4	4	4	1104	3119	4119	CEBPB+PTPN12	outer_train	inner_train	266	1
+r4_f4	4	4	1104	3119	4119	CEBPE+CNN1	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	CEBPE+ETS2	outer_train	inner_train	320	1
+r4_f4	4	4	1104	3119	4119	CEBPE+FOSB	outer_train	inner_train	142	1
+r4_f4	4	4	1104	3119	4119	CEBPE+KLF1	outer_train	inner_val	389	1
+r4_f4	4	4	1104	3119	4119	CEBPE+PTPN12	outer_train	inner_train	317	1
+r4_f4	4	4	1104	3119	4119	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r4_f4	4	4	1104	3119	4119	CEBPE+SET	outer_train	inner_train	529	1
+r4_f4	4	4	1104	3119	4119	CEBPE+SPI1	outer_train	inner_train	175	1
+r4_f4	4	4	1104	3119	4119	CEBPE+ZC3HAV1	outer_train	inner_train	346	1
+r4_f4	4	4	1104	3119	4119	CLDN6+KLF1	outer_train	inner_val	215	1
+r4_f4	4	4	1104	3119	4119	CNN1+ETS2	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	CNN1+MAPK1	outer_train	inner_train	325	1
+r4_f4	4	4	1104	3119	4119	CNN1+UBASH3A	outer_train	inner_val	144	1
+r4_f4	4	4	1104	3119	4119	CNN1+UBASH3B	outer_train	inner_val	355	1
+r4_f4	4	4	1104	3119	4119	COL2A1+KLF1	outer_train	inner_train	251	1
+r4_f4	4	4	1104	3119	4119	DLX2+SNAI1	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	DLX2+ZBTB10	outer_train	inner_val	74	1
+r4_f4	4	4	1104	3119	4119	DUSP9+ETS2	outer_train	inner_val	698	1
+r4_f4	4	4	1104	3119	4119	DUSP9+IGDCC3	outer_train	inner_val	323	1
+r4_f4	4	4	1104	3119	4119	DUSP9+KLF1	outer_train	inner_train	320	1
+r4_f4	4	4	1104	3119	4119	DUSP9+MAPK1	outer_train	inner_train	247	1
+r4_f4	4	4	1104	3119	4119	DUSP9+PRTG	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	DUSP9+SNAI1	outer_train	inner_train	168	1
+r4_f4	4	4	1104	3119	4119	ELMSAN1+LHX1	outer_train	inner_val	547	1
+r4_f4	4	4	1104	3119	4119	ELMSAN1+MAP2K3	outer_train	inner_train	484	1
+r4_f4	4	4	1104	3119	4119	ELMSAN1+MAP2K6	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r4_f4	4	4	1104	3119	4119	ETS2+IGDCC3	outer_train	inner_train	365	1
+r4_f4	4	4	1104	3119	4119	ETS2+IKZF3	outer_train	inner_train	388	1
+r4_f4	4	4	1104	3119	4119	ETS2+MAP7D1	outer_train	inner_train	265	1
+r4_f4	4	4	1104	3119	4119	ETS2+MAPK1	outer_train	inner_train	432	1
+r4_f4	4	4	1104	3119	4119	ETS2+PRTG	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	ETS2+TGFBR2	outer_train	inner_train	275	1
+r4_f4	4	4	1104	3119	4119	FEV+ISL2	outer_train	inner_train	272	1
+r4_f4	4	4	1104	3119	4119	FEV+MAP7D1	outer_train	inner_train	246	1
+r4_f4	4	4	1104	3119	4119	FOSB+IKZF3	outer_train	inner_val	204	1
+r4_f4	4	4	1104	3119	4119	FOSB+OSR2	outer_train	inner_train	324	1
+r4_f4	4	4	1104	3119	4119	FOSB+PTPN12	outer_train	inner_train	291	1
+r4_f4	4	4	1104	3119	4119	FOSB+UBASH3B	outer_train	inner_train	363	1
+r4_f4	4	4	1104	3119	4119	FOXA1+FOXA3	outer_train	inner_train	181	1
+r4_f4	4	4	1104	3119	4119	FOXA1+FOXF1	outer_train	inner_train	237	1
+r4_f4	4	4	1104	3119	4119	FOXA1+FOXL2	outer_train	inner_train	179	1
+r4_f4	4	4	1104	3119	4119	FOXA1+HOXB9	outer_train	inner_train	266	1
+r4_f4	4	4	1104	3119	4119	FOXA1+KLF1	outer_train	inner_train	323	1
+r4_f4	4	4	1104	3119	4119	FOXA3+FOXF1	outer_train	inner_train	146	1
+r4_f4	4	4	1104	3119	4119	FOXA3+FOXL2	outer_train	inner_train	113	1
+r4_f4	4	4	1104	3119	4119	FOXA3+HOXB9	outer_train	inner_train	301	1
+r4_f4	4	4	1104	3119	4119	FOXF1+FOXL2	outer_train	inner_val	173	1
+r4_f4	4	4	1104	3119	4119	FOXF1+HOXB9	outer_train	inner_train	173	1
+r4_f4	4	4	1104	3119	4119	FOXL2+HOXB9	outer_train	inner_train	87	1
+r4_f4	4	4	1104	3119	4119	FOXL2+MEIS1	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	FOXL2+POU3F2	outer_train	inner_train	286	1
+r4_f4	4	4	1104	3119	4119	FOXL2+ZNF318	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	HOXC13+ZC3HAV1	outer_train	inner_train	543	1
+r4_f4	4	4	1104	3119	4119	IGDCC3+MAPK1	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	IGDCC3+PRTG	outer_train	inner_train	108	1
+r4_f4	4	4	1104	3119	4119	IGDCC3+TGFBR2	outer_train	inner_train	262	1
+r4_f4	4	4	1104	3119	4119	IGDCC3+ZBTB25	outer_train	inner_train	99	1
+r4_f4	4	4	1104	3119	4119	IKZF3+MAP2K3	outer_train	inner_train	220	1
+r4_f4	4	4	1104	3119	4119	IKZF3+MAP2K6	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	IKZF3+MAPK1	outer_train	inner_train	264	1
+r4_f4	4	4	1104	3119	4119	IRF1+SET	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	KIF18B+KIF2C	outer_train	inner_train	83	1
+r4_f4	4	4	1104	3119	4119	KLF1+MAP2K6	outer_train	inner_val	222	1
+r4_f4	4	4	1104	3119	4119	KLF1+SET	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	KLF1+TGFBR2	outer_train	inner_val	263	1
+r4_f4	4	4	1104	3119	4119	MAP2K3+MAP2K6	outer_train	inner_train	458	1
+r4_f4	4	4	1104	3119	4119	MAP2K3+SLC38A2	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	MAP2K6+SPI1	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	MAPK1+PRTG	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r4_f4	4	4	1104	3119	4119	OSR2+PTPN12	outer_train	inner_val	283	1
+r4_f4	4	4	1104	3119	4119	OSR2+UBASH3B	outer_train	inner_train	677	1
+r4_f4	4	4	1104	3119	4119	PLK4+STIL	outer_train	inner_train	66	1
+r4_f4	4	4	1104	3119	4119	PRTG+TGFBR2	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	PTPN12+PTPN9	outer_train	inner_train	295	1
+r4_f4	4	4	1104	3119	4119	PTPN12+SAMD1	outer_train	inner_train	292	1
+r4_f4	4	4	1104	3119	4119	PTPN12+SNAI1	outer_train	inner_train	244	1
+r4_f4	4	4	1104	3119	4119	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r4_f4	4	4	1104	3119	4119	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r4_f4	4	4	1104	3119	4119	PTPN12+ZBTB10	outer_train	inner_val	230	1
+r4_f4	4	4	1104	3119	4119	PTPN12+ZBTB25	outer_train	inner_train	257	1
+r4_f4	4	4	1104	3119	4119	PTPN9+UBASH3B	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	S1PR2+SGK1	outer_train	inner_val	312	1
+r4_f4	4	4	1104	3119	4119	SAMD1+TGFBR2	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	SAMD1+UBASH3B	outer_train	inner_train	209	1
+r4_f4	4	4	1104	3119	4119	SAMD1+ZBTB1	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	SGK1+TBX2	outer_train	inner_train	287	1
+r4_f4	4	4	1104	3119	4119	SGK1+TBX3	outer_train	inner_train	243	1
+r4_f4	4	4	1104	3119	4119	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r4_f4	4	4	1104	3119	4119	SNAI1+ZBTB10	outer_test		0	0
+r4_f4	4	4	1104	3119	4119	TBX2+TBX3	outer_train	inner_train	969	1
+r4_f4	4	4	1104	3119	4119	UBASH3A+UBASH3B	outer_train	inner_train	426	1
+r4_f4	4	4	1104	3119	4119	UBASH3B+ZBTB25	outer_train	inner_val	224	1
+r4_f5	4	5	1104	3120	4120	AHR+FEV	outer_train	inner_train	264	1
+r4_f5	4	5	1104	3120	4120	AHR+KLF1	outer_train	inner_train	412	1
+r4_f5	4	5	1104	3120	4120	BAK1+BCL2L11	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	BAK1+KLF1	outer_train	inner_train	323	1
+r4_f5	4	5	1104	3120	4120	BAK1+TMSB4X	outer_train	inner_train	267	1
+r4_f5	4	5	1104	3120	4120	BCL2L11+TGFBR2	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	BPGM+SAMD1	outer_train	inner_train	240	1
+r4_f5	4	5	1104	3120	4120	BPGM+ZBTB1	outer_train	inner_train	283	1
+r4_f5	4	5	1104	3120	4120	C19orf26+TGFBR2	outer_train	inner_train	274	1
+r4_f5	4	5	1104	3120	4120	C3orf72+FOXL2	outer_train	inner_train	49	1
+r4_f5	4	5	1104	3120	4120	CBFA2T3+FEV	outer_train	inner_val	153	1
+r4_f5	4	5	1104	3120	4120	CBFA2T3+POU3F2	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	CBFA2T3+PRDM1	outer_train	inner_train	109	1
+r4_f5	4	5	1104	3120	4120	CBL+CNN1	outer_train	inner_train	288	1
+r4_f5	4	5	1104	3120	4120	CBL+PTPN12	outer_train	inner_val	257	1
+r4_f5	4	5	1104	3120	4120	CBL+PTPN9	outer_train	inner_train	234	1
+r4_f5	4	5	1104	3120	4120	CBL+TGFBR2	outer_train	inner_train	156	1
+r4_f5	4	5	1104	3120	4120	CBL+UBASH3A	outer_train	inner_train	50	1
+r4_f5	4	5	1104	3120	4120	CBL+UBASH3B	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	CDKN1A+CDKN1B	outer_train	inner_train	98	1
+r4_f5	4	5	1104	3120	4120	CDKN1A+CDKN1C	outer_train	inner_val	80	1
+r4_f5	4	5	1104	3120	4120	CDKN1B+CDKN1C	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	CEBPA+CEBPB	outer_train	inner_train	75	1
+r4_f5	4	5	1104	3120	4120	CEBPA+CEBPE	outer_train	inner_train	240	1
+r4_f5	4	5	1104	3120	4120	CEBPA+JUN	outer_train	inner_train	70	1
+r4_f5	4	5	1104	3120	4120	CEBPA+KLF1	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	CEBPA+ZC3HAV1	outer_train	inner_train	124	1
+r4_f5	4	5	1104	3120	4120	CEBPB+CEBPE	outer_train	inner_val	111	1
+r4_f5	4	5	1104	3120	4120	CEBPB+FOSB	outer_train	inner_train	85	1
+r4_f5	4	5	1104	3120	4120	CEBPB+JUN	outer_train	inner_train	52	1
+r4_f5	4	5	1104	3120	4120	CEBPB+LYL1	outer_train	inner_train	159	1
+r4_f5	4	5	1104	3120	4120	CEBPB+MAPK1	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	CEBPB+OSR2	outer_train	inner_train	188	1
+r4_f5	4	5	1104	3120	4120	CEBPB+PTPN12	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	CEBPE+CNN1	outer_train	inner_val	194	1
+r4_f5	4	5	1104	3120	4120	CEBPE+ETS2	outer_train	inner_train	320	1
+r4_f5	4	5	1104	3120	4120	CEBPE+FOSB	outer_train	inner_train	142	1
+r4_f5	4	5	1104	3120	4120	CEBPE+KLF1	outer_train	inner_train	389	1
+r4_f5	4	5	1104	3120	4120	CEBPE+PTPN12	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	CEBPE+RUNX1T1	outer_train	inner_train	1030	1
+r4_f5	4	5	1104	3120	4120	CEBPE+SET	outer_train	inner_train	529	1
+r4_f5	4	5	1104	3120	4120	CEBPE+SPI1	outer_train	inner_train	175	1
+r4_f5	4	5	1104	3120	4120	CEBPE+ZC3HAV1	outer_train	inner_val	346	1
+r4_f5	4	5	1104	3120	4120	CLDN6+KLF1	outer_train	inner_train	215	1
+r4_f5	4	5	1104	3120	4120	CNN1+ETS2	outer_train	inner_train	785	1
+r4_f5	4	5	1104	3120	4120	CNN1+MAPK1	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	CNN1+UBASH3A	outer_train	inner_train	144	1
+r4_f5	4	5	1104	3120	4120	CNN1+UBASH3B	outer_train	inner_train	355	1
+r4_f5	4	5	1104	3120	4120	COL2A1+KLF1	outer_train	inner_train	251	1
+r4_f5	4	5	1104	3120	4120	DLX2+SNAI1	outer_train	inner_train	107	1
+r4_f5	4	5	1104	3120	4120	DLX2+ZBTB10	outer_train	inner_train	74	1
+r4_f5	4	5	1104	3120	4120	DUSP9+ETS2	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	DUSP9+IGDCC3	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	DUSP9+KLF1	outer_train	inner_train	320	1
+r4_f5	4	5	1104	3120	4120	DUSP9+MAPK1	outer_train	inner_train	247	1
+r4_f5	4	5	1104	3120	4120	DUSP9+PRTG	outer_train	inner_train	238	1
+r4_f5	4	5	1104	3120	4120	DUSP9+SNAI1	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	ELMSAN1+LHX1	outer_train	inner_train	547	1
+r4_f5	4	5	1104	3120	4120	ELMSAN1+MAP2K3	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	ELMSAN1+MAP2K6	outer_train	inner_train	365	1
+r4_f5	4	5	1104	3120	4120	ELMSAN1+ZBTB10	outer_train	inner_train	161	1
+r4_f5	4	5	1104	3120	4120	ETS2+IGDCC3	outer_train	inner_train	365	1
+r4_f5	4	5	1104	3120	4120	ETS2+IKZF3	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	ETS2+MAP7D1	outer_train	inner_train	265	1
+r4_f5	4	5	1104	3120	4120	ETS2+MAPK1	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	ETS2+PRTG	outer_train	inner_train	354	1
+r4_f5	4	5	1104	3120	4120	ETS2+TGFBR2	outer_train	inner_val	275	1
+r4_f5	4	5	1104	3120	4120	FEV+ISL2	outer_train	inner_val	272	1
+r4_f5	4	5	1104	3120	4120	FEV+MAP7D1	outer_train	inner_train	246	1
+r4_f5	4	5	1104	3120	4120	FOSB+IKZF3	outer_train	inner_train	204	1
+r4_f5	4	5	1104	3120	4120	FOSB+OSR2	outer_train	inner_train	324	1
+r4_f5	4	5	1104	3120	4120	FOSB+PTPN12	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	FOSB+UBASH3B	outer_train	inner_val	363	1
+r4_f5	4	5	1104	3120	4120	FOXA1+FOXA3	outer_train	inner_train	181	1
+r4_f5	4	5	1104	3120	4120	FOXA1+FOXF1	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	FOXA1+FOXL2	outer_train	inner_train	179	1
+r4_f5	4	5	1104	3120	4120	FOXA1+HOXB9	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	FOXA1+KLF1	outer_train	inner_train	323	1
+r4_f5	4	5	1104	3120	4120	FOXA3+FOXF1	outer_train	inner_train	146	1
+r4_f5	4	5	1104	3120	4120	FOXA3+FOXL2	outer_train	inner_train	113	1
+r4_f5	4	5	1104	3120	4120	FOXA3+HOXB9	outer_train	inner_train	301	1
+r4_f5	4	5	1104	3120	4120	FOXF1+FOXL2	outer_train	inner_train	173	1
+r4_f5	4	5	1104	3120	4120	FOXF1+HOXB9	outer_train	inner_train	173	1
+r4_f5	4	5	1104	3120	4120	FOXL2+HOXB9	outer_train	inner_train	87	1
+r4_f5	4	5	1104	3120	4120	FOXL2+MEIS1	outer_train	inner_train	177	1
+r4_f5	4	5	1104	3120	4120	FOXL2+POU3F2	outer_train	inner_val	286	1
+r4_f5	4	5	1104	3120	4120	FOXL2+ZNF318	outer_train	inner_train	197	1
+r4_f5	4	5	1104	3120	4120	HOXC13+ZC3HAV1	outer_train	inner_val	543	1
+r4_f5	4	5	1104	3120	4120	IGDCC3+MAPK1	outer_train	inner_val	293	1
+r4_f5	4	5	1104	3120	4120	IGDCC3+PRTG	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	IGDCC3+TGFBR2	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	IGDCC3+ZBTB25	outer_train	inner_val	99	1
+r4_f5	4	5	1104	3120	4120	IKZF3+MAP2K3	outer_train	inner_val	220	1
+r4_f5	4	5	1104	3120	4120	IKZF3+MAP2K6	outer_train	inner_val	251	1
+r4_f5	4	5	1104	3120	4120	IKZF3+MAPK1	outer_train	inner_train	264	1
+r4_f5	4	5	1104	3120	4120	IRF1+SET	outer_train	inner_val	367	1
+r4_f5	4	5	1104	3120	4120	KIF18B+KIF2C	outer_train	inner_train	83	1
+r4_f5	4	5	1104	3120	4120	KLF1+MAP2K6	outer_train	inner_train	222	1
+r4_f5	4	5	1104	3120	4120	KLF1+SET	outer_train	inner_train	541	1
+r4_f5	4	5	1104	3120	4120	KLF1+TGFBR2	outer_train	inner_train	263	1
+r4_f5	4	5	1104	3120	4120	MAP2K3+MAP2K6	outer_train	inner_val	458	1
+r4_f5	4	5	1104	3120	4120	MAP2K3+SLC38A2	outer_train	inner_train	297	1
+r4_f5	4	5	1104	3120	4120	MAP2K6+SPI1	outer_train	inner_train	242	1
+r4_f5	4	5	1104	3120	4120	MAPK1+PRTG	outer_train	inner_train	380	1
+r4_f5	4	5	1104	3120	4120	MAPK1+TGFBR2	outer_train	inner_train	389	1
+r4_f5	4	5	1104	3120	4120	OSR2+PTPN12	outer_train	inner_val	283	1
+r4_f5	4	5	1104	3120	4120	OSR2+UBASH3B	outer_train	inner_train	677	1
+r4_f5	4	5	1104	3120	4120	PLK4+STIL	outer_train	inner_val	66	1
+r4_f5	4	5	1104	3120	4120	PRTG+TGFBR2	outer_train	inner_train	208	1
+r4_f5	4	5	1104	3120	4120	PTPN12+PTPN9	outer_train	inner_train	295	1
+r4_f5	4	5	1104	3120	4120	PTPN12+SAMD1	outer_train	inner_val	292	1
+r4_f5	4	5	1104	3120	4120	PTPN12+SNAI1	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	PTPN12+UBASH3A	outer_train	inner_train	255	1
+r4_f5	4	5	1104	3120	4120	PTPN12+UBASH3B	outer_train	inner_train	260	1
+r4_f5	4	5	1104	3120	4120	PTPN12+ZBTB10	outer_train	inner_train	230	1
+r4_f5	4	5	1104	3120	4120	PTPN12+ZBTB25	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	PTPN9+UBASH3B	outer_train	inner_train	282	1
+r4_f5	4	5	1104	3120	4120	S1PR2+SGK1	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	SAMD1+TGFBR2	outer_train	inner_train	59	1
+r4_f5	4	5	1104	3120	4120	SAMD1+UBASH3B	outer_test		0	0
+r4_f5	4	5	1104	3120	4120	SAMD1+ZBTB1	outer_train	inner_train	164	1
+r4_f5	4	5	1104	3120	4120	SGK1+TBX2	outer_train	inner_train	287	1
+r4_f5	4	5	1104	3120	4120	SGK1+TBX3	outer_train	inner_val	243	1
+r4_f5	4	5	1104	3120	4120	SNAI1+UBASH3B	outer_train	inner_train	256	1
+r4_f5	4	5	1104	3120	4120	SNAI1+ZBTB10	outer_train	inner_train	85	1
+r4_f5	4	5	1104	3120	4120	TBX2+TBX3	outer_train	inner_train	969	1
+r4_f5	4	5	1104	3120	4120	UBASH3A+UBASH3B	outer_train	inner_train	426	1
+r4_f5	4	5	1104	3120	4120	UBASH3B+ZBTB25	outer_train	inner_train	224	1

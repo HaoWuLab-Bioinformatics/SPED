@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "training_side_only": true,
+  "max_absolute_difference_from_full640_original_frozen64_inference": 0.0,
+  "batchsize64_unchanged": true,
+  "all640_actual_proxy_rows_in_FP32_add_then_FP64_mean": true,
+  "mathematical_identity": "native GEARS eval forward uses x ONLY in final residual addition;compute input-independent delta once per64slot then repeat10 and add each actual proxy row",
+  "neutral_zero_argument_is_not_a_control_sample": true,
+  "neutral_values_are_never_training_targets_or_claimed_measurements": true,
+  "no_model_architecture_parameters_losses_or_selection_rule_changed": true,
+  "no_test_expression_accessed": true,
+  "source_model_sha256": "07fee864bc5020807c90ed5443ff17530116f47f257332466243c233ef2bc857"
+}

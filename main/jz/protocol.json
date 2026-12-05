@@ -1,0 +1,71 @@
+{
+  "frozen_at": "2026-11-23T05:33:56.962745+00:00",
+  "methods": [
+    "SPED",
+    "SPED_I",
+    "Compositional",
+    "CPA_style",
+    "GEARS",
+    "Empirical_Additive",
+    "OLS",
+    "Ridge",
+    "Global_Mean"
+  ],
+  "excluded": [
+    "official CPA",
+    "zero",
+    "budget curves",
+    "lambda ablations",
+    "alternative references"
+  ],
+  "reference": "single perturbation,condition-equal,frozen",
+  "expression": "full raw/X existing log1p(TP10K)",
+  "n_single": 10,
+  "n_double": 44,
+  "n_genes": 2000,
+  "primary": 37,
+  "low": 7,
+  "outer": "exact frozen4x5, no seed regeneration",
+  "inner": "default_rng(9000+100repeat+fold).choice(sortedallowed,ceil(.2N),replaceFalse);7/8pairs",
+  "training": "all original cells for SPED/SPEDI/Compositional/CPA-style;existing capped64targetpool for GEARS",
+  "S2a_source": "s2a_source_manifest.json",
+  "cell_methods": {
+    "batch_size": 256,
+    "shuffle": true,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "wd": 0.0001,
+    "max_epochs": 500,
+    "min_epochs": 50,
+    "patience_lr": 10,
+    "patience_stop": 30,
+    "factor": 0.5,
+    "min_lr": 1e-06,
+    "effective_improvement": "MAE drop>max(1e-6,1e-4*best_effective)",
+    "best": "rawminimum,earliesttie",
+    "single_double_weights": [
+      1,
+      1
+    ],
+    "CPA_style": "self-implemented;BN buffers calibrated from train reference, FP64eval,clipnorm1"
+  },
+  "GEARS": {
+    "package": "cell-gears0.1.2 existingofficialcore",
+    "hidden": 64,
+    "batch_size": 32,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "wd": 0.0005,
+    "loss": "native fourthpower+direction.1",
+    "clip": "value1",
+    "schedule": "same plateau/stop500/50 ascellmethods",
+    "proxy": 640,
+    "inference_batch_size": 64,
+    "extra_expression_nodes": 0,
+    "perturbation_nodes": 10,
+    "graph": "fit sampled cells only,absPearsonk20threshold.4;GOstatic"
+  },
+  "tail_batch": "only BN-affected CPA-style and GEARS ifNmodbatch=1:mergewithprevious;no drop/replicate",
+  "metrics_source_sha256": "6d13e87b9f3c77c586f6d8a1e9e19d156e2635b6934c8b0ada788d713e13fcd5",
+  "new_neural_checkpoints_required": true
+}

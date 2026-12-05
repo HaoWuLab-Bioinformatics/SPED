@@ -1,0 +1,17 @@
+{
+  "method": "SPED_I",
+  "repeat": 2,
+  "fold": 5,
+  "split_sha256": "8d7e2b12daa56b5735c0487c71f60d120b9ac6086563a039ff6a806bb5f4a6c5",
+  "init_seed": 3110,
+  "batch_seed": 4110,
+  "inner_seed": 9205,
+  "reference": "condition_equal_single_perturbation",
+  "budget": "full",
+  "genes_sha256": "68989db3cbd6bb67c8c3ea26a341b79f0fb1da0bcc47616e269373d25c7c11b4",
+  "stage_inputs_sha256": {
+    "inner": "8f6d82f52e2516517e4dae13076f05543dde4be6b80e0a5f4f855651feda6443",
+    "refit": "e9658fcdc190bb9c20eef67476d6426b6388a53cc2b5132c06b1862c1081214c"
+  },
+  "new_neural_training": true
+}

@@ -1,0 +1,15 @@
+{
+  "python": "3.10.18 | packaged by conda-forge | (main, Jun  4 2025, 14:45:41) [GCC 13.3.0]",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "h5py": "3.14.0",
+    "torch-geometric": "2.7.0",
+    "cell-gears": "0.1.2"
+  },
+  "new_dependencies_installed": false,
+  "shared_environment_modified": false,
+  "GEARS_label": "official architecture/loss0.1.2 + this schedule/selection + proxy reference input protocol",
+  "CPA_style_label": "self implemented CPAModel + train-reference BN calibration; not official CPA"
+}

@@ -1,0 +1,17 @@
+{
+  "method": "Compositional",
+  "repeat": 1,
+  "fold": 5,
+  "split_sha256": "21308de34bd3977b584728f7ba4efceb727d48785dc70ab2f07155c4d5d8eac5",
+  "init_seed": 3105,
+  "batch_seed": 4105,
+  "inner_seed": 9105,
+  "reference": "condition_equal_single_perturbation",
+  "budget": "full",
+  "genes_sha256": "68989db3cbd6bb67c8c3ea26a341b79f0fb1da0bcc47616e269373d25c7c11b4",
+  "stage_inputs_sha256": {
+    "inner": "d66441f3637cb853f06406e567f42663811ab9d85b46b950ecb4b8ec243f7173",
+    "refit": "7625178afc17a637efe9d44892bff10c1ce59bbf557c08a15890097e98b5668f"
+  },
+  "new_neural_training": true
+}

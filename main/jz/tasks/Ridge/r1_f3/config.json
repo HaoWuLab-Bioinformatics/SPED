@@ -1,0 +1,17 @@
+{
+  "method": "Ridge",
+  "repeat": 1,
+  "fold": 3,
+  "split_sha256": "c8327697e6249f82ae067e02d924940c3189bfe3639a1d17866192b22e318e1e",
+  "init_seed": 3103,
+  "batch_seed": 4103,
+  "inner_seed": 9103,
+  "reference": "condition_equal_single_perturbation",
+  "budget": "full",
+  "genes_sha256": "68989db3cbd6bb67c8c3ea26a341b79f0fb1da0bcc47616e269373d25c7c11b4",
+  "stage_inputs_sha256": {
+    "inner": "9d7d83701f448883eff62e33334797364f3c57f734374fe2a030292c423c7e14",
+    "refit": "228a5339ac6a8dc31909ef1bddcb0f1b62a773c6c4f82948d93f0cd5abc47f52"
+  },
+  "new_neural_training": false
+}

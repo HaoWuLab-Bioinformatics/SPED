@@ -1,0 +1,73 @@
+{
+  "model": {
+    "embedding_width": null,
+    "perturbation_embedding_width": null,
+    "n_layers": 1,
+    "encoder_width": 4352,
+    "decoder_width": null,
+    "latent_dim": 512,
+    "decoder_distribution": "IsotropicGaussian",
+    "library_size": null,
+    "lr": 9.26032087722284e-05,
+    "wd": 2.1800340376209524e-08,
+    "lr_scheduler": null,
+    "dropout": 0.1,
+    "inject_covariates_encoder": false,
+    "inject_covariates_decoder": false,
+    "softplus_output": true,
+    "use_legacy_negative_binomial": false,
+    "count_based_input_expression": false,
+    "dispersion_by_gene_cell": false,
+    "use_legacy_mse": false,
+    "embedding_decoder_path": null,
+    "n_genes": 2000,
+    "n_perts": 102
+  },
+  "official_constructor": "perturbench.modelcore.models.LatentAdditive",
+  "candidates": [
+    {
+      "name": "official",
+      "lr": 9.26032087722284e-05
+    },
+    {
+      "name": "div3",
+      "lr": 3.0867736257409465e-05
+    },
+    {
+      "name": "times3",
+      "lr": 0.0002778096263166852
+    }
+  ],
+  "official_batch_size": 4000,
+  "official_precision": 16,
+  "train": true,
+  "test": false,
+  "callbacks": [],
+  "logger": false,
+  "automatic_splitter": false,
+  "official_eval": false,
+  "gradient_accumulation": 1,
+  "validation_every_epochs": 1,
+  "max_epochs": 1000,
+  "min_epochs": 50,
+  "patience": 50,
+  "improvement_abs": 1e-08,
+  "improvement_rel": 0.0001,
+  "tie_preference": [
+    "official",
+    "earlier_epoch",
+    "lower_lr"
+  ],
+  "validation_metric": "condition-equal WMSE with frozen control",
+  "refit": "reinitialize using the recorded seed, recover validation cells, run best_epoch + 1",
+  "resume_every_epochs": 50,
+  "inference_amp": false,
+  "inference_max_rows": 4000,
+  "validation_control_pool_size": 1000,
+  "target_control_assignment": "independently uniform among categorical matches with replacement",
+  "data_seed_rule": "per epoch NumPy SeedSequence([batch_seed,epoch,stream]) with stream 0 shuffle, 1 controls",
+  "dropout_seed_rule": "10000000+1000*batch_seed+epoch",
+  "optimizer": "torch.optim.Adam supplied by official configure_optimizers with runtime defaults",
+  "scheduler": null,
+  "version": "c84038bc1ea409aa54f3832cfa6f34f5059adf0c"
+}

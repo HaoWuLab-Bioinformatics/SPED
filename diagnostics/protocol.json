@@ -1,0 +1,280 @@
+{
+  "manuscript": "BIOINF-2026-2788",
+  "run": "run_20261202_183840",
+  "strategy": "S2a_TwoStage_SqrtW_MSE",
+  "device": "2 x NVIDIA A800 80 GB PCIe",
+  "precision": {
+    "training": "FP32",
+    "tf32": false,
+    "analysis": "float64",
+    "env": {
+      "python": "python",
+      "python_version": "3.10.18",
+      "torch": "2.6.0+cu124",
+      "cuda": "12.4",
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "scipy": "1.14.1",
+      "h5py": "3.14.0"
+    }
+  },
+  "design": {
+    "repeats": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "folds": 5,
+    "norman": {
+      "n_pairs": 128,
+      "n_records": 512,
+      "n_singles": 102,
+      "n_component_targets": 71,
+      "reference": "Frozen FP32 representation of the measured 7353-control-cell mean",
+      "y_scoring": "Float64 source cell mean; official replay uses archived y_formal",
+      "gene_sets": {
+        "G0": 2000,
+        "G1": "Remove current pair target genes",
+        "G2": 1951
+      }
+    },
+    "jz": {
+      "n_pairs": 44,
+      "n_records": 176,
+      "primary_pairs": 37,
+      "primary_records": 148,
+      "sensitivity_r2_r4_records": 111,
+      "n_singles": 10,
+      "reference": "m_ref, equally weighted mean of 10 TF+GFP single conditions",
+      "y_scoring": "Source cell mean on primary pairs, archived full means for sensitivity low-cell pairs",
+      "gene_sets": {
+        "G0": 2000,
+        "G2": 1998,
+        "literal_construct_overlap": 0,
+        "mapped_symbol_overlap": [
+          "PAX5",
+          "NR5A2"
+        ]
+      }
+    },
+    "fixed_gene_axis": true,
+    "renormalization": false
+  },
+  "stage1": {
+    "epochs": 50,
+    "batch_size": 256,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "loss": "Per-family gene/sample MSE, summed across families present in the minibatch",
+    "subset": "Only data permitted by the frozen training membership",
+    "zero_budget_implementation": "Formal direct and single-family batched loss logging, both using the same updates",
+    "numerical_benchmark": {
+      "norman": {
+        "dataset": "norman",
+        "method": "SPED_I",
+        "fold": "r1_f2",
+        "all_parameters_bitwise_equal": true,
+        "max_parameter_diff": 0.0,
+        "prediction_errors": {
+          "y_pred": 0.0,
+          "single_delta": 0.0,
+          "explicit_branch": 0.0
+        },
+        "benchmark_seconds": 48.438474795781076,
+        "original_seconds": 116.628,
+        "original_checkpoint_sha256": "781e01ac78273ab134d1679026ecd292e100a451f857a42611e6bdacf84a267d"
+      },
+      "jz": {
+        "dataset": "jz",
+        "method": "SPED_I",
+        "fold": "r1_f2",
+        "all_parameters_bitwise_equal": true,
+        "max_parameter_diff": 0.0,
+        "prediction_errors": {
+          "y_pred": 0.0,
+          "single_delta": 0.0,
+          "explicit_branch": 0.0
+        },
+        "benchmark_seconds": 54.55485309287906,
+        "original_seconds": 175.951,
+        "original_checkpoint_sha256": "1bd24dfd2dd18977cf7a17f5dcaa8c068efa29912bea3f03710df2e18a6ff88e"
+      }
+    }
+  },
+  "stage2": {
+    "steps_max": 50,
+    "optimizer": "Fresh AdamW",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": {
+      "name": "CosineAnnealingLR",
+      "T_max": 50,
+      "eta_min": 1e-05
+    },
+    "batch": "full condition-mean batch",
+    "weights": "sqrt(n_cells) normalized independently within each family",
+    "full_selection": "Archived inner validation choice and corresponding refit checkpoint",
+    "zero_selection": "Exactly 50 updates with legal singles only and the SPED_I branch exactly zero"
+  },
+  "sources": {
+    "formal": {
+      "norman": "main/norman",
+      "jz": "main/jz"
+    },
+    "data": {
+      "norman": "inputs/norman/data",
+      "jz": "main/jz/data"
+    },
+    "budget": "budget",
+    "historical_review2": "historical source metadata",
+    "historical_review3": "diagnostics/splits",
+    "LA": {
+      "norman": "main/la/norman",
+      "jz": "main/la/jz"
+    },
+    "full_neural": "Use the archived prediction vectors unchanged; replay the accepted checkpoint on CPU to export single decoder effects",
+    "new_b0": {
+      "norman": [
+        "SPED",
+        "SPED_I"
+      ],
+      "jz": [
+        "SPED_I"
+      ]
+    },
+    "archive_b0": {
+      "jz": [
+        "SPED"
+      ]
+    },
+    "readonly": true,
+    "reference_source_manifests": {
+      "norman": {
+        "raw": "inputs/raw/norman.h5ad",
+        "raw_bytes": 2228610012,
+        "raw_mtime_ns": 1777366314429122518,
+        "columns": 2000,
+        "matrix": "X (CSR)",
+        "block_rows": 4096,
+        "primary_conditions": 128,
+        "splits": 50,
+        "directions": 2,
+        "base_seed": 730032,
+        "frozen_indices": "diagnostics/splits/duplicates/split_indices.npz",
+        "exact_pair_readback": true,
+        "weighted_half_mean_max_abs": 8.881784197001252e-16,
+        "y_recomputed_vs_formal_max_abs": 2.366655014185426e-07,
+        "reference_exact_vs_frozen_max_abs": 1.1873913186022378e-07
+      },
+      "jz": {
+        "raw": "inputs/raw/jz.h5ad",
+        "raw_bytes": 30948353683,
+        "raw_mtime_ns": 1794492282891564205,
+        "columns": 2000,
+        "matrix": "raw/X (dense, frozen columns only)",
+        "block_rows": 512,
+        "primary_conditions": 37,
+        "splits": 50,
+        "directions": 2,
+        "base_seed": 730032,
+        "frozen_indices": null,
+        "exact_pair_readback": true,
+        "weighted_half_mean_max_abs": 8.881784197001252e-16,
+        "y_recomputed_vs_formal_max_abs": 0.0,
+        "reference_exact_vs_frozen_max_abs": 0.0
+      }
+    }
+  },
+  "review2": {
+    "additive": "mu_A + mu_B - reference",
+    "observed_residual": "y_AB - additive",
+    "predicted_residual": "y_hat_AB - additive",
+    "zero_residual_pearson": "NA (constant zero vector)",
+    "groups": "Rank RMS, break ties by condition ID. Norman 43/42/43. JZ primary 12/12/13",
+    "attribution": "MSE drop from b0 to full. 6 orders for the three player Shapley calculation",
+    "speda_b_cross": "-2 * mean((deltaA_full-deltaA_b0)*(deltaB_full-deltaB_b0))",
+    "numeric_reconciliation": "Archive minus FP64-decoder reconstructed change in MSE",
+    "single_drift": "Training singles in both budgets; average folds for each target before aggregating targets"
+  },
+  "review3": {
+    "reference_pearson": "corr(y-reference, y_hat-reference)",
+    "single_equal_center": "Subtract the equal-condition mean of the training singles from both profiles",
+    "train_global_mean_center": "b0 uses cell-weighted legal singles; full uses frozen Global Mean of legal singles and doubles",
+    "jz_train_double_center": "Equal-condition mean of all outer training doubles on the frozen scale, diagnostic for all models",
+    "jz_single_equal_center": "Exactly m_ref",
+    "permutation": {
+      "count": 1000,
+      "seed": 730031,
+      "blocks": "repeat x test fold, within eligible scope",
+      "maps": "Same for models and gene sets, fixed points allowed",
+      "scoring": "Pair/repeat support finite for observed and all permutations"
+    },
+    "split_half": {
+      "count": 50,
+      "directions": [
+        "H1 prediction vs H2 truth",
+        "H2 prediction vs H1 truth"
+      ],
+      "seed": 730032,
+      "frozen_norman_indices": true,
+      "jz_min_n_cells": 30,
+      "averaging": "Directions, then splits, then repeats for each biological pair",
+      "correlation_diagnostics": "Spearman and Pearson of signed same-half gain against log(n_cells)"
+    },
+    "exact_tied_or_near_constant_pearson": "NA",
+    "pearson_std_tol": "1e-12 + 1e-10 * max(1, max(abs(profile)))"
+  },
+  "resampling": {
+    "seed": 6101,
+    "draws": 10000,
+    "unit": "Unique biological pair after averaging matched repeat records",
+    "ci": "Paired percentile 95%",
+    "mse_reduction": "100 * (mean_base - mean_model) / mean_base",
+    "win_tie_abs_threshold": 1e-06
+  },
+  "methods": {
+    "baselines": [
+      "Empirical Additive b0 and full (same fit)",
+      "OLS full",
+      "Ridge alpha=1 full",
+      "Global Mean full"
+    ],
+    "comparator_LA": "PerturBench LA frozen separate training protocol; scores recomputed on common biological support"
+  },
+  "formal_adapter_source_sha256": {
+    "norman": {
+      "common.py": {
+        "in_run": "c6467c0b0aa6691df9a6876e03c28a7ced9f58ca2c43d104b04ad0de67da21d2",
+        "upstream": "c6467c0b0aa6691df9a6876e03c28a7ced9f58ca2c43d104b04ad0de67da21d2"
+      },
+      "models.py": {
+        "in_run": "991be17cdeab65037d2095f8da1fc3067df311cd619f30fc11dc9a3188b6f6ea",
+        "upstream": "991be17cdeab65037d2095f8da1fc3067df311cd619f30fc11dc9a3188b6f6ea"
+      },
+      "worker_sped.py": {
+        "in_run": "492a2c80f4e4ff3914187fea082e43ca35038325fe38459b2e8e691a4ec66985",
+        "upstream": "c1cd530035a08b09f5ed112fa53591d777cc9fc3e7d12586911c30f8802776ab"
+      }
+    },
+    "jz": {
+      "architectures.py": {
+        "in_run": "2b61f302f37d8bb863d1fa96a98df29da62b2e4276329d61c7c5d955da5efecd",
+        "upstream": "2b61f302f37d8bb863d1fa96a98df29da62b2e4276329d61c7c5d955da5efecd"
+      },
+      "common.py": {
+        "in_run": "f8a903484c6d88a86e0083f21127c8ea6a92e69a63d050749938be40582484f9",
+        "upstream": "f8a903484c6d88a86e0083f21127c8ea6a92e69a63d050749938be40582484f9"
+      },
+      "models.py": {
+        "in_run": "ea49a7ac217cd37c0865c1fa92dfbf1900d5f57404d31c0557664f0e69c0f585",
+        "upstream": "ea49a7ac217cd37c0865c1fa92dfbf1900d5f57404d31c0557664f0e69c0f585"
+      },
+      "s2a.py": {
+        "in_run": "b654b193c69dd497e81c48e53cab9484420f30d449a3fdea07ce28b5dedfc446",
+        "upstream": "8d4663d5f7602511c5ba7af42c15222851309dd166f0c23e511244f575acd00d"
+      }
+    }
+  }
+}

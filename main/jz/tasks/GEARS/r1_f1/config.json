@@ -1,0 +1,17 @@
+{
+  "method": "GEARS",
+  "repeat": 1,
+  "fold": 1,
+  "split_sha256": "d5378d807360dabc5df1b3b81a8752a7ab41f78fc2f2724109bf5a8f8df7aa5b",
+  "init_seed": 3101,
+  "batch_seed": 4101,
+  "inner_seed": 9101,
+  "reference": "condition_equal_single_perturbation",
+  "budget": "full",
+  "genes_sha256": "68989db3cbd6bb67c8c3ea26a341b79f0fb1da0bcc47616e269373d25c7c11b4",
+  "stage_inputs_sha256": {
+    "inner": "35f2efacf9e1476977c402e68a7f628b952c05c2c84949368872b4ba8aded4ff",
+    "refit": "2f177d1294a49378e82c3507ed58779d83ca4d93f24ad73c74427e2bc55e6a21"
+  },
+  "new_neural_training": true
+}

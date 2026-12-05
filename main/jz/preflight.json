@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "at": "2026-11-23T05:40:29.252248+00:00",
+  "SPED_I_forward_max_error": 0.0,
+  "SPED_I_gradient_max_error": 9.313225746154785e-10,
+  "shared_initial_parameters": true,
+  "BN_calibrated_parameters_unchanged": true,
+  "BN_inference_repeat_exact": true,
+  "GEARS_fastbatch_max_error": 0.0,
+  "GEARS_loss_finite": true,
+  "GEARS_package_version": "0.1.2",
+  "GEARS_model_file": "gears/model.py",
+  "GEARS_loss_file": "gears/utils.py",
+  "GEARS_model_sha256": "07fee864bc5020807c90ed5443ff17530116f47f257332466243c233ef2bc857",
+  "GEARS_loss_sha256": "89d1da79df60d14d929aed05ec904b4ef2664855abe89b5bce5112b88f80395a",
+  "n_fit_only_graph_caches": 40,
+  "official_CPA_imported": false,
+  "official_CPA_executed": false,
+  "no_outer_truth_used": true
+}

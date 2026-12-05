@@ -1,0 +1,27 @@
+{
+  "title": "SPED: Single-Perturbation Effect Decomposition for Data-Efficient Prediction of Unmeasured Double-Gene Combinations",
+  "description": "Reproducibility code, versioned evaluation protocols, split manifests, frozen scoring inputs, and environment specifications for SPED (Bioinformatics revision BIOINF-2026-2788).",
+  "upload_type": "software",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Zhu, Shibo",
+      "affiliation": "School of Software, Shandong University"
+    },
+    {
+      "name": "Li, Xin",
+      "affiliation": "School of Software, Shandong University"
+    },
+    {
+      "name": "Wu, Hao",
+      "affiliation": "School of Software, Shandong University"
+    }
+  ],
+  "keywords": [
+    "single-cell RNA-seq",
+    "combinatorial perturbation",
+    "gene perturbation",
+    "CRISPRa",
+    "Bioinformatics"
+  ]
+}
